@@ -1,0 +1,30 @@
+name: Предложить репозиторий
+description: Добавить приложение, сборник, инструкцию или исходники для BMW iDrive 7.
+title: "Добавить "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Ссылка на GitHub
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Что делает проект
+      description: Укажите, что увидит водитель, где это отображается и чем полезно. Если это версия другого проекта, опишите отличия.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Как установить
+      description: Укажите канал в MGU Store, название ветки или другой способ. Для проекта без готового пакета напишите «исходники».
+      placeholder: Releases, Tags, main, USB
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Совместимость и личный опыт
+      description: Если проверяли, укажите кузов, прошивку, версию приложения и результат. При необходимости уточните тип приборки, наличие HUD и регион. Скройте VIN, номера, адреса и ключи доступа на снимках.
+      placeholder: G20, версия ПО, iPhone с CarPlay. Карта работает, стрелки появляются только при активном маршруте.

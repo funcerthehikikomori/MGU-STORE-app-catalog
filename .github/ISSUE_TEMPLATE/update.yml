@@ -1,0 +1,23 @@
+name: Поправить описание или поделиться опытом
+description: Сообщить о новой версии, смене адреса, ошибке в описании или совместимости с автомобилем.
+title: "Уточнить "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Проект
+      description: Название или ссылка на репозиторий.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Что изменилось или что удалось проверить
+      description: Поможет ссылка на инструкцию автора, релиз или описание того, что сработало на вашей машине.
+    validations:
+      required: true
+  - type: textarea
+    id: car
+    attributes:
+      label: Автомобиль и версии
+      description: Для отзыва укажите кузов, версию ПО, версию приложения и канал установки. Для навигации полезны название карт, CarPlay или Android Auto, тип приборки и наличие HUD. Перед публикацией скройте VIN, номера, адреса и ключи доступа.

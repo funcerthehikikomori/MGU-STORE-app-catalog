@@ -58,7 +58,7 @@ def parse(text):
 
 def index(groups, stamp):
     count = sum(len(g["items"]) for g in groups.values())
-    lines = [f"**Всего репозиториев — {count}** · Редакция от {stamp}",
+    lines = [f"**Репозиториев — {count}** · **Разделов — {len(groups)}** · Редакция от {stamp}",
              "", "| Раздел | Репозиториев |", "| --- | ---: |"]
     for key, g in groups.items():
         lines.append(f"| [{g['title']}](#{key}) | {len(g['items'])} |")
@@ -96,23 +96,23 @@ def printable(groups, url, stamp):
 <style>
 body{max-width:47rem;margin:auto;padding:1.2rem;color:#12253b;font:16px/1.5 system-ui,sans-serif}
 a{color:#0059ac;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2em;break-after:avoid}
-article{padding:.8em 0;border-bottom:1px solid #d5dfe9;break-inside:avoid}
-small{color:#485e76}nav{display:grid;gap:.2em}strong{font-size:1.07em}
+.project{display:block;padding:.8em 0;border-bottom:1px solid #d5dfe9;break-inside:avoid}
+small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
 @page{size:A4;margin:15mm}@media print{body{font-size:10pt;padding:0}nav{display:none}a{text-decoration:none}}
-</style><h1>Приложения для BMW iDrive 7</h1>''',
+</style><h1>BMW iDrive 7 · Приложения</h1>''',
               f'<p>Редакция от {escape(stamp)} · <a href="{escape(url)}">Каталог на GitHub</a></p>',
               '<p>В MGU Store откройте Settings → Add source. Введите адрес автора и проекта. '
               'Выберите Releases, Tags или ветку с указанным именем. Для USB и исходников '
               'откройте инструкцию проекта. Перед установкой проверьте совместимость.</p><nav>']
     for key, g in groups.items():
-        chunks.append(f'<a href="#{key}">{escape(g["title"])} · {len(g["items"])}</a>')
+        chunks.append(f'<a href="#{key}">{escape(g["title"])} · {len(g["items"])}</a><br>')
     chunks.append('</nav>')
     for key, g in groups.items():
         chunks.append(f'<h2 id="{key}">{escape(g["title"])}</h2>')
         for item in g["items"]:
             title, channel, desc, repo = map(escape, item)
-            chunks.append(f'<article><strong>{title}</strong> · <small>{channel}</small><br>'
-                          f'{desc}<br><a href="https://github.com/{repo}">{repo}</a></article>')
+            chunks.append(f'<div class="project"><strong>{title}</strong> · <small>{channel}</small><br>'
+                          f'{desc}<br><a href="https://github.com/{repo}">{repo}</a></div>')
     chunks.append('</html>')
     return "\n".join(chunks) + "\n"
 

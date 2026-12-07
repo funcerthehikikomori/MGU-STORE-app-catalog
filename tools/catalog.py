@@ -65,8 +65,9 @@ def index(groups, stamp):
     return "\n\n" + "\n".join(lines) + "\n\n"
 
 
-def messages(groups, url, stamp):
-    # Reserve space for numbering and keep each project together with its link.
+def messages(groups, url, stamp, notice):
+    # Leave room for the shared notice and never split an entry across messages.
+    limit = 4095 - len((f"BMW iDrive 7 · 999/999 · {stamp}\n{url}\n\n\n\n{notice}\n").encode("utf-16-le")) // 2
     parts = []
     body = ""
     for group in groups.values():
@@ -76,20 +77,20 @@ def messages(groups, url, stamp):
             entry = f"{title} · {channel}\n{desc}\nhttps://github.com/{repo}"
             prefix = heading + "\n\n" if new_heading else ""
             candidate = (body + "\n\n" + prefix + entry).strip()
-            if len(candidate.encode("utf-16-le")) // 2 > 3850:
+            if len(candidate.encode("utf-16-le")) // 2 > limit:
                 if body:
                     parts.append(body)
                 candidate = heading + "\n\n" + entry
             body, new_heading = candidate, False
     parts.append(body)
     for i, body in enumerate(parts, 1):
-        msg = f"BMW iDrive 7 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}"
+        msg = f"BMW iDrive 7 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}\n\n{notice}"
         if len(msg.encode("utf-16-le")) // 2 > 4096:
             raise ValueError("Слишком длинная запись для Telegram")
         yield msg + "\n"
 
 
-def printable(groups, url, stamp):
+def printable(groups, url, stamp, notice):
     chunks = ['''<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Приложения для BMW iDrive 7</title>
@@ -101,6 +102,7 @@ small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
 @page{size:A4;margin:15mm}@media print{body{font-size:10pt;padding:0}nav{display:none}a{text-decoration:none}}
 </style><h1>BMW iDrive 7 · Приложения</h1>''',
               f'<p>Редакция от {escape(stamp)} · <a href="{escape(url)}">Каталог на GitHub</a></p>',
+              f'<p><small>{escape(notice)}</small></p>',
               '<p>В MGU Store откройте Settings → Add source. Введите адрес автора и проекта. '
               'Выберите Releases, Tags или ветку с указанным именем. Для USB и исходников '
               'откройте инструкцию проекта. Перед установкой проверьте совместимость.</p><nav>']
@@ -125,6 +127,10 @@ def main():
     mode.add_argument("--date", type=date.fromisoformat, help="дата редакции в формате YYYY-MM-DD")
     args = cli.parse_args()
     text = README.read_text(encoding="utf-8")
+    n, m = between(text, "notice")
+    notice = text[n:m].strip().removeprefix("> ").strip()
+    if not notice:
+        raise ValueError("Отсутствует памятка для читателей")
     groups = parse(text)
     a, b = between(text, "index")
     if args.check or args.export:
@@ -146,14 +152,14 @@ def main():
         home = re.search(r"(https://github\.com/[\w.-]+/[\w.-]+)/issues/new\?", text)
         if not home:
             raise ValueError("В README отсутствует ссылка для предложений")
-        parts = list(messages(groups, home[1], stamp))
+        parts = list(messages(groups, home[1], stamp, notice))
         OUT.mkdir(exist_ok=True)
         for old in OUT.glob("telegram-[0-9][0-9]*.txt"):
             if re.fullmatch(r"telegram-\d+\.txt", old.name):
                 old.unlink()
         for i, message in enumerate(parts, 1):
             (OUT / f"telegram-{i:02}.txt").write_text(message, encoding="utf-8")
-        (OUT / "catalog.html").write_text(printable(groups, home[1], stamp), encoding="utf-8")
+        (OUT / "catalog.html").write_text(printable(groups, home[1], stamp, notice), encoding="utf-8")
         print(f"В {OUT} сохранены версия для печати и сообщения для Telegram ({len(parts)})")
 
 

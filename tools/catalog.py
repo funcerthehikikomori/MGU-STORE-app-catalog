@@ -2,9 +2,11 @@
 import argparse
 import re
 import sys
+from dataclasses import dataclass, field
 from datetime import date
 from html import escape
 from pathlib import Path
+from textwrap import dedent
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
@@ -17,6 +19,15 @@ ENTRY = re.compile(
 DATE = re.compile(r"Редакция от (\d{2}\.\d{2}\.\d{4})")
 
 
+@dataclass
+class Entry:
+    title: str
+    channel: str
+    description: str
+    repo: str
+    related: list = field(default_factory=list)
+
+
 def between(text, key):
     left, right = f"<!-- {key} -->", f"<!-- /{key} -->"
     if text.count(left) != 1 or text.count(right) != 1 or text.index(left) > text.index(right):
@@ -27,8 +38,8 @@ def between(text, key):
 def parse(text):
     a, b = between(text, "projects")
     groups, seen = {}, set()
-    current = None
-    for block in re.split(r"\n[ \t]*\n+", text[a:b].strip()):
+    current = parent = None
+    for block in re.split(r"\n[ \t]*\n+|\n(?=  - \*\*)", text[a:b].strip()):
         if not block.strip():
             continue
         if block.startswith('<a name='):
@@ -36,33 +47,59 @@ def parse(text):
             anchor = re.fullmatch(r'<a name="([a-z][a-z0-9-]*)"></a>', block)
             if not anchor or anchor[1] in groups or anchor[1] in ("contents", "install"):
                 raise ValueError(f"Некорректная или повторная ссылка на раздел {block}")
+            parent = None
             current = anchor[1]
             groups[current] = {"title": "", "items": []}
         elif current and block.startswith("## ") and not groups[current]["title"]:
             groups[current]["title"] = block[3:].strip()
         elif current and (block.startswith("> ") or block == "[К разделам ↑](#contents)"):
+            parent = None
             continue
         else:
-            item = ENTRY.fullmatch(block)
+            nested = block.startswith("  - ")
+            item = ENTRY.fullmatch(dedent(block) if nested else block)
             if not current or not item:
                 raise ValueError(f"Проверьте формат записи {block[:100]}")
             title, channel, description, label, repo = item.groups()
             if label != repo or repo.casefold() in seen:
                 raise ValueError(f"Повтор или несовпадение подписи и адреса {repo}")
             seen.add(repo.casefold())
-            groups[current]["items"].append((title, channel, description, repo))
+            entry = Entry(title, channel, description, repo)
+            if nested:
+                if parent is None:
+                    raise ValueError(f"Нет основной карточки для {repo}")
+                parent.related.append(entry)
+            else:
+                parent = entry
+                groups[current]["items"].append(entry)
     if not groups or any(not g["title"] or not g["items"] for g in groups.values()):
         raise ValueError("Каждому разделу нужны заголовок и хотя бы одна запись")
     return groups
 
 
+def counts(group):
+    items = group["items"]
+    return len(items), sum(len(item.related) for item in items)
+
+
+def totals(groups):
+    rows = [counts(group) for group in groups.values()]
+    return sum(row[0] for row in rows), sum(row[1] for row in rows)
+
+
 def index(groups, stamp):
-    count = sum(len(g["items"]) for g in groups.values())
-    lines = [f"**Репозиториев — {count}** · **Разделов — {len(groups)}** · Редакция от {stamp}",
-             "", "| Раздел | Репозиториев |", "| --- | ---: |"]
-    for key, g in groups.items():
-        lines.append(f"| [{g['title']}](#{key}) | {len(g['items'])} |")
+    main, extra = totals(groups)
+    lines = [f"**Всего репозиториев — {main + extra}** · **Разделов — {len(groups)}** · Редакция от {stamp}",
+             "", "| Раздел | Основные | Дополнительные |", "| --- | ---: | ---: |"]
+    for key, group in groups.items():
+        n, m = counts(group)
+        lines.append(f"| [{group['title']}](#{key}) | {n} | {m} |")
+    lines.append(f"| **Итого** | **{main}** | **{extra}** |")
     return "\n\n" + "\n".join(lines) + "\n\n"
+
+
+def plain_entry(item):
+    return f"{item.title} · {item.channel}\n{item.description}\nhttps://github.com/{item.repo}"
 
 
 def messages(groups, url, stamp, notice):
@@ -73,8 +110,10 @@ def messages(groups, url, stamp, notice):
     for group in groups.values():
         heading = group["title"]
         new_heading = True
-        for title, channel, desc, repo in group["items"]:
-            entry = f"{title} · {channel}\n{desc}\nhttps://github.com/{repo}"
+        for item in group["items"]:
+            entry = plain_entry(item)
+            for related in item.related:
+                entry += "\n\n↳ " + plain_entry(related)
             prefix = heading + "\n\n" if new_heading else ""
             candidate = (body + "\n\n" + prefix + entry).strip()
             if len(candidate.encode("utf-16-le")) // 2 > limit:
@@ -85,12 +124,19 @@ def messages(groups, url, stamp, notice):
     parts.append(body)
     for i, body in enumerate(parts, 1):
         msg = f"BMW iDrive 7 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}\n\n{notice}"
-        if len(msg.encode("utf-16-le")) // 2 > 4096:
+        if len((msg + "\n").encode("utf-16-le")) // 2 > 4096:
             raise ValueError("Слишком длинная запись для Telegram")
         yield msg + "\n"
 
 
+def html_entry(item):
+    repo = escape(item.repo)
+    return (f'<strong>{escape(item.title)}</strong> · <small>{escape(item.channel)}</small><br>'
+            f'{escape(item.description)}<br><a href="https://github.com/{repo}">{repo}</a>')
+
+
 def printable(groups, url, stamp, notice):
+    main, extra = totals(groups)
     chunks = ['''<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Приложения для BMW iDrive 7</title>
@@ -98,23 +144,29 @@ def printable(groups, url, stamp, notice):
 body{max-width:47rem;margin:auto;padding:1.2rem;color:#12253b;font:16px/1.5 system-ui,sans-serif}
 a{color:#0059ac;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2em;break-after:avoid}
 .project{display:block;padding:.8em 0;border-bottom:1px solid #d5dfe9;break-inside:avoid}
+ul{padding-left:1.35rem;margin-bottom:0}li{margin-top:.7em;break-inside:avoid}
 small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
 @page{size:A4;margin:15mm}@media print{body{font-size:10pt;padding:0}nav{display:none}a{text-decoration:none}}
 </style><h1>BMW iDrive 7 · Приложения</h1>''',
               f'<p>Редакция от {escape(stamp)} · <a href="{escape(url)}">Каталог на GitHub</a></p>',
+              f'<p>Всего репозиториев — {main + extra}. Основных — {main}, дополнительных — {extra}. '
+              'Варианты и исходники указаны под основной карточкой.</p>',
               f'<p><small>{escape(notice)}</small></p>',
               '<p>В MGU Store откройте Settings → Add source. Введите адрес автора и проекта. '
               'Выберите Releases, Tags или ветку с указанным именем. Для USB и исходников '
               'откройте инструкцию проекта. Перед установкой проверьте совместимость.</p><nav>']
     for key, g in groups.items():
-        chunks.append(f'<a href="#{key}">{escape(g["title"])} · {len(g["items"])}</a><br>')
+        chunks.append(f'<a href="#{key}">{escape(g["title"])} · {sum(counts(g))}</a><br>')
     chunks.append('</nav>')
     for key, g in groups.items():
         chunks.append(f'<h2 id="{key}">{escape(g["title"])}</h2>')
         for item in g["items"]:
-            title, channel, desc, repo = map(escape, item)
-            chunks.append(f'<div class="project"><strong>{title}</strong> · <small>{channel}</small><br>'
-                          f'{desc}<br><a href="https://github.com/{repo}">{repo}</a></div>')
+            chunks.append('<div class="project">' + html_entry(item))
+            if item.related:
+                chunks.append('<ul>')
+                chunks.extend('<li>' + html_entry(child) + '</li>' for child in item.related)
+                chunks.append('</ul>')
+            chunks.append('</div>')
     chunks.append('</html>')
     return "\n".join(chunks) + "\n"
 
@@ -147,7 +199,9 @@ def main():
         if args.check or args.export:
             raise ValueError("Обновите оглавление командой python tools/catalog.py")
         README.write_text(updated, encoding="utf-8")
-    print(f"{len(groups)} разделов, {sum(len(g['items']) for g in groups.values())} репозиториев")
+    primary, extra = totals(groups)
+    print(f"Разделов — {len(groups)}, репозиториев — {primary + extra} "
+          f"(основных — {primary}, дополнительных — {extra})")
     if args.export:
         home = re.search(r"(https://github\.com/[\w.-]+/[\w.-]+)/issues/new\?", text)
         if not home:
@@ -158,7 +212,7 @@ def main():
             if re.fullmatch(r"telegram-\d+\.txt", old.name):
                 old.unlink()
         for i, message in enumerate(parts, 1):
-            (OUT / f"telegram-{i:02}.txt").write_text(message, encoding="utf-8")
+            (OUT / f"telegram-{i:02}.txt").write_bytes(message.encode("utf-8"))
         (OUT / "catalog.html").write_text(printable(groups, home[1], stamp, notice), encoding="utf-8")
         print(f"В {OUT} сохранены версия для печати и сообщения для Telegram ({len(parts)})")
 

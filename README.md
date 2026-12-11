@@ -1,6 +1,8 @@
-# BMW iDrive 7 · Приложения для MGU Store
+# BMW iDrive 7 и 8 · Приложения для MGU Store
 
 Карты на приборке, предупреждения о камерах, темы, диагностика и мультимедиа для BMW с головным устройством MGU. У каждого проекта есть ссылка на GitHub и пометка о способе установки. Под основной карточкой собраны альтернативные версии, дополнения и исходники. В описании указано, чем они отличаются.
+
+Метки `ID7` и `ID8` показывают поколение iDrive по данным автора. В скобках указаны отдельные компоненты и версии.
 
 <!-- notice -->
 > Каталог носит справочный характер. При использовании приложений соблюдайте законодательство РФ. Просим не размещать здесь инструкции по обходу ограничений доступа, рекламу соответствующих средств и ссылки на такие материалы. Чтобы сообщить о спорной записи, укажите её название без повторной публикации ссылки.
@@ -64,47 +66,47 @@
 
 > Если магазин ещё не установлен, начните с инструкции MGU Store. Для поиска по скриншотам есть [отдельный каталог на русском](https://maestromikael.github.io/mgu-apps-catalog/).
 
-- **MGU Store** · `Справка`<br>
+- **MGU Store** · `Справка` · `ID7` · `ID8`<br>
   Магазин для установки и обновления приложений на MGU. Автор объясняет, как впервые установить магазин, подключить источники и управлять им с телефона.<br>
   [robertnisipeanu/mgu-store](https://github.com/robertnisipeanu/mgu-store)
 
-- **Каталог приложений на русском** · `Releases`<br>
+- **Каталог приложений на русском** · `Releases` · `ID7` · `ID8 (справочник)`<br>
   Поиск приложений по функциям, скриншотам и совместимости с iDrive 7 и 8. В релизе catalog собраны готовые пакеты. У остальных приложений указан источник автора.<br>
   [MaestroMikael/mgu-apps-catalog](https://github.com/MaestroMikael/mgu-apps-catalog)
 
-- **Awesome BMW MGU** · `Справка`<br>
+- **Awesome BMW MGU** · `Справка` · `ID7` · `ID8`<br>
   Подборка приложений, инструментов и материалов для разработчиков с пометками о совместимости.<br>
   [FidelisClayton/awesome-bmw-mgu](https://github.com/FidelisClayton/awesome-bmw-mgu)
 
-- **AQ MGU** · `Releases`<br>
+- **AQ MGU** · `Releases` · `ID7` · `ID8 (ветка id8)`<br>
   Большой сборник для iDrive 7 и 8. Готовые пакеты доступны через Releases. Для iDrive 7 также есть ветка main, для игр — games.<br>
   [tiraUnderCode23/AQ_MGU](https://github.com/tiraUnderCode23/AQ_MGU)
 
-- **Приложения на русском** · `main`<br>
+- **Приложения на русском** · `main` · `ID7` · `ID8 (Fault Scanner, Live Data, Redline)`<br>
   Русские версии тем, виджетов, диагностических утилит и приложений для управления подсветкой и сиденьями.<br>
   [DarkMuse1/idrive7-apps-ru](https://github.com/DarkMuse1/idrive7-apps-ru)
 
-- **«Яндекс Стрелка» и мультимедиа** · `Releases`<br>
+- **«Яндекс Стрелка» и мультимедиа** · `Releases` · `ID7` · `ID8 (только «Студия света»)`<br>
   На приборке и проекции «Яндекс Стрелка» показывает расстояние до камеры, вид контроля и лимит, если он известен. Отмечает расхождения между картой и базой. Есть данные по Москве и области. Работа поверх подсказок Яндекса в CarPlay требует проверки. В сборнике также есть Bimmer Code и видеоприложения.<br>
   [istt1899/x3](https://github.com/istt1899/x3)
 
-- **Приложения для BMW 3-й серии** · `main`<br>
+- **Приложения для BMW 3-й серии** · `main` · `ID7`<br>
   Анимированные заставки на главном экране, тексты песен Spotify на приборке, управление подсветкой и подогревом.<br>
   [NamelsMissing/mgu-apps](https://github.com/NamelsMissing/mgu-apps)
 
-- **iDrive Custom Apps** · `main`<br>
+- **iDrive Custom Apps** · `main` · `ID7` · `ID8 (M Vitals, Redline, Fault Scanner)`<br>
   M Vitals, Redline, замеры разгона и диагностика. Здесь же лежат движок отрисовки и инструменты, которые нужны некоторым сторонним приложениям.<br>
   [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps)
 
-- **DimonPrograms** · `main`<br>
+- **DimonPrograms** · `main` · `ID7`<br>
   Показывает параметры двигателя в реальном времени, читает ошибки, измеряет разгон и время круга.<br>
   [DimonPrograms/dimonprograms-apps](https://github.com/DimonPrograms/dimonprograms-apps)
 
-- **IterioDev** · `Tags`<br>
+- **IterioDev** · `Tags` · `ID7 (отдельные версии приложений)` · `ID8`<br>
   Drive Recorder, вывод камеры при повороте и трансляция экрана. Поддержка iDrive 7 зависит от конкретного приложения и версии. Часть пакетов доступна только для iDrive 8.<br>
   [IterioDev/car-apps](https://github.com/IterioDev/car-apps)
 
-- **iDrive 7 на русском и английском** · `Releases`<br>
+- **iDrive 7 на русском и английском** · `Releases` · `ID7`<br>
   Поворотники на проекции с настройкой цвета и положения, Cockpit Plus для подключаемых гибридов и переводы других приложений. Язык зависит от настроек iDrive.<br>
   [shakhid/idrive7-ru](https://github.com/shakhid/idrive7-ru)
 
@@ -116,59 +118,59 @@
 
 > Для **Яндекс Карт на приборке** начните с оригинального Maps on Cluster. Если карта смещена, проверьте версию waze-on-cluster. Если нет стрелок, включите карточку манёвра и нажмите «Показать пример». Пример проверяет отрисовку. На маршруте нужны ещё и данные о манёвре. Альтернативные сборки могут заменять одни и те же компоненты. [Настройки и совместимость](https://github.com/robertnisipeanu/idrive-apps/blob/main/apps/robertn_waze_cluster/README.md).
 
-- **Maps on Cluster** · `Releases`<br>
+- **Maps on Cluster** · `Releases` · `ID7 (карта на приборке)` · `ID8 (только служба отрисовки cluster-render)`<br>
   Выводит на приборку Яндекс Карты, Waze, Apple Maps и Google Maps через CarPlay, а также Google Maps через Android Auto. С версии 0.16.0 служба waze-on-cluster может получать манёвры и расстояния от телефона. Если они недоступны, служба запрашивает данные у BMW. Вывод карты на проекцию экспериментальный.<br>
   [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps)
 
-  - **CarsMoto Maps** · `main`<br>
+  - **CarsMoto Maps** · `main` · `ID7`<br>
     Версия с профилем Яндекса и ручным сдвигом карты по горизонтали с шагом в один пиксель. Есть русский интерфейс. Заменяет оригинальные компоненты Maps on Cluster.<br>
     [Carsmoto/MGU-Apps](https://github.com/Carsmoto/MGU-Apps)
 
-  - **Ручная калибровка CarPlay** · `Releases`<br>
+  - **Ручная калибровка CarPlay** · `Releases` · `ID7`<br>
     Показывает исходный кадр и позволяет настроить разрешение, масштаб и сдвиг по обеим осям. Заменяет компоненты Maps on Cluster. В сборке используется waze-on-cluster 0.14.18. В оригинале с версии 0.16.0 можно получать манёвры напрямую от телефона.<br>
     [Vlad95v/yandex-maps-mgu](https://github.com/Vlad95v/yandex-maps-mgu)
 
-  - **Yandex Map Fix для старых версий** · `main`<br>
+  - **Yandex Map Fix для старых версий** · `main` · `ID7`<br>
     Центрирует карту Яндекса в CarPlay. По данным автора, начиная с waze-on-cluster 0.15.0 отдельное исправление обычно не требуется.<br>
     [CEBEP-SPB/MGUAPPS](https://github.com/CEBEP-SPB/MGUAPPS)
 
-  - **Yandex Safe Area** · `main`<br>
+  - **Yandex Safe Area** · `main` · `ID7`<br>
     Сдвигает область подсказок CarPlay для Яндекса. Изменение затрагивает и другие навигаторы. Перед установкой проверьте совместимость со своей версией waze-on-cluster.<br>
     [Dimanqe/cluster-yandex-safearea-fix](https://github.com/Dimanqe/cluster-yandex-safearea-fix)
 
-- **Cluster Nav Card** · `main`<br>
+- **Cluster Nav Card** · `main` · `ID7`<br>
   Показывает поверх карты стрелку, расстояние, улицу и полосы. Требует Maps on Cluster. Автор описывает работу с Apple Maps и Google Maps. Поддержку Яндекса уточняйте отдельно.<br>
   [SPRNV4/mgu-apps](https://github.com/SPRNV4/mgu-apps)
 
-- **Cockpit+** · `Releases`<br>
+- **Cockpit+** · `Releases` · `ID7`<br>
   Для приборки KOMBI4. Показывает карту по центру или на весь экран с плавным переходом к шкалам. Добавляет боковые виджеты, подсказки манёвров и время прибытия.<br>
   [Hyperionism/idrive7-cockpit-plus](https://github.com/Hyperionism/idrive7-cockpit-plus)
 
-  - **CarPlay Plus для KOMBI4** · `Releases`<br>
+  - **CarPlay Plus для KOMBI4** · `Releases` · `ID7`<br>
     Вариант Cockpit+ с дневным и ночным оформлением виджетов и интеграцией CarPlay Cards Pro. Использует тот же идентификатор приложения, что и Cockpit+. Оформление дорог задаёт навигатор. В инструкциях встречаются адреса разных сборок. Для этой версии выбирайте релизы xyNo1.<br>
     [xyNo1/idrive7-CarPlay-plus](https://github.com/xyNo1/idrive7-CarPlay-plus)
 
-- **CarPlay Map Cluster** · `main`<br>
+- **CarPlay Map Cluster** · `main` · `ID7`<br>
   Вырезает область карты из CarPlay Dashboard и выводит её на приборку. Положение карты зависит от раскладки Dashboard.<br>
   [Brusk-eng/carplay-map-cluster](https://github.com/Brusk-eng/carplay-map-cluster)
 
-- **Waze HUD** · `Releases`<br>
+- **Waze HUD** · `Releases` · `ID7`<br>
   Выводит карту Waze на приборку. Считывает подсказку с изображения CarPlay, чтобы показать стрелку и расстояние на штатной проекции BMW.<br>
   [JustAnotherPU/waze-hud](https://github.com/JustAnotherPU/waze-hud)
 
-- **MGU Yandex Navigation** · `main`<br>
+- **MGU Yandex Navigation** · `main` · `ID7`<br>
   Экспериментальные Яндекс Карты на центральном экране без CarPlay. Есть дневная и ночная темы, поиск и построение маршрута. Нужны свои ключи API Яндекса. В версии 0.2.2 отсутствуют подсказки поворотов, вывод на приборку и HUD.<br>
   [arenaren999/mgu-yandex-navigation](https://github.com/arenaren999/mgu-yandex-navigation)
 
-- **BMW Navigation HUD** · `Releases`<br>
+- **BMW Navigation HUD** · `Releases` · `ID7`<br>
   Манёвры, расстояние и время прибытия на штатной проекции через CarPlay. Для Amap предусмотрены подсказки по полосам и схемы развязок. Для карты перекрёстка нужна изменённая версия Maps on Cluster. Поддержка Яндекса не подтверждена.<br>
   [Uiisland/bmw-navigation-hud](https://github.com/Uiisland/bmw-navigation-hud)
 
-- **CarPlay Cards Pro** · `Releases`<br>
+- **CarPlay Cards Pro** · `Releases` · `ID7`<br>
   Распознаёт на экране CarPlay подсказки манёвров, полосы и схемы развязок. Показывает их на приборке с дневным или ночным оформлением. Автор адаптировал распознавание для Amap и Baidu. Поддержка Яндекса не подтверждена. Ищите в инструментах магазина. Нужны cluster-render и waze-on-cluster.<br>
   [EMUHUME/BMW-iD7-CarPlay-Cards-Pro](https://github.com/EMUHUME/BMW-iD7-CarPlay-Cards-Pro)
 
-- **KER AA Map** · `main`<br>
+- **KER AA Map** · `main` · `ID7`<br>
   Переносит область карты Android Auto с центрального экрана на приборку. Позволяет менять масштаб, положение и границы изображения в iDrive. Нужны KER AA Map, KER AA Map Toggle и cluster-render.<br>
   [ker7123/ker_aa_map](https://github.com/ker7123/ker_aa_map)
 
@@ -180,35 +182,35 @@
 
 > **Откуда берётся ограничение скорости.** SpeedCAM и [«Яндекс Стрелка»](https://github.com/istt1899/x3) показывают известный лимит у камеры при приближении к ней. Speed Shift читает текущее ограничение у автомобиля, если BMW передаёт его в MGU. Две версии Speed Limit используют карты Грузии и Румынии. Покрытие России для них не заявлено. Сверяйтесь с дорожными знаками.
 
-- **SpeedCAM** · `Releases`<br>
+- **SpeedCAM** · `Releases` · `ID7`<br>
   Предупреждает о камерах, показывает расстояние, тип контроля и известный лимит у камеры. Есть карта на центральном экране, русский голос и офлайн-база для России. Можно выбрать приборку, проекцию или оба экрана и проверить вывод без звука. Версию 0.9.108 автор проверил в эмуляторе.<br>
   [skalitov-bit/bmwcaminfo](https://github.com/skalitov-bit/bmwcaminfo)
 
-- **Speed Shift** · `Пакет`<br>
+- **Speed Shift** · `Пакет` · `ID7`<br>
   Рисует знак ограничения на приборке поверх карты BMW или Waze. Лимит поступает от автомобиля. В версии 1.5.6 без этих данных знак скрывается. Есть индикация переключения передач. Файлы .mgu и .tgz лежат в Releases. В ветке main исходники приложения отсутствуют.<br>
   [AnudeepPamidi1/speed-shift](https://github.com/AnudeepPamidi1/speed-shift)
 
-- **Speed Cameras и GPS Probe** · `main`<br>
+- **Speed Cameras и GPS Probe** · `main` · `ID7`<br>
   Выводит на HUD расстояние до камеры и ограничение у неё. Встроенная офлайн-база OpenStreetMap охватывает Санкт-Петербург и Ленинградскую область. GPS Probe позволяет проверить, получает ли MGU координаты.<br>
   [sashkosanta-web/bmw-cameras](https://github.com/sashkosanta-web/bmw-cameras)
 
-- **Speed Limit România** · `main`<br>
+- **Speed Limit România** · `main` · `ID7`<br>
   Версия Speed Limit с офлайн-картой Румынии. По GPS определяет ограничение на текущей дороге и показывает его на приборке или проекции. Покрытия России нет.<br>
   [metil31/idrive7-speed-limit-romania](https://github.com/metil31/idrive7-speed-limit-romania)
 
-- **Radar HUD** · `main`<br>
+- **Radar HUD** · `main` · `ID7`<br>
   Переносит на проекцию BMW плитку HUD Speed с камерой, лимитом и расстоянием. Нужен iPhone. Плитка должна быть видна в CarPlay Dashboard.<br>
   [leytis/HUD_Radar](https://github.com/leytis/HUD_Radar)
 
-- **Speed Limit, Spotify и M-Copilot** · `main`<br>
+- **Speed Limit, Spotify и M-Copilot** · `main` · `ID7`<br>
   Speed Limit определяет лимит текущей дороги по GPS и офлайн-карте Грузии. Выводит знак на HUD или поверх карты на приборке. В сборнике также есть Spotify Connect и помощник M-Copilot.<br>
   [hexlay/idrive7-custom-apps](https://github.com/hexlay/idrive7-custom-apps)
 
-- **BimmerVision** · `Releases`<br>
+- **BimmerVision** · `Releases` · `ID7` · `ID8 (отдельная бета для x86-64)`<br>
   Пишет видео с четырёх штатных камер на USB-накопитель. Требуется система кругового обзора Surround View.<br>
   [Hexphase/BimmerVision](https://github.com/Hexphase/BimmerVision)
 
-- **Fuel MGU · Где бензин** · `main`<br>
+- **Fuel MGU · Где бензин** · `main` · `ID7` · `ID8 (по манифесту, без проверки на машине)`<br>
   Ищет ближайшую заправку по координатам автомобиля и выводит информацию на приборку или HUD. Прототип.<br>
   [arudmin/mgugdebenz](https://github.com/arudmin/mgugdebenz)
 
@@ -220,59 +222,59 @@
 
 > Перед установкой проверьте тип приборки. После смены темы убедитесь, что видны скорость, штатные предупреждения и подсказки навигации.
 
-- **Bimmer Lab** · `main`<br>
+- **Bimmer Lab** · `main` · `ID7`<br>
   Темы GT3, M, Sport и Retro. Отдельное оформление для разных режимов езды и виджеты проекции.<br>
   [bimmer-lab/apps](https://github.com/bimmer-lab/apps)
 
-  - **M340i Track** · `main`<br>
+  - **M340i Track** · `main` · `ID7`<br>
     Вариант Bimmer Lab с отдельным макетом M340i и двумя тахометрами. Для каждой боковой панели можно выбрать перегрузки, давление в шинах, температуры или музыку.<br>
     [JustG20/g20-sport-plus-cluster](https://github.com/JustG20/g20-sport-plus-cluster)
 
-- **idv7lol** · `Releases`<br>
+- **idv7lol** · `Releases` · `ID7`<br>
   Редактор тем для Windows и macOS, симулятор приборки и галерея готовых вариантов. Темы можно предварительно посмотреть на компьютере.<br>
   [ALMSTRA/idv7lol](https://github.com/ALMSTRA/idv7lol)
 
-- **Cluster Centre, Info и Layouts** · `main`<br>
+- **Cluster Centre, Info и Layouts** · `main` · `ID7`<br>
   Свои страницы между шкалами, показатели поверх карты и полная замена оформления.<br>
   [eroobeeroo/idrive7-cluster-info](https://github.com/eroobeeroo/idrive7-cluster-info)
 
-- **E39 M5** · `main`<br>
+- **E39 M5** · `main` · `ID7`<br>
   Классические шкалы M5 и анимированные стрелки на цифровой приборке.<br>
   [markoni1408/mgu-e39-m5-cluster](https://github.com/markoni1408/mgu-e39-m5-cluster)
 
-- **Custom Cluster и Live2D** · `main`<br>
+- **Custom Cluster и Live2D** · `main` · `ID7`<br>
   Оформление в стиле Buick Grand National и спортивный вид со штатной картой при навигации. Для анимированного персонажа на проекции нужна модель Live2D.<br>
   [james10424/idrive7-custom](https://github.com/james10424/idrive7-custom)
 
-- **Custom Logo** · `main`<br>
+- **Custom Logo** · `main` · `ID7`<br>
   Статичный логотип на приборке DKOMBI4. Размер и положение меняются через iDrive. Предварительная сборка.<br>
   [ovcearsasha-svg/custom-logo](https://github.com/ovcearsasha-svg/custom-logo)
 
-- **EVAHUD** · `Исходники`<br>
+- **EVAHUD** · `Исходники` · `ID7`<br>
   Приборка и HUD в стиле Evangelion с разным оформлением для Sport, Comfort и Eco Pro. Для сборки понадобятся шрифты и SDK.<br>
   [PenguinDukeYDAuto/idrive7-EVAHUD](https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD)
 
-- **F-Series Cluster** · `main`<br>
+- **F-Series Cluster** · `main` · `ID7`<br>
   Аналоговые шкалы в стиле BMW F10, F15 и F25 с оранжевой подсветкой на цифровой приборке. Автор проверял оформление только на стенде.<br>
   [p0nyque/mgu-custom-obd-indicators](https://github.com/p0nyque/mgu-custom-obd-indicators)
 
-- **Bleach Cluster** · `main`<br>
+- **Bleach Cluster** · `main` · `ID7`<br>
   Две темы по мотивам Bleach с показаниями автомобиля. Требуется cluster-render. Автор проверил сборку локально, работа на машине пока не подтверждена.<br>
   [gladiator175/bleach-mgu-gauges](https://github.com/gladiator175/bleach-mgu-gauges)
 
-- **KurdBimmer Themes** · `main`<br>
+- **KurdBimmer Themes** · `main` · `ID7`<br>
   18 полноэкранных тем для iDrive 7. Автор проверял их на G20. Интерфейс на курдском языке (сорани).<br>
   [FDX100/KB](https://github.com/FDX100/KB)
 
-- **Roiteam Cluster Themes** · `main`<br>
+- **Roiteam Cluster Themes** · `main` · `ID7`<br>
   24 темы с переключением по режиму езды. В отдельных темах доступны карта BMW или телефона, подсказки манёвров и предупреждения о стационарных камерах по данным OpenStreetMap.<br>
   [onurciner/roi-cluster](https://github.com/onurciner/roi-cluster)
 
-- **Cluster Threeads** · `main`<br>
+- **Cluster Threeads** · `main` · `ID7`<br>
   Карта телефона занимает две трети приборки. Справа видны скорость, обороты и данные поездки. При наличии данных о маршруте доступны манёвры, полосы и время прибытия. Повороты можно вывести на проекцию. Нужен Maps on Cluster. Автор проверял тему на дизельном X5 G05.<br>
   [adivro-hub/Cluster-threeads](https://github.com/adivro-hub/Cluster-threeads)
 
-- **Zeiger и Blitzer** · `main`<br>
+- **Zeiger и Blitzer** · `main` · `ID7`<br>
   Темы Zeiger для Live Cockpit Professional 12,3″. В некоторых темах виден лимит, если его распознала штатная камера. Автор проверял Zeiger на G20. Нужен cluster-render. Отдельное приложение Blitzer предупреждает о камерах в Сербии и соседних странах. Покрытие России не заявлено.<br>
   [vucko-adv/apps](https://github.com/vucko-adv/apps)
 
@@ -284,43 +286,43 @@
 
 > Авторы проектов называют приборную панель **cluster** или **KOMBI**. Для вывода информации на лобовое стекло нужна штатная проекция **HUD**.
 
-- **Cluster+** · `Releases`<br>
+- **Cluster+** · `Releases` · `ID7`<br>
   Добавляет к штатным шкалам показания мощности, температуры и выбранной передачи. Здесь опубликованы готовые пакеты Cluster+.<br>
   [chyiz/mgu-apps](https://github.com/chyiz/mgu-apps)
 
-  - **Исходный код Cluster+** · `Исходники`<br>
+  - **Исходный код Cluster+** · `Исходники` · `ID7`<br>
     Код и документация для разработчиков. Для установки через MGU Store используйте готовые выпуски chyiz/mgu-apps.<br>
     [chyiz/idrive7-cluster-plus](https://github.com/chyiz/idrive7-cluster-plus)
 
-- **M Track и Shift Lights** · `main`<br>
+- **M Track и Shift Lights** · `main` · `ID7`<br>
   Спортивное оформление приборки, подсказки переключения передач, давление наддува и температуры.<br>
   [pinguinooo/idrive7-apps](https://github.com/pinguinooo/idrive7-apps)
 
-- **Gear on Cluster** · `main`<br>
+- **Gear on Cluster** · `main` · `ID7`<br>
   Отображение текущей передачи D1–D8 на приборке G20.<br>
   [sergshamiryan/mgu-gear-cluster](https://github.com/sergshamiryan/mgu-gear-cluster)
 
-- **Сигналы поворота и слепых зон** · `Releases`<br>
+- **Сигналы поворота и слепых зон** · `Releases` · `ID7`<br>
   Показывает на проекции поворотники, предупреждения о слепых зонах, передачу и запас хода.<br>
   [mlurker/bmw-idrive7-apps](https://github.com/mlurker/bmw-idrive7-apps)
 
-- **Поворотники на HUD, автозапуск карты CarPlay и «Строб»** · `main`<br>
+- **Поворотники на HUD, автозапуск карты CarPlay и «Строб»** · `main` · `ID7`<br>
   Стрелки поворотников на проекции и индикатор прогрева масла на приборке. Автозапуск карты через Vizualyse Cast и hook111 автор проверил с Яндексом на X7 G07. «Задний привод» временно отключает полный привод на X5 G05 и X6 G06 с блоком VIP 0F2520. «Строб» поочерёдно включает фары или противотуманки слева и справа. Автор проверил его на X6 G06. Используйте «Строб» только на закрытой площадке для шоу. Штатный ближний свет при этом может погаснуть.<br>
   [asloocod/bmw-mgu-apps-public](https://github.com/asloocod/bmw-mgu-apps-public)
 
-- **Customizer** · `main`<br>
+- **Customizer** · `main` · `ID7`<br>
   Индикатор режима движения с настройкой цвета, положения и размера. Есть профили водителей.<br>
   [glnulled/bmw-apps](https://github.com/glnulled/bmw-apps)
 
-- **GearHUD** · `main`<br>
+- **GearHUD** · `main` · `ID7`<br>
   Показывает выбранную передачу в режимах D, S и M на приборке, проекции или сразу на обоих экранах. Можно выбрать цвета и ночную яркость.<br>
   [rubenrios/gearhud](https://github.com/rubenrios/gearhud)
 
-- **barin-fuel** · `main`<br>
+- **barin-fuel** · `main` · `ID7`<br>
   Добавляет к штатным шкалам средний расход, остаток топлива в литрах и температуру масла при прогреве. Подходит тем, кто хочет сохранить заводское оформление.<br>
   [barinOdUa/bmwcluster](https://github.com/barinOdUa/bmwcluster)
 
-- **Roiteam Cluster Media** · `main`<br>
+- **Roiteam Cluster Media** · `main` · `ID7`<br>
   Добавляет обложку и текст песни к штатной приборке. Можно включить предупреждение о стационарной камере впереди. Для него нужны данные GPS и сведения о камерах.<br>
   [onurciner/roi-cluster-assistant](https://github.com/onurciner/roi-cluster-assistant)
 
@@ -332,63 +334,63 @@
 
 > В одном сборнике могут быть средства чтения и изменения настроек автомобиля. Перед сбросом ошибок сохраните коды и проверьте назначение выбранного инструмента.
 
-- **Car Care и Drive Log** · `main`<br>
+- **Car Care и Drive Log** · `main` · `ID7`<br>
   Настраиваемые интервалы обслуживания, журнал поездок и мониторинг ошибок.<br>
   [arefahmad/idrive7-apps](https://github.com/arefahmad/idrive7-apps)
 
-- **Paget96 Garage** · `Releases`<br>
+- **Paget96 Garage** · `Releases` · `ID7` · `ID8 (Datalog, Health, Electric, Lights, Exhaust)`<br>
   Параметры двигателя, состояние автомобиля, управление светом и выхлопной заслонкой.<br>
   [Paget96/Paget96-Garage](https://github.com/Paget96/Paget96-Garage)
 
-- **BimmerApps (ранее Woody Apps)** · `main`<br>
+- **BimmerApps (ранее Woody Apps)** · `main` · `ID7`<br>
   Записывает поездки и видео, показывает параметры автомобиля и ошибки. Есть виджеты для проекции. Автор разрабатывает приложения на M3 G80.<br>
   [WoodyCode23/bimmerapps](https://github.com/WoodyCode23/bimmerapps)
 
-- **Engine Care и Hybrid Cost** · `Releases`<br>
+- **Engine Care и Hybrid Cost** · `Releases` · `ID7`<br>
   Контроль параметров двигателя и расходов подключаемого гибрида. Есть управление подогревом руля, AirPlay и ТВ. Проверьте поддержку своей силовой установки.<br>
   [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps)
 
-- **OBD Bridge** · `main`<br>
+- **OBD Bridge** · `main` · `ID7`<br>
   Подключает диагностику BM3 через точку доступа автомобиля. Перед установкой выберите в сборнике именно OBD Bridge.<br>
   [Noahbg/mgu-apps](https://github.com/Noahbg/mgu-apps)
 
-- **Sideways** · `Исходники`<br>
+- **Sideways** · `Исходники` · `ID7` · `ID8`<br>
   Телеметрия дрифта для трека. Здесь сохранена копия исходного кода. Готовых пакетов в этой копии нет.<br>
   [jaimeen77-cmyk/sideways](https://github.com/jaimeen77-cmyk/sideways)
 
-- **DPF Monitor** · `main`<br>
+- **DPF Monitor** · `main` · `ID7`<br>
   Показывает загрузку сажевого фильтра, статус и историю регенераций дизеля. Есть уведомления на приборке. Автор проверял приложение на X5 G05 25d.<br>
   [sas46/idrive7_dpf_app](https://github.com/sas46/idrive7_dpf_app)
 
-- **VMGauge** · `main`<br>
+- **VMGauge** · `main` · `ID7`<br>
   Выводит на центральный экран наддув, температуры, давление масла и другие параметры двигателя и трансмиссии. Набор доступных показаний зависит от блоков автомобиля.<br>
   [daniloz095/vmgauge](https://github.com/daniloz095/vmgauge)
 
-- **Main Data** · `main`<br>
+- **Main Data** · `main` · `ID7`<br>
   Сводит на одном экране запас топлива и температуры двигателя и АКПП. Сравнивает VIN из двух блоков, если оба ответили. Интерфейс на русском.<br>
   [leks1107/main-data-mgu](https://github.com/leks1107/main-data-mgu)
 
-- **Cockpit** · `main`<br>
+- **Cockpit** · `main` · `ID7`<br>
   Показания двигателя, замеры разгона, журнал поездок, настройки сидений и подсветки. Автор проверял приложение на G26 M440i xDrive.<br>
   [snorkmitzumi/idrive-apps](https://github.com/snorkmitzumi/idrive-apps)
 
-- **Terrain Monitor · xDrive Offroad Pro** · `Releases`<br>
+- **Terrain Monitor · xDrive Offroad Pro** · `Releases` · `ID7`<br>
   Показывает крен, тангаж, пробуксовку колёс и параметры полного привода. Есть русский интерфейс. Доступность показаний и камер зависит от комплектации.<br>
   [usbkrapal/xdrive-offroad-pro](https://github.com/usbkrapal/xdrive-offroad-pro)
 
-- **Track Day Mode** · `main`<br>
+- **Track Day Mode** · `main` · `ID7`<br>
   Сводка для трека на одном экране. Показывает давление и температуру шин, параметры масла, коробки и наддува. Автор ориентировался на M240i G42 с B58.<br>
   [juaneteavilan-spec/track-day-mode](https://github.com/juaneteavilan-spec/track-day-mode)
 
-- **Пробег и расход** · `main`<br>
+- **Пробег и расход** · `main` · `ID7`<br>
   Рассчитывает пройденное расстояние по скорости и времени, показывает статистику поездок и расход топлива. Поддерживает русский язык.<br>
   [kruglofed/kf-bmw-apps](https://github.com/kruglofed/kf-bmw-apps)
 
-- **Logger** · `Releases`<br>
+- **Logger** · `Releases` · `ID7`<br>
   Строит графики параметров двигателя, сохраняет журнал в CSV и позволяет скачать его на телефон по QR-коду. Версия экспериментальная. Набор показаний зависит от блока управления двигателем и прошивки. Для графики нужен источник cauliflowermossgrape/idrive7-apps.<br>
   [skalitov-bit/logger](https://github.com/skalitov-bit/logger)
 
-- **M Suits и Center Gear Overlay** · `main`<br>
+- **M Suits и Center Gear Overlay** · `main` · `ID7` · `ID8 (только M Suits)`<br>
   M Suits показывает параметры двигателя, строит графики за пять минут, выгружает данные в CSV, измеряет разгон и читает ошибки. Center Gear Overlay выводит передачу поверх штатных шкал и требует cluster-render.<br>
   [openringlabs/m-apps](https://github.com/openringlabs/m-apps)
 
@@ -400,43 +402,43 @@
 
 > Для части приложений нужен интернет на головном устройстве или собственный медиасервер. Смотрите видео на стоянке.
 
-- **RideTube** · `Releases`<br>
+- **RideTube** · `Releases` · `ID7`<br>
   YouTube для iDrive с авторизацией, подписками, историей и плейлистами.<br>
   [JustAnotherPU/ridetube](https://github.com/JustAnotherPU/ridetube)
 
-  - **RideTube от andrug05** · `Releases`<br>
+  - **RideTube от andrug05** · `Releases` · `ID7`<br>
     Сборка YouTube-клиента с отдельными настройками подключения для плеера и управлением со смартфона. Устанавливается вместо оригинального RideTube и его службы.<br>
     [andrug05/tubevpn](https://github.com/andrug05/tubevpn)
 
-- **TIDAL** · `Releases`<br>
+- **TIDAL** · `Releases` · `ID7`<br>
   Музыка, клипы, избранное и плейлисты TIDAL. Обложка и прогресс трека выводятся на приборку.<br>
   [cosminmocan/idrive7-tidal](https://github.com/cosminmocan/idrive7-tidal)
 
-- **PllanaCast** · `Releases`<br>
+- **PllanaCast** · `Releases` · `ID7`<br>
   Экспериментальный приёмник AirPlay для iDrive 7.<br>
   [pllanaio/bmw-airplay](https://github.com/pllanaio/bmw-airplay)
 
-- **MGU Browser** · `Releases`<br>
+- **MGU Browser** · `Releases` · `ID7`<br>
   Браузер с управлением через iDrive. Его движок нужен для Lampa.<br>
   [pllanaio/mgu-browser](https://github.com/pllanaio/mgu-browser)
 
-- **Lampa** · `Releases`<br>
+- **Lampa** · `Releases` · `ID7`<br>
   Клиент для просмотра фильмов и сериалов с управлением шайбой или касанием. Понадобится движок из pllanaio/mgu-browser.<br>
   [usbkrapal/mgu-lampa](https://github.com/usbkrapal/mgu-lampa)
 
-- **MGU Media Client для Jellyfin** · `main`<br>
+- **MGU Media Client для Jellyfin** · `main` · `ID7`<br>
   Воспроизводит видео с собственного сервера Jellyfin. На стоянке можно выбрать вывод на приборку или HUD.<br>
   [leschi/mgu-media-client](https://github.com/leschi/mgu-media-client)
 
-- **Moonride** · `Releases`<br>
+- **Moonride** · `Releases` · `ID7`<br>
   Транслирует игры и рабочий стол компьютера на экран BMW. Для запуска понадобятся дополнительные компоненты из инструкции автора.<br>
   [JustAnotherPU/moonride](https://github.com/JustAnotherPU/moonride)
 
-- **Cast to Cluster** · `Releases`<br>
+- **Cast to Cluster** · `Releases` · `ID7`<br>
   Транслирует изображение на центральный экран, приборку или проекцию. С hook111 выводит второй экран CarPlay с картой. Можно менять масштаб, центрировать карту и включать карточки манёвров и времени в пути. Работа подсказок и автоматической смены дневного и ночного режимов зависит от навигатора и версии CarPlay.<br>
   [Vizualyse/idrive-apps](https://github.com/Vizualyse/idrive-apps)
 
-- **Drive-In для Plex** · `main`<br>
+- **Drive-In для Plex** · `main` · `ID7`<br>
   Клиент для собственной медиатеки Plex на центральном экране. Есть поиск и продолжение просмотра. Автор проверял приложение в эмуляторе.<br>
   [clucraft/plex-idrive](https://github.com/clucraft/plex-idrive)
 
@@ -448,23 +450,23 @@
 
 > Здесь собраны инструменты для главного экрана и проверки состояния головного устройства.
 
-- **CarPlay WAN Monitor** · `main`<br>
+- **CarPlay WAN Monitor** · `main` · `ID7`<br>
   Показывает состояние соединения CarPlay, сетевых интерфейсов и объём трафика. Настройки сети остаются без изменений.<br>
   [Resul9704/MGU-CarPlay-WAN-Monitor](https://github.com/Resul9704/MGU-CarPlay-WAN-Monitor)
 
-- **iDrive Monitor** · `Releases`<br>
+- **iDrive Monitor** · `Releases` · `ID7`<br>
   В фоне следит за загрузкой процессора и расходом памяти MGU. При нехватке ресурсов показывает уведомление. В этом же источнике есть Node.js 22 для Moonride и RideWatch. Русская версия монитора доступна в сборнике shakhid.<br>
   [JustAnotherPU/mgu-apps](https://github.com/JustAnotherPU/mgu-apps)
 
-- **System Monitor** · `main`<br>
+- **System Monitor** · `main` · `ID7`<br>
   Загрузка процессора и расход оперативной памяти головного устройства.<br>
   [hexlay/idrive7-system-monitor](https://github.com/hexlay/idrive7-system-monitor)
 
-- **MGU Storage Monitor** · `USB`<br>
+- **MGU Storage Monitor** · `USB` · `ID7`<br>
   Показывает свободное, занятое и зарезервированное место в файловой системе MGU. Работает только на чтение. Для установки автор рекомендует USB-архив из релиза.<br>
   [BMWEnthusiastUK/mgu-storage-monitor](https://github.com/BMWEnthusiastUK/mgu-storage-monitor)
 
-- **MGU Widget App** · `Releases`<br>
+- **MGU Widget App** · `Releases` · `ID7`<br>
   Запускает установленные приложения из виджетов главного экрана iDrive. Каждому виджету можно назначить своё приложение. Тестовую версию проверяли на G01. Есть ограничения по прошивке.<br>
   [dorindumitras/mgu-widget-app](https://github.com/dorindumitras/mgu-widget-app)
 
@@ -474,31 +476,31 @@
 
 ## 💡 Комфорт, звук и умный дом
 
-- **Ambient Drive** · `main`<br>
+- **Ambient Drive** · `main` · `ID7`<br>
   Меняет цвет подсветки салона при смене режима езды или переводе селектора в M/S.<br>
   [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive)
 
-- **EQ Config** · `Releases`<br>
+- **EQ Config** · `Releases` · `ID7`<br>
   Профили эквалайзера, звуковая сцена и объёмный звук. Автор проверял с Harman Kardon.<br>
   [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config)
 
-- **Home Assistant** · `main`<br>
+- **Home Assistant** · `main` · `ID7`<br>
   Управление освещением умного дома из iDrive.<br>
   [markoni1408/mgu-homeassistant](https://github.com/markoni1408/mgu-homeassistant)
 
-- **RideWatch** · `Releases`<br>
+- **RideWatch** · `Releases` · `ID7`<br>
   Просмотр домашних камер на центральном экране. Поддерживает UniFi Protect и RTSP. Нужен сервер в домашней сети.<br>
   [JustAnotherPU/ridewatch](https://github.com/JustAnotherPU/ridewatch)
 
-- **BMW Weather** · `main`<br>
+- **BMW Weather** · `main` · `ID7`<br>
   Прогноз погоды Open-Meteo и виджет главного экрана. Интерфейс на румынском.<br>
   [flash8523/bmw-weather-mgu](https://github.com/flash8523/bmw-weather-mgu)
 
-- **Engine Sound** · `main`<br>
+- **Engine Sound** · `main` · `ID7`<br>
   Воспроизводит через динамики салона синтезированный звук двигателя. Звук зависит от оборотов, нагрузки и передачи. Автор разрабатывал приложение для G20 320d.<br>
   [loenne007/idrive-enginesound](https://github.com/loenne007/idrive-enginesound)
 
-- **BMW Weather Bridge** · `main`<br>
+- **BMW Weather Bridge** · `main` · `ID7`<br>
   Экспериментальный проект для штатного виджета погоды. Загружает прогноз, обновляет локальные данные и показывает диагностику. Вывод прогноза в штатном интерфейсе на машине пока не подтверждён.<br>
   [andrug05/bmwweather](https://github.com/andrug05/bmwweather)
 
@@ -510,27 +512,27 @@
 
 > Запускайте игры на стоянке. Перед установкой посмотрите, поддерживает ли игра управление шайбой iDrive или требует сенсорного экрана.
 
-- **PS Remote Play** · `USB`<br>
+- **PS Remote Play** · `USB` · `ID7`<br>
   Транслирует игры с PS4 и PS5 на центральный экран. Поддерживает подключение по локальной сети и через PSN. Настройка с телефона по QR-коду. Автор проверял сборку на G30 с iDrive 7. Для установки выберите отдельный USB-архив PS Remote Play в Releases.<br>
   [sashkafff-ai/bmw-g30-idrive7-apps](https://github.com/sashkafff-ai/bmw-g30-idrive7-apps)
 
-- **BMW Games** · `Releases`<br>
+- **BMW Games** · `Releases` · `ID7`<br>
   Гонки, пасьянс, блэкджек, змейка и другие игры с управлением через iDrive.<br>
   [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games)
 
-- **M Arcade** · `main`<br>
+- **M Arcade** · `main` · `ID7`<br>
   Шесть классических игр, включая 2048, сапёра и змейку. Есть таблица рекордов.<br>
   [iAbadia/idrive-games](https://github.com/iAbadia/idrive-games)
 
-- **Нарды и тетрис** · `main`<br>
+- **Нарды и тетрис** · `main` · `ID7`<br>
   Две офлайн-игры для iDrive 7. Описание на русском.<br>
   [mistergahan/mgu-backgammon](https://github.com/mistergahan/mgu-backgammon)
 
-- **Parked Games** · `main`<br>
+- **Parked Games** · `main` · `ID7`<br>
   Восемь мини-игр с управлением шайбой iDrive или касанием.<br>
   [MaxxxFoka/IDRIVE7GAMES](https://github.com/MaxxxFoka/IDRIVE7GAMES)
 
-- **Flappy Bird и Chrome Dino** · `main`<br>
+- **Flappy Bird и Chrome Dino** · `main` · `ID7` · `ID8 (проверка в симуляторе)`<br>
   Две отдельные аркады для iDrive 7 и 8 в одном источнике MGU Store. Игры можно устанавливать по отдельности.<br>
   [arudmin/mguapps](https://github.com/arudmin/mguapps)
 

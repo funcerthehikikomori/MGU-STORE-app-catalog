@@ -12,7 +12,8 @@ ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 OUT = ROOT / "export"
 ENTRY = re.compile(
-    r"- \*\*([^\n]+?)\*\* · `([^`\n]+)`<br>\n"
+    r"- \*\*([^\n]+?)\*\* · `([^`\n]+)`"
+    r"((?: · `ID[78](?: \([^`\n]+\))?`)*)<br>\n"
     r"  ([^\n]+)<br>\n"
     r"  \[([^\]\n]+)\]\(https://github\.com/([A-Za-z0-9-]+/[\w.-]+)\)"
 )
@@ -26,6 +27,7 @@ class Entry:
     description: str
     repo: str
     related: list = field(default_factory=list)
+    generations: list = field(default_factory=list)
 
 
 def between(text, key):
@@ -60,11 +62,12 @@ def parse(text):
             item = ENTRY.fullmatch(dedent(block) if nested else block)
             if not current or not item:
                 raise ValueError(f"Проверьте формат записи {block[:100]}")
-            title, channel, description, label, repo = item.groups()
+            title, channel, marks, description, label, repo = item.groups()
             if label != repo or repo.casefold() in seen:
                 raise ValueError(f"Повтор или несовпадение подписи и адреса {repo}")
             seen.add(repo.casefold())
-            entry = Entry(title, channel, description, repo)
+            generations = re.findall(r"`([^`]+)`", marks)
+            entry = Entry(title, channel, description, repo, generations=generations)
             if nested:
                 if parent is None:
                     raise ValueError(f"Нет основной карточки для {repo}")
@@ -99,12 +102,13 @@ def index(groups, stamp):
 
 
 def plain_entry(item):
-    return f"{item.title} · {item.channel}\n{item.description}\nhttps://github.com/{item.repo}"
+    heading = " · ".join([item.title, item.channel, *item.generations])
+    return f"{heading}\n{item.description}\nhttps://github.com/{item.repo}"
 
 
 def messages(groups, url, stamp, notice):
     # Leave room for the shared notice and never split an entry across messages.
-    limit = 4095 - len((f"BMW iDrive 7 · 999/999 · {stamp}\n{url}\n\n\n\n{notice}\n").encode("utf-16-le")) // 2
+    limit = 4095 - len((f"BMW iDrive 7 и 8 · 999/999 · {stamp}\n{url}\n\n\n\n{notice}\n").encode("utf-16-le")) // 2
     parts = []
     body = ""
     for group in groups.values():
@@ -123,7 +127,7 @@ def messages(groups, url, stamp, notice):
             body, new_heading = candidate, False
     parts.append(body)
     for i, body in enumerate(parts, 1):
-        msg = f"BMW iDrive 7 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}\n\n{notice}"
+        msg = f"BMW iDrive 7 и 8 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}\n\n{notice}"
         if len((msg + "\n").encode("utf-16-le")) // 2 > 4096:
             raise ValueError("Слишком длинная запись для Telegram")
         yield msg + "\n"
@@ -131,7 +135,8 @@ def messages(groups, url, stamp, notice):
 
 def html_entry(item):
     repo = escape(item.repo)
-    return (f'<strong>{escape(item.title)}</strong> · <small>{escape(item.channel)}</small><br>'
+    marks = "".join(f' · <small class="generation">{escape(mark)}</small>' for mark in item.generations)
+    return (f'<strong>{escape(item.title)}</strong> · <small>{escape(item.channel)}</small>{marks}<br>'
             f'{escape(item.description)}<br><a href="https://github.com/{repo}">{repo}</a>')
 
 
@@ -139,18 +144,21 @@ def printable(groups, url, stamp, notice):
     main, extra = totals(groups)
     chunks = ['''<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Приложения для BMW iDrive 7</title>
+<title>Приложения для BMW iDrive 7 и 8</title>
 <style>
 body{max-width:47rem;margin:auto;padding:1.2rem;color:#12253b;font:16px/1.5 system-ui,sans-serif}
 a{color:#0059ac;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2em;break-after:avoid}
 .project{display:block;padding:.8em 0;border-bottom:1px solid #d5dfe9;break-inside:avoid}
 ul{padding-left:1.35rem;margin-bottom:0}li{margin-top:.7em;break-inside:avoid}
 small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
+.generation{background:#edf2f6;color:#20384e;border-radius:.25em;padding:.1em .3em}
 @page{size:A4;margin:15mm}@media print{body{font-size:10pt;padding:0}nav{display:none}a{text-decoration:none}}
-</style><h1>BMW iDrive 7 · Приложения</h1>''',
+</style><h1>BMW iDrive 7 и 8 · Приложения</h1>''',
               f'<p>Редакция от {escape(stamp)} · <a href="{escape(url)}">Каталог на GitHub</a></p>',
               f'<p>Всего репозиториев — {main + extra}. Основных — {main}, дополнительных — {extra}. '
               'Варианты и исходники указаны под основной карточкой.</p>',
+              '<p>Метки ID7 и ID8 показывают поколение iDrive по данным автора. '
+              'В скобках указаны отдельные компоненты и версии.</p>',
               f'<p><small>{escape(notice)}</small></p>',
               '<p>В MGU Store откройте Settings → Add source. Введите адрес автора и проекта. '
               'Выберите Releases, Tags или ветку с указанным именем. Для USB и исходников '

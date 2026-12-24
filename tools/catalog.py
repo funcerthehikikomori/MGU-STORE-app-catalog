@@ -7,6 +7,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 from textwrap import dedent
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
@@ -106,7 +107,19 @@ def plain_entry(item):
     return f"{heading}\n{item.description}\nhttps://github.com/{item.repo}"
 
 
-def messages(groups, url, stamp, notice):
+def reference_links(text, groups, url):
+    seen = {f"https://github.com/{entry.repo}" for group in groups.values()
+            for item in group["items"] for entry in (item, *item.related)}
+    links = []
+    for label, target in re.findall(r"\[([^\]\n]+)\]\(([^\s)]+)\)", text):
+        href = url + target if target.startswith("#") else urljoin(url + "/blob/main/", target)
+        if href not in seen:
+            seen.add(href)
+            links.append((label, href))
+    return links
+
+
+def messages(groups, url, stamp, notice, links):
     # Leave room for the shared notice and never split an entry across messages.
     limit = 4095 - len((f"BMW iDrive 7 и 8 · 999/999 · {stamp}\n{url}\n\n\n\n{notice}\n").encode("utf-16-le")) // 2
     parts = []
@@ -126,6 +139,16 @@ def messages(groups, url, stamp, notice):
                 candidate = heading + "\n\n" + entry
             body, new_heading = candidate, False
     parts.append(body)
+    heading = "Ссылки и разделы каталога"
+    if links:
+        body = heading
+        for label, href in links:
+            line = f"\n\n{label}\n{href}"
+            if len((body + line).encode("utf-16-le")) // 2 > limit:
+                parts.append(body)
+                body = heading
+            body += line
+        parts.append(body)
     for i, body in enumerate(parts, 1):
         msg = f"BMW iDrive 7 и 8 · {i}/{len(parts)} · {stamp}\n{url}\n\n{body}\n\n{notice}"
         if len((msg + "\n").encode("utf-16-le")) // 2 > 4096:
@@ -140,7 +163,7 @@ def html_entry(item):
             f'{escape(item.description)}<br><a href="https://github.com/{repo}">{repo}</a>')
 
 
-def printable(groups, url, stamp, notice):
+def printable(groups, url, stamp, notice, links):
     main, extra = totals(groups)
     chunks = ['''<!doctype html><html lang="ru"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -175,7 +198,10 @@ small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
                 chunks.extend('<li>' + html_entry(child) + '</li>' for child in item.related)
                 chunks.append('</ul>')
             chunks.append('</div>')
-    chunks.append('</html>')
+    chunks.append('<h2>Ссылки и разделы каталога</h2><ul>')
+    for label, href in links:
+        chunks.append(f'<li>{escape(label)}<br><a href="{escape(href)}">{escape(href)}</a></li>')
+    chunks.append('</ul></html>')
     return "\n".join(chunks) + "\n"
 
 
@@ -214,14 +240,15 @@ def main():
         home = re.search(r"(https://github\.com/[\w.-]+/[\w.-]+)/issues/new\?", text)
         if not home:
             raise ValueError("В README отсутствует ссылка для предложений")
-        parts = list(messages(groups, home[1], stamp, notice))
+        links = reference_links(text, groups, home[1])
+        parts = list(messages(groups, home[1], stamp, notice, links))
         OUT.mkdir(exist_ok=True)
         for old in OUT.glob("telegram-[0-9][0-9]*.txt"):
             if re.fullmatch(r"telegram-\d+\.txt", old.name):
                 old.unlink()
         for i, message in enumerate(parts, 1):
             (OUT / f"telegram-{i:02}.txt").write_bytes(message.encode("utf-8"))
-        (OUT / "catalog.html").write_text(printable(groups, home[1], stamp, notice), encoding="utf-8")
+        (OUT / "catalog.html").write_text(printable(groups, home[1], stamp, notice, links), encoding="utf-8")
         print(f"В {OUT} сохранены версия для печати и сообщения для Telegram ({len(parts)})")
 
 

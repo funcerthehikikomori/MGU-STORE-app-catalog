@@ -1,5 +1,6 @@
 """Build the catalog index, iDrive views and offline exports from README.md."""
 import argparse
+import json
 import re
 import sys
 from dataclasses import dataclass, field, replace
@@ -11,6 +12,8 @@ from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
+ENGLISH = ROOT / "README.en.md"
+TRANSLATIONS = ROOT / "translations" / "en.json"
 OUT = ROOT / "export"
 GENERATIONS = ("ID7", "ID8")
 ENTRY = re.compile(
@@ -56,7 +59,8 @@ def parse(text):
             groups[current] = {"title": "", "items": []}
         elif current and block.startswith("## ") and not groups[current]["title"]:
             groups[current]["title"] = block[3:].strip()
-        elif current and (block.startswith("> ") or block == "[К разделам ↑](#contents)"):
+        elif current and (block.startswith("> ") or block in (
+                "[К разделам ↑](#contents)", "[Back to contents ↑](#contents)")):
             parent = None
             continue
         else:
@@ -116,32 +120,88 @@ def for_generation(groups, generation):
     return result
 
 
-def switcher(groups, views, active=None):
-    choices = {"Все": groups, **views}
+CHANNELS = {"Справка": "Guide", "Пакет": "Package", "Исходники": "Source code", "Уточнить": "Check first"}
+
+
+def english_groups(groups, translations):
+    """Keep URLs, generations, nesting and testing flags tied to the original cards."""
+    def translate_mark(mark):
+        name, _, detail = mark.partition(" (")
+        if not detail:
+            return name
+        qualifier = detail[:-1]
+        label = translations["labels"].get(qualifier, qualifier)
+        if label.count("🧪") != qualifier.count("🧪"):
+            raise ValueError(f"Проверьте метку 🧪 в переводе {mark}")
+        return f"{name} ({label})"
+
+    def translate(item):
+        entry = translations["projects"].get(item.repo)
+        if not entry:
+            print(f"Добавьте перевод {item.repo} в translations/en.json", file=sys.stderr)
+            entry = {"description": "English summary pending. Russian original — " + item.description}
+        return replace(item, title=entry.get("title", item.title), description=entry["description"],
+                       channel=CHANNELS.get(item.channel, item.channel),
+                       generations=[translate_mark(mark) for mark in item.generations],
+                       related=[translate(child) for child in item.related])
+
+    return {key: {"title": translations["sections"].get(key, group["title"]),
+                  "items": [translate(item) for item in group["items"]]}
+            for key, group in groups.items()}
+
+
+def filename(name, en):
+    return f"{name}.en.md" if en else f"{name}.md"
+
+
+LEGEND = {
+    "ru": "Автор назвал сборку экспериментальной или пока не подтвердил проверку на машине. "
+          "В скобках уточнены версия или функция. Отсутствие метки не гарантирует совместимость.",
+    "en": "The author describes the build as experimental or has yet to confirm in-car testing. "
+          "Check the version or feature in brackets. Unmarked entries may also be untested.",
+}
+
+
+def switcher(groups, views, active="README", en=False):
+    russian = filename(active, False)
+    english = filename(active, True)
+    language = (f"[Русский]({russian}) · **English**" if en
+                else f"**Русский** · [English]({english})")
     labels = []
-    for label, selected in choices.items():
+    for name, selected in {"README": groups, **views}.items():
+        label = ("All" if en else "Все") if name == "README" else name
         caption = f"**{label} ({sum(totals(selected))})**"
-        target = "README" if label == "Все" else label
-        if label != (active or "Все"):
-            caption = f"[{caption}]({target}.md)"
+        if name != active:
+            caption = f"[{caption}]({filename(name, en)})"
         labels.append(caption)
-    return "　·　".join(labels)
+    legend = "🧪 " + LEGEND["en" if en else "ru"]
+    return "\n\n".join([language, "　·　".join(labels), legend])
 
 
-def index(groups, stamp, views):
+def index(groups, stamp, views, en=False):
     main, extra = totals(groups)
-    lines = [f"**Всего репозиториев — {main + extra}** · **Разделов — {len(groups)}** · Редакция от {stamp}",
-             "", "| Раздел | Все | ID7 | ID8 |", "| --- | ---: | ---: | ---: |"]
+    if en:
+        summary = f"**{main + extra} repositories** · **{len(groups)} sections** · Updated {stamp}"
+        header = "| Section | All | ID7 | ID8 |"
+        total = "Total"
+        hint = (f"{main} main repositories and {extra} related repositories. "
+                "Select a number in the ID7 or ID8 column to open that section for your car.")
+    else:
+        summary = f"**Всего репозиториев — {main + extra}** · **Разделов — {len(groups)}** · Редакция от {stamp}"
+        header = "| Раздел | Все | ID7 | ID8 |"
+        total = "Итого"
+        hint = (f"Основных репозиториев — {main}, дополнительных — {extra}. "
+                "Числа в столбцах ID7 и ID8 открывают подборку по разделу.")
+    lines = [summary, "", header, "| --- | ---: | ---: | ---: |"]
     for key, group in groups.items():
         cells = [f"[{group['title']}](#{key})", str(sum(counts(group)))]
         for name, view in views.items():
-            cells.append(f"[{sum(counts(view[key]))}]({name}.md#{key})" if key in view else "—")
+            target = filename(name, en)
+            cells.append(f"[{sum(counts(view[key]))}]({target}#{key})" if key in view else "—")
         lines.append("| " + " | ".join(cells) + " |")
     totals_by_id = " | ".join(f"**{sum(totals(view))}**" for view in views.values())
-    lines.extend([f"| **Итого** | **{main + extra}** | {totals_by_id} |", "",
-                  f"Основных репозиториев — {main}, дополнительных — {extra}. "
-                  "Числа в столбцах ID7 и ID8 открывают подборку по разделу."])
-    return "\n\n" + "\n".join(lines) + "\n\n"
+    lines.extend([f"| **{total}** | **{main + extra}** | {totals_by_id} |", "", hint])
+    return "\n".join(lines)
 
 
 def markdown_entry(entry, indent=""):
@@ -151,30 +211,70 @@ def markdown_entry(entry, indent=""):
             f"{indent}  [{entry.repo}](https://github.com/{entry.repo})")
 
 
-def generation_page(name, groups, views, stamp, notice):
-    view = views[name]
-    lines = ["<!-- Автоматическая подборка. Правьте карточки в README.md. -->", "",
-             f"# BMW iDrive {name[-1]} · Приложения для MGU Store", "",
-             switcher(groups, views, active=name), "",
-             f"Подборка для **{name}** по данным авторов. В скобках указаны ограничения и отдельные компоненты. "
-             "Проверьте комплектацию и прошивку перед установкой. Тестируйте на стоянке.", "",
-             "[Как добавить источник](README.md#install) · [Как дополнить каталог](CONTRIBUTING.md)", "",
-             f"> {notice}", "", '<a name="contents"></a>', "", "## Содержание", "",
-             f"Репозиториев — {sum(totals(view))} · Редакция от {stamp}", ""]
-    if not view:
-        lines.append("Для этого поколения пока нет проектов.")
-    else:
-        lines.extend(["| Раздел | Репозитории |", "| --- | ---: |"])
-    for key, group in view.items():
-        lines.append(f"| [{group['title']}](#{key}) | {sum(counts(group))} |")
-    for key, group in view.items():
-        lines.extend(["", f'<a name="{key}"></a>', "", "## " + group["title"]])
+def project_sections(groups, en, filtered, notes=None):
+    back = "[Back to contents ↑](#contents)" if en else "[К разделам ↑](#contents)"
+    all_label = "All generations" if en else "Все поколения"
+    lines = []
+    for key, group in groups.items():
+        lines.extend([f'<a name="{key}"></a>', "", "## " + group["title"], ""])
+        if notes and key in notes:
+            lines.extend(["> " + notes[key], ""])
         for item in group["items"]:
-            lines.extend(["", markdown_entry(item)])
+            lines.extend([markdown_entry(item), ""])
             for child in item.related:
-                lines.extend(["", markdown_entry(child, "  ")])
-        lines.extend(["", f"[К разделам ↑](#contents) · [Все поколения](README.md#{key})"])
+                lines.extend([markdown_entry(child, "  "), ""])
+        link = f" · [{all_label}]({filename('README', en)}#{key})" if filtered else ""
+        lines.extend([back + link, ""])
+    return "\n".join(lines).rstrip()
+
+
+def generation_page(name, groups, views, stamp, notice, en=False):
+    view = views[name]
+    count = sum(totals(view))
+    if en:
+        intro = [f"# BMW iDrive {name[-1]} · Apps for MGU Store",
+                 f"**{name}** compatibility is based on the authors’ notes. Check equipment and firmware "
+                 "before installation. Test while parked.",
+                 "[How to add a source](README.en.md#install) · [Contribute](CONTRIBUTING.en.md)"]
+        contents, summary = "Contents", f"{count} repositories · Updated {stamp}"
+        header, empty = "| Section | Repositories |", "No listings for this generation yet."
+    else:
+        intro = [f"# BMW iDrive {name[-1]} · Приложения для MGU Store",
+                 f"Подборка для **{name}** по данным авторов. В скобках указаны ограничения и отдельные компоненты. "
+                 "Проверьте комплектацию и прошивку перед установкой. Тестируйте на стоянке.",
+                 "[Как добавить источник](README.md#install) · [Как дополнить каталог](CONTRIBUTING.md)"]
+        contents, summary = "Содержание", f"Репозиториев — {count} · Редакция от {stamp}"
+        header, empty = "| Раздел | Репозитории |", "Для этого поколения пока нет проектов."
+    lines = ["<!-- Generated by tools/catalog.py -->", "", intro[0], "",
+             switcher(groups, views, name, en), "", intro[1], "", intro[2], "",
+             f"> {notice}", "", '<a name="contents"></a>', "", f"## {contents}", "", summary, ""]
+    if not view:
+        lines.append(empty)
+    else:
+        lines.extend([header, "| --- | ---: |"])
+        for key, group in view.items():
+            lines.append(f"| [{group['title']}](#{key}) | {sum(counts(group))} |")
+        lines.extend(["", project_sections(view, en, filtered=True)])
     return "\n".join(lines) + "\n"
+
+
+def write_block(text, key, content):
+    start, end = between(text, key)
+    return text[:start] + "\n\n" + content + "\n\n" + text[end:]
+
+
+def pages(text, groups, stamp, en=False):
+    n, m = between(text, "notice")
+    notice = text[n:m].strip().removeprefix("> ").strip()
+    if not notice:
+        raise ValueError("Отсутствует памятка для читателей")
+    views = {name: for_generation(groups, name) for name in GENERATIONS}
+    text = write_block(text, "index", index(groups, stamp, views, en))
+    text = write_block(text, "filters", switcher(groups, views, en=en))
+    files = {ROOT / filename("README", en): text}
+    for name in views:
+        files[ROOT / filename(name, en)] = generation_page(name, groups, views, stamp, notice, en)
+    return files, notice
 
 
 def plain_entry(item):
@@ -182,14 +282,15 @@ def plain_entry(item):
     return f"{heading}\n{item.description}\nhttps://github.com/{item.repo}"
 
 
-def reference_links(text, groups, url):
+def reference_links(text, groups, url, en=False):
     seen = {f"https://github.com/{entry.repo}" for group in groups.values()
             for item in group["items"] for entry in (item, *item.related)}
     links = []
+    page = url + "/blob/main/README.en.md" if en else url
     for label, target in re.findall(r"\[([^\]\n]+)\]\(([^\s)]+)\)", text):
-        if re.fullmatch(r"ID[78]\.md#[\w-]+", target):
+        if re.fullmatch(r"ID[78](?:\.en)?\.md#[\w-]+", target):
             continue  # Per-section counts are just shortcuts within the index.
-        href = url + target if target.startswith("#") else urljoin(url + "/blob/main/", target)
+        href = page + target if target.startswith("#") else urljoin(url + "/blob/main/", target)
         if href not in seen:
             seen.add(href)
             links.append((label.strip("*"), href))
@@ -236,15 +337,20 @@ def messages(groups, url, stamp, notice, links):
 def html_entry(item, tag="div"):
     repo = escape(item.repo)
     ids = " ".join(mark.split()[0] for mark in item.generations)
+    experimental = " ".join(mark.split()[0] for mark in item.generations if "🧪" in mark)
     marks = "".join(f' · <small class="generation">{escape(mark)}</small>' for mark in item.generations)
-    return (f'<{tag} data-ids="{ids}"><strong>{escape(item.title)}</strong> · '
+    return (f'<{tag} data-ids="{ids}" data-experimental="{experimental}"><strong>{escape(item.title)}</strong> · '
             f'<small>{escape(item.channel)}</small>{marks}<br>'
             f'{escape(item.description)}<br><a href="https://github.com/{repo}">{repo}</a></{tag}>')
 
 
 FILTER_SCRIPT = r"""<script>
 const filters = document.querySelector('#filters');
-const search = filters.querySelector('input');
+const search = filters.querySelector('[type=search]');
+const flag = filters.querySelector('[type=checkbox]');
+const english = document.documentElement.lang === 'en';
+const language = document.querySelector('#language');
+const prefs = new URLSearchParams(location.search);
 const buttons = filters.querySelectorAll('button');
 const entries = [...document.querySelectorAll('[data-ids]')];
 const normalize = text => text.toLowerCase().replaceAll('ё', 'е');
@@ -256,7 +362,8 @@ function update() {
   const terms = normalize(search.value.trim()).split(/\s+/);
   let count = 0;
   entries.forEach((entry, i) => {
-    entry.hidden = !entry.dataset.ids.includes(selected.value) ||
+    const ids = flag.checked ? entry.dataset.experimental : entry.dataset.ids;
+    entry.hidden = !ids || !ids.includes(selected.value) ||
                    !terms.every(term => texts[i].includes(term));
     if (!entry.hidden) count++;
   });
@@ -269,26 +376,50 @@ function update() {
     section.hidden = nav[i].hidden = !size;
     nav[i].querySelector('span').textContent = size;
   });
+  const none = english ? 'No results. Try a different search or filter.'
+                       : 'Ничего не найдено. Измените запрос или фильтр.';
   document.querySelector('output').textContent = count
-    ? selected.textContent + ' · Найдено ' + count + ' из ' + entries.length
-    : 'Ничего не найдено. Измените запрос или выберите «Все».';
+    ? selected.textContent + (flag.checked ? ' 🧪' : '') + ' · ' + count + ' / ' + entries.length
+    : none;
+  language.search = new URLSearchParams({id: selected.value, lab: flag.checked ? '1' : '0'});
 }
+flag.checked = prefs.get('lab') === '1';
+const initial = [...buttons].find(b => b.value === prefs.get('id')) || buttons[0];
+buttons.forEach(b => b.setAttribute('aria-pressed', String(b === initial)));
 buttons.forEach(button => button.addEventListener('click', () => {
   buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
   update();
 }));
 search.addEventListener('input', update);
+flag.addEventListener('change', update);
 filters.hidden = false;
 update();
 </script>"""
 
 
-def printable(groups, url, stamp, notice, links):
+def printable(groups, url, stamp, notice, links, en=False):
     main, extra = totals(groups)
-    chunks = ['''<!doctype html><html lang="ru"><meta charset="utf-8">
+    if en:
+        lang, title = "en", "BMW iDrive 7 and 8 · Apps for MGU Store"
+        language_link = '<a id="language" href="catalog.html" lang="ru">Русский</a> · <b>English</b>'
+        search, placeholder, all_name = "Search", "Name, description or author", "All"
+        only, references = "Show 🧪 only", "Catalog links and sections"
+        summary = f"{main + extra} repositories · {main} main and {extra} related."
+        guide = ("In MGU Store, open Sources → Add source (Settings → Add source on older versions). "
+                 "Enter the owner and project. Select Releases, Tags or the named branch. "
+                 "For USB and source builds follow the project guide. Check compatibility before installing.")
+    else:
+        lang, title = "ru", "BMW iDrive 7 и 8 · Приложения для MGU Store"
+        language_link = '<b>Русский</b> · <a id="language" href="catalog.en.html" lang="en">English</a>'
+        search, placeholder, all_name = "Поиск", "Название, описание или автор", "Все"
+        only, references = "Только с меткой 🧪", "Ссылки и разделы каталога"
+        summary = f"Всего репозиториев — {main + extra}. Основных — {main}, дополнительных — {extra}."
+        guide = ("В MGU Store откройте Sources → Add source (в старых версиях Settings → Add source). "
+                 "Введите адрес автора и проекта. Выберите Releases, Tags или ветку с указанным именем. "
+                 "Для USB и исходников откройте инструкцию проекта. Перед установкой проверьте совместимость.")
+    chunks = [f'''<!doctype html><html lang="{lang}"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Приложения для BMW iDrive 7 и 8</title>
-<style>
+<title>{title}</title>''', '''<style>
 body{max-width:47rem;margin:auto;padding:1.2rem;color:#12253b;font:16px/1.5 system-ui,sans-serif}
 a{color:#0059ac;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2em;break-after:avoid}
 .project{padding:.8em 0;border-bottom:1px solid #d5dfe9;break-inside:avoid}
@@ -297,28 +428,24 @@ a{color:#0059ac;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2em;b
 button,input{font:inherit;background:white;border:1px solid #9dabc0;border-radius:.5em;padding:.6em .9em}
 button{cursor:pointer;font-weight:600;color:#0059ac}
 button[aria-pressed=true]{background:#0059ac;border-color:#0059ac;color:white}
-input{min-width:0;flex:1 1 16em}output{font-weight:600}
+input[type=search]{min-width:0;flex:1 1 16em}output{font-weight:600}
+label{flex-basis:100%;padding:.4em 0;cursor:pointer}input[type=checkbox]{accent-color:#0059ac}
 .project>div[hidden]+ul{padding:0;margin:0;list-style:none}
 ul{padding-left:1.35rem;margin-bottom:0}li{margin-top:.7em;break-inside:avoid}
 small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
 .generation{background:#edf2f6;color:#20384e;border-radius:.25em;padding:.1em .3em}
 @page{size:A4;margin:15mm}@media print{body{font-size:10pt;padding:0}nav,#filters{display:none}a{text-decoration:none}}
-</style><h1>BMW iDrive 7 и 8 · Приложения</h1>''',
-              f'<p>Редакция от {escape(stamp)} · <a href="{escape(url)}">Каталог на GitHub</a></p>',
-              '<div id="filters" role="group" aria-label="Поколение iDrive и поиск" hidden>'
-              '<button value="" aria-pressed="true">Все</button>'
+</style>''', f'<h1>{title}</h1><p>{language_link} · {escape(stamp)} · <a href="{escape(url)}">GitHub</a></p>',
+              f'<div id="filters" role="group" aria-label="iDrive · {search}" hidden>'
+              f'<button value="" aria-pressed="true">{all_name}</button>'
               '<button value="ID7" aria-pressed="false">ID7</button>'
               '<button value="ID8" aria-pressed="false">ID8</button>'
-              '<input type="search" aria-label="Поиск" placeholder="Название, описание или автор"></div>'
+              f'<input type="search" aria-label="{search}" placeholder="{placeholder}">'
+              f'<label><input type="checkbox"> {only}</label></div>'
               '<output aria-live="polite"></output>',
-              f'<p>Всего репозиториев — {main + extra}. Основных — {main}, дополнительных — {extra}. '
-              'Варианты и исходники указаны под основной карточкой.</p>',
-              '<p>Метки ID7 и ID8 показывают поколение iDrive по данным автора. '
-              'В скобках указаны отдельные компоненты и версии.</p>',
+              f'<p>{summary}</p><p>🧪 {LEGEND[lang]}</p>',
               f'<p><small>{escape(notice)}</small></p>',
-              '<p>В MGU Store откройте Sources → Add source (в старых версиях Settings → Add source). Введите адрес автора и проекта. '
-              'Выберите Releases, Tags или ветку с указанным именем. Для USB и исходников '
-              'откройте инструкцию проекта. Перед установкой проверьте совместимость.</p><nav>']
+              f'<p>{guide}</p><nav>']
     for key, g in groups.items():
         chunks.append(f'<a href="#{key}">{escape(g["title"])} · <span>{sum(counts(g))}</span></a>')
     chunks.append('</nav>')
@@ -332,7 +459,7 @@ small{color:#485e76}nav{line-height:1.8}strong{font-size:1.07em}
                 chunks.append('</ul>')
             chunks.append('</div>')
         chunks.append('</section>')
-    chunks.append('<h2>Ссылки и разделы каталога</h2><ul>')
+    chunks.append(f'<h2>{references}</h2><ul>')
     for label, href in links:
         chunks.append(f'<li>{escape(label)}<br><a href="{escape(href)}">{escape(href)}</a></li>')
     chunks.extend(['</ul>', FILTER_SCRIPT, '</html>'])
@@ -347,10 +474,6 @@ def main():
     mode.add_argument("--date", type=date.fromisoformat, help="дата редакции в формате YYYY-MM-DD")
     args = cli.parse_args()
     text = README.read_text(encoding="utf-8")
-    n, m = between(text, "notice")
-    notice = text[n:m].strip().removeprefix("> ").strip()
-    if not notice:
-        raise ValueError("Отсутствует памятка для читателей")
     groups = parse(text)
     a, b = between(text, "index")
     if args.check or args.export:
@@ -361,14 +484,15 @@ def main():
         stamp = date(year, month, day)
     else:
         stamp = args.date or date.today()
+    translations = json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
+    english = english_groups(groups, translations)
+    en_text = write_block(ENGLISH.read_text(encoding="utf-8"), "projects",
+                          project_sections(english, True, False, translations["notes"]))
+    en_stamp = stamp.isoformat()
+    en_files, en_notice = pages(en_text, english, en_stamp, en=True)
     stamp = stamp.strftime("%d.%m.%Y")
-    views = {name: for_generation(groups, name) for name in GENERATIONS}
-    updated = text[:a] + index(groups, stamp, views) + text[b:]
-    a, b = between(updated, "filters")
-    updated = updated[:a] + "\n\n" + switcher(groups, views) + "\n\n" + updated[b:]
-    files = {README: updated}
-    for name in views:
-        files[ROOT / f"{name}.md"] = generation_page(name, groups, views, stamp, notice)
+    files, notice = pages(text, groups, stamp)
+    files.update(en_files)
     for path, content in files.items():
         if path.exists() and path.read_text(encoding="utf-8") == content:
             continue
@@ -391,7 +515,10 @@ def main():
         for i, message in enumerate(parts, 1):
             (OUT / f"telegram-{i:02}.txt").write_bytes(message.encode("utf-8"))
         (OUT / "catalog.html").write_text(printable(groups, home[1], stamp, notice, links), encoding="utf-8")
-        print(f"В {OUT} сохранены версия для печати и сообщения для Telegram ({len(parts)})")
+        en_links = reference_links(en_text, english, home[1], en=True)
+        page = printable(english, home[1] + "/blob/main/README.en.md", en_stamp, en_notice, en_links, en=True)
+        (OUT / "catalog.en.html").write_text(page, encoding="utf-8")
+        print(f"В {OUT} сохранены обе версии для печати и сообщения для Telegram ({len(parts)})")
 
 
 if __name__ == "__main__":

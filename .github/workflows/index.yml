@@ -1,4 +1,4 @@
-name: Обновить оглавление и подборки ID7 и ID8
+name: Обновить каталог и подборки ID7 и ID8 на двух языках
 
 on:
   push:
@@ -7,6 +7,10 @@ on:
       - README.md
       - ID7.md
       - ID8.md
+      - README.en.md
+      - ID7.en.md
+      - ID8.en.md
+      - translations/en.json
       - tools/catalog.py
       - tools/test_catalog.py
       - .github/workflows/index.yml
@@ -35,11 +39,11 @@ jobs:
           python3 -m unittest discover -s tools
       - name: Сохранить оглавление и подборки
         run: |
-          git add -- README.md ID7.md ID8.md
+          git add -- README.md ID7.md ID8.md README.en.md ID7.en.md ID8.en.md
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Обновить оглавление и подборки по поколениям iDrive'
+          git commit -m 'Обновить каталог и подборки iDrive на двух языках'
           git push origin HEAD:main

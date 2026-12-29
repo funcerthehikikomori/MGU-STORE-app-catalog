@@ -1,0 +1,34 @@
+name: Suggest a project
+description: Add an app, collection, guide or source repository for BMW iDrive 7 or 8.
+title: "Add "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Hide VINs, licence plates, addresses and credentials. Keep submissions about automotive features. Leave out instructions for bypassing access restrictions, advertising, links to such tools, keys and configuration files. To flag a listing, give its name only.
+  - type: input
+    id: url
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: Describe what owners see and where. For a fork, link the original and explain what changed.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: How to install
+      description: Give the MGU Store channel or branch, USB package, or indicate source code only.
+      placeholder: Releases, Tags, main, USB
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and testing
+      description: List ID7 and ID8 separately. Name the version and features tried in a car, on a bench or in a simulator. For in-car tests include model, firmware and result.
+      placeholder: ID7 tested on a G20 with CarPlay. ID8 layout tested in a simulator only.

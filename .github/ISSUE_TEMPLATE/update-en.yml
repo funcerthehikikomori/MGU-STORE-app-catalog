@@ -1,0 +1,26 @@
+name: Correct a listing or share a test
+description: Report a release, a new address, a correction or an in-car test.
+title: "Update "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Hide VINs, licence plates, addresses and credentials. Keep submissions about automotive features. Leave out instructions for bypassing access restrictions, advertising, links to such tools, keys and configuration files. To flag a listing, give its name only.
+  - type: input
+    id: project
+    attributes:
+      label: Project name or GitHub URL
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed or what did you test?
+      description: Link the author's notes or describe what worked and what failed. For a 🧪 label, name the feature tested.
+    validations:
+      required: true
+  - type: textarea
+    id: car
+    attributes:
+      label: Vehicle and software
+      description: Include iDrive generation, model, firmware, app version and channel. For navigation, mention the map app, phone connection, cluster and HUD.

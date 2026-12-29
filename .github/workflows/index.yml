@@ -1,10 +1,14 @@
-name: Обновить оглавление
+name: Обновить оглавление и подборки ID7 и ID8
 
 on:
   push:
     branches: [main]
     paths:
       - README.md
+      - ID7.md
+      - ID8.md
+      - tools/catalog.py
+      - tools/test_catalog.py
       - .github/workflows/index.yml
   workflow_dispatch:
 
@@ -28,13 +32,14 @@ jobs:
         run: |
           python3 tools/catalog.py
           python3 tools/catalog.py --check
-      - name: Сохранить изменения оглавления
+          python3 -m unittest discover -s tools
+      - name: Сохранить оглавление и подборки
         run: |
-          if git diff --quiet -- README.md; then
+          git add -- README.md ID7.md ID8.md
+          if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md
-          git commit -m 'Обновить оглавление и дату каталога'
+          git commit -m 'Обновить оглавление и подборки по поколениям iDrive'
           git push origin HEAD:main

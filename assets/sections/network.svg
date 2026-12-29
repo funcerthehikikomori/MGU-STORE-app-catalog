@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Система и виджеты">
+  <title>Система и виджеты</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#61aaff" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#61aaff" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  08</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Система и виджеты</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="2.7"><rect x="-95" y="-39" width="190" height="78" rx="9" fill="#06182b" stroke="#689bcc"/><rect x="-80" y="-25" width="58" height="50" rx="5" stroke="#61aaff"/><path d="M-69 13V1m12 12v-24m12 24V-5m12 18V7" stroke="#61aaff" stroke-width="5"/><rect y="-25" x="-8" width="88" height="18" rx="4" fill="#21496a"/><rect y="6" x="-8" width="88" height="19" rx="4" fill="#21496a"/><path d="M0-16H42M0 15H58" stroke="#b3dcff"/><circle cx="70" cy="-16" r="3" fill="#61aaff"/><circle cx="70" cy="15" r="3" fill="#a0cfff"/></g></g>
+  </g>
+</svg>

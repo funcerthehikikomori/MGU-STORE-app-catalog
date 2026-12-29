@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Diagnostics &amp; telemetry">
+  <title>Diagnostics &amp; telemetry</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#48e0bd" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#48e0bd" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  06</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Diagnostics &amp; telemetry</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="2"><path d="M-125-31H126M-125 0H126M-125 31H126M-80-41v82M-40-41v82M0-41v82M40-41v82M80-41v82" stroke="#27486c"/><path d="M-129 24-102 23-85 6-69 17-39-14-24-7-3-30 18 9 36 18 58 3 79-20 102-11 126-29" stroke="#48e0bd" stroke-linejoin="round" stroke-width="3.5"/><path d="M-129 16-92 1-59 20-29 15-4 22 27-1 55 14 89 27 126 11" stroke="#577dff" stroke-width="3"/><circle cx="-3" cy="-30" r="5" fill="#061425" stroke="white"/><circle cx="79" cy="-20" r="5" fill="#061425" stroke="white"/></g></g>
+  </g>
+</svg>

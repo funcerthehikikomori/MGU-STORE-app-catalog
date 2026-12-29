@@ -1,0 +1,700 @@
+{
+  "new": [
+    "alexbxl666/arcana",
+    "grabandrey/idrive-apps",
+    "KKJatt/M-Power",
+    "ItsVogue/BimmerD",
+    "najarro/idrive8-apps",
+    "grabandrey/esagono-cluster",
+    "sargsyanvlad/neskuchno",
+    "schnimo/qm-apps",
+    "basckak/boost",
+    "snow1226-code/esagono-id8",
+    "chuted/ted-hud",
+    "miroslavs-ops/MGU-SimpleDashboard",
+    "rainset/rutube-mgu",
+    "nnddd3-web/idrive7-twitch"
+  ],
+  "cards": {
+    "robertnisipeanu/mgu-store": {
+      "ru": "Установка приложений, обновления и управление магазином с телефона.",
+      "en": "Install apps, manage updates and control the store from a phone.",
+      "image": "https://raw.githubusercontent.com/robertnisipeanu/mgu-store/3b38db159b695f8db511aa0629d42e1079354728/docs/screenshots/store.png"
+    },
+    "FidelisClayton/awesome-bmw-mgu": {
+      "ru": "Подборка приложений, инструментов и документации для разработчиков.",
+      "en": "Browse apps, developer tools and technical guides."
+    },
+    "tiraUnderCode23/AQ_MGU": {
+      "ru": "Сборник приложений с готовыми пакетами и отдельными ветками для ID7 и ID8.",
+      "en": "An app collection with prebuilt packages and separate ID7 and ID8 branches.",
+      "image": "https://raw.githubusercontent.com/tiraUnderCode23/AQ_MGU/abb478abc1a187c2b26f7d8bd76ebb769b241b71/docs/assets/apps/redline/preview-01.png"
+    },
+    "snow1226-code/car-lyrics-id8": {
+      "ru": "Отдельная сборка для вывода текста песен на iDrive 8.",
+      "en": "A standalone lyrics app for iDrive 8."
+    },
+    "DarkMuse1/idrive7-apps-ru": {
+      "ru": "Русский интерфейс для диагностики, виджетов, подсветки и управления сиденьями.",
+      "en": "Diagnostics, widgets, lighting and seat controls with Russian menus."
+    },
+    "istt1899/x3": {
+      "ru": "Предупреждения о камерах и видео для ID7. На ID8 доступна только «Студия света».",
+      "en": "Camera alerts and video on ID7. ID8 supports Light Studio only.",
+      "image": "https://raw.githubusercontent.com/istt1899/x3/798cf2c49db8b41ad519bf2d158b5cfa036325a5/media/docs/preview/rutube-search.png",
+      "ru_id8": "«Студия света» для управления подсветкой. Остальные приложения сборника доступны на ID7.",
+      "en_id8": "Light Studio for lighting controls. Other apps in the collection are for ID7."
+    },
+    "NamelsMissing/mgu-apps": {
+      "ru": "Заставки, тексты песен Spotify, подсветка и автоматический подогрев.",
+      "en": "Home screen backgrounds, Spotify lyrics, lighting and automatic heating."
+    },
+    "cauliflowermossgrape/idrive7-apps": {
+      "ru": "Спортивные приборы, диагностика и компоненты для других приложений.",
+      "en": "Performance gauges, diagnostics and tools required by other apps.",
+      "image": "https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/53188a0c7ffb3e147346a969fe1ecba8eef414cb/docs/screens/draggy.png"
+    },
+    "DimonPrograms/dimonprograms-apps": {
+      "ru": "Показатели двигателя, чтение ошибок, замеры разгона и времени круга.",
+      "en": "Monitor the engine, read faults and time acceleration and laps.",
+      "image": "https://raw.githubusercontent.com/DimonPrograms/dimonprograms-apps/5031c0287c4e90e7c8bdff076b594bbfd3897dee/docs/media/emulator-redline.png"
+    },
+    "IterioDev/car-apps": {
+      "ru": "Видеорегистратор, боковые камеры и трансляция экрана.",
+      "en": "Drive Recorder, side camera views and screen sharing.",
+      "image": "https://raw.githubusercontent.com/IterioDev/car-apps/7a460bda7968c686611cdcaaaa0db287e31d888d/apps/oap-driverecorder-next/screenshots/clips-id7.png",
+      "image_id8": "https://raw.githubusercontent.com/IterioDev/car-apps/7a460bda7968c686611cdcaaaa0db287e31d888d/apps/oap-driverecorder-next/screenshots/clips.png"
+    },
+    "shakhid/idrive7-apps": {
+      "ru": "Поворотники на HUD, боковые камеры и приложения для гибридов.",
+      "en": "HUD indicators, side camera views and plug-in hybrid apps.",
+      "image": "https://raw.githubusercontent.com/shakhid/idrive7-apps/df2bf1bfd71030652d5b1a47cc184d07eee2bb6f/docs/screenshots/cluster_plus_driving.jpg"
+    },
+    "robertnisipeanu/idrive-apps": {
+      "ru": "Карта телефона на приборке. На ID8 доступен только CarPlay.",
+      "en": "Phone navigation on the instrument cluster. ID8 supports CarPlay only.",
+      "image": "https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/docs/hud/cluster-map.jpg",
+      "image_id8": "https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/apps/robertn_waze_cluster/docs/id8-main-carplay-patched.png",
+      "ru_id8": "Карта CarPlay на приборке. Доступность вывода на HUD зависит от прошивки.",
+      "en_id8": "CarPlay map on the cluster. HUD support depends on firmware."
+    },
+    "Carsmoto/MGU-Apps": {
+      "ru": "Точная настройка положения Яндекс Карт с шагом в один пиксель.",
+      "en": "Adjust Yandex Maps horizontally in one-pixel steps.",
+      "image": "https://raw.githubusercontent.com/Carsmoto/MGU-Apps/745c40e1e1c1d36caa398a9c331b4d82671b4449/screenshots/yandex-maps-cluster.jpg"
+    },
+    "Vlad95v/yandex-maps-mgu": {
+      "ru": "Ручная настройка разрешения, масштаба и положения карты CarPlay.",
+      "en": "Tune the resolution, zoom and placement of the CarPlay map.",
+      "image": "https://raw.githubusercontent.com/Vlad95v/yandex-maps-mgu/2cce4328e682226bc406a5a7ec2df68dbf110328/apps/robertn_waze_cluster/docs/main-carplay.png"
+    },
+    "str8spir/fast-maps-cluster": {
+      "ru": "Масштаб карты до 400% и сдвиг по обеим осям без перезапуска.",
+      "en": "Zoom to 400% and pan on both axes without restarting.",
+      "image": "https://raw.githubusercontent.com/str8spir/fast-maps-cluster/271874efbeea9fb9cfc334b8a686e09a20140334/docs/images/car-full-2026-12-16.jpg"
+    },
+    "CEBEP-SPB/MGUAPPS": {
+      "ru": "Центрирование Яндекс Карт для версий waze-on-cluster до 0.15.0.",
+      "en": "Centre Yandex Maps on waze-on-cluster versions before 0.15.0."
+    },
+    "Dimanqe/cluster-yandex-safearea-fix": {
+      "ru": "Сдвиг области подсказок CarPlay затрагивает все навигаторы.",
+      "en": "Move the CarPlay guidance area across all navigation apps."
+    },
+    "atlanteg/FULLMAP": {
+      "ru": "Полноэкранная карта с мягкими краями и профилями водителей.",
+      "en": "Full-screen maps with soft edges and individual driver profiles.",
+      "image": "https://raw.githubusercontent.com/atlanteg/FULLMAP/336d18dbde99f5e4545baeb24bd99b8707f47a29/FULLMAP-RU-EN-TPMS.png"
+    },
+    "Avie932/big-cluster-map": {
+      "ru": "Расширенная карта за обеими шкалами или поверх тахометра.",
+      "en": "Extend the phone map behind both dials or over the tachometer."
+    },
+    "SPRNV4/mgu-apps": {
+      "ru": "Стрелка поворота, название улицы и полосы поверх карты.",
+      "en": "Add turns, street names and lane guidance over the map.",
+      "image": "https://raw.githubusercontent.com/SPRNV4/mgu-apps/6c982b2dfcbde3d40d6f0700d8cf4dfa4ad434fc/docs/screens/nav_card_cluster.png"
+    },
+    "Hyperionism/idrive7-cockpit-plus": {
+      "ru": "Карта CarPlay или Android Auto с манёврами и временем прибытия на KOMBI4.",
+      "en": "CarPlay or Android Auto maps, turns and arrival time on KOMBI4.",
+      "image": "https://raw.githubusercontent.com/Hyperionism/idrive7-cockpit-plus/699e6b2dbe890f6a3a67b5180c66ff5039c56a66/docs/cockpit-overview.png"
+    },
+    "xyNo1/idrive7-CarPlay-plus": {
+      "ru": "Расширенная область карты и выбор масштаба в варианте Cockpit+.",
+      "en": "A wider Cockpit+ map with adjustable CarPlay zoom.",
+      "image": "https://raw.githubusercontent.com/xyNo1/idrive7-CarPlay-plus/8de2b0509e42fd162c094ba1157268a3178c5725/docs/images/map-modes-compare-en.png"
+    },
+    "Brusk-eng/carplay-map-cluster": {
+      "ru": "Карта из CarPlay Dashboard на цифровой приборке.",
+      "en": "Display the map from CarPlay Dashboard on the cluster.",
+      "image": "https://raw.githubusercontent.com/Brusk-eng/carplay-map-cluster/e823e7dbc11eb0811f26a3c6290cfcf575d527fe/docs/demo-cluster.jpg"
+    },
+    "JustAnotherPU/waze-hud": {
+      "ru": "Карта Waze на приборке, стрелка и расстояние до поворота на HUD.",
+      "en": "Waze on the cluster with turn arrows and distances on the HUD.",
+      "image": "https://raw.githubusercontent.com/JustAnotherPU/waze-hud/da89649de210d0d6695225b14be8cb3e8f24a6a4/docs/media/carplay-car.png"
+    },
+    "arenaren999/mgu-yandex-navigation": {
+      "ru": "Яндекс Карты на центральном экране без CarPlay. Нужны свои ключи API.",
+      "en": "Yandex Maps on the centre screen without CarPlay. Requires your own API keys.",
+      "image": "https://raw.githubusercontent.com/arenaren999/mgu-yandex-navigation/eeb113d21a2d98794c3f70e467d4f05878782bc8/docs/preview-unconfigured.png"
+    },
+    "yongqi3566/bmw-navigation-hud": {
+      "ru": "Подсказки CarPlay на HUD. Сохранены исходники, источник установки недоступен.",
+      "en": "CarPlay directions on the HUD. Source code only, installation source unavailable."
+    },
+    "EMUHUME/BMW-iD7-CarPlay-Cards-Pro": {
+      "ru": "Манёвры и полосы из Amap и Baidu на приборке.",
+      "en": "Turn and lane guidance from Amap and Baidu on the cluster.",
+      "image": "https://raw.githubusercontent.com/EMUHUME/BMW-iD7-CarPlay-Cards-Pro/7f019aec8144dfa7b402b6174896039f525f143b/docs/images/03-multilane-subcard.png"
+    },
+    "ker7123/ker_aa_map": {
+      "ru": "Карта Android Auto на приборке с регулировкой положения и масштаба.",
+      "en": "Adjustable Android Auto map on the instrument cluster."
+    },
+    "skalitov-bit/bmwcaminfo": {
+      "ru": "Голосовые предупреждения о камерах по офлайн-базе и подсказки на HUD.",
+      "en": "Offline camera warnings with voice prompts and HUD alerts.",
+      "image": "https://raw.githubusercontent.com/skalitov-bit/bmwcaminfo/e5737e0c04cad0df1805eadca03c43125d45fa5d/docs/screenshots-0.9.111/map.png"
+    },
+    "skalitov-bit/speedcam-beta": {
+      "ru": "Тестовый канал SpeedCAM с дополнительной диагностикой оповещений.",
+      "en": "Test SpeedCAM updates with extra alert diagnostics."
+    },
+    "skalitov-bit/speedcam-id8-beta": {
+      "ru": "Предупреждения о камерах на ID8 с отдельной службой озвучки.",
+      "en": "Camera warnings for ID8 with a separate voice service."
+    },
+    "Zakh294/bmw-sugar-apps": {
+      "ru": "Оповещения о камерах, манёвры на HUD и Samsung DeX на центральном экране.",
+      "en": "Camera alerts, HUD navigation and Samsung DeX on the centre screen.",
+      "image": "https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png"
+    },
+    "RomanZubriychuk/idrive7-speedcam": {
+      "ru": "Средняя скорость и остаток дистанции в зоне контроля. Базы РФ нет.",
+      "en": "Average speed and remaining distance in monitored zones. No Russian database.",
+      "image": "https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png"
+    },
+    "ezl0l/bmw-road-camera-hud": {
+      "ru": "Офлайн-подсказки на HUD с расстоянием до камеры и средней скоростью.",
+      "en": "Offline HUD alerts with camera distance and average speed.",
+      "image": "https://raw.githubusercontent.com/ezl0l/bmw-road-camera-hud/5d68b3985588d6f35aadfd8b32992053f5b93de4/docs/screenshots/en/camera.png"
+    },
+    "AnudeepPamidi1/speed-shift": {
+      "ru": "Штатный лимит скорости поверх карты и подсказки переключения передач.",
+      "en": "Show the car’s speed limit over the map and add shift lights."
+    },
+    "sashkosanta-web/bmw-cameras": {
+      "ru": "Камеры Санкт-Петербурга и области на HUD, проверка приёма GPS.",
+      "en": "HUD camera alerts around St Petersburg and a GPS reception check."
+    },
+    "metil31/idrive7-speed-limit-romania": {
+      "ru": "Ограничения скорости на дорогах Румынии по офлайн-карте.",
+      "en": "Road speed limits using an offline map of Romania.",
+      "image": "https://raw.githubusercontent.com/metil31/idrive7-speed-limit-romania/77b05b0d6bf6aebda431770fd37e3dd2b7ecca1d/docs/screenshots/speed_limit_cluster.png"
+    },
+    "leytis/HUD_Radar": {
+      "ru": "Плитка HUD Speed с iPhone на штатной проекции BMW.",
+      "en": "Mirror the iPhone HUD Speed tile on the factory BMW head-up display."
+    },
+    "hexlay/idrive7-custom-apps": {
+      "ru": "Лимиты скорости в Грузии, Spotify Connect и помощник M-Copilot.",
+      "en": "Speed limits in Georgia, Spotify Connect and the M-Copilot assistant.",
+      "image": "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01/docs/screenshots/speed_limit.png"
+    },
+    "Hexphase/BimmerVision": {
+      "ru": "Запись четырёх камер Surround View на USB. На ID8 есть ограничения.",
+      "en": "Record four Surround View cameras to USB. ID8 support is limited.",
+      "image": "https://raw.githubusercontent.com/Hexphase/BimmerVision/0423bb028ff291527bdb48e2157f1ea4c1d63f89/docs/images/idrive-four-cameras.jpg",
+      "ru_id8": "Бета для x86-64. На ARM64 можно проверить меню и контроллер без записи видео.",
+      "en_id8": "Beta for x86-64. The ARM64 test supports menus and controls without recording."
+    },
+    "SzymonStach19/szs-blindspot": {
+      "ru": "При включении поворотника боковая камера временно заменяет карту.",
+      "en": "The side camera temporarily replaces the map when indicating.",
+      "image": "https://raw.githubusercontent.com/SzymonStach19/szs-blindspot/fd35123bf5261092a7dfdf23d2a52ffcb2388c74/docs/2-left.png"
+    },
+    "zhangwk/idrive7-mgu-sideview-dual": {
+      "ru": "Вывод боковой камеры на приборку, центральный экран или оба дисплея.",
+      "en": "Side camera views on the cluster, centre screen or both."
+    },
+    "arudmin/mgugdebenz": {
+      "ru": "Поиск ближайшей АЗС с выводом на приборку или HUD.",
+      "en": "Find the nearest petrol station on the cluster or HUD."
+    },
+    "bimmer-lab/apps": {
+      "ru": "Темы GT3, M, Sport и Retro с переключением по режиму езды.",
+      "en": "GT3, M, Sport and Retro themes linked to driving modes.",
+      "image": "https://raw.githubusercontent.com/bimmer-lab/apps/bfecc14c23053159a461fe39f8977fa9686d66bf/docs/images/cluster-gt3-shift.png"
+    },
+    "JustG20/g20-sport-plus-cluster": {
+      "ru": "Приборка M340i с двумя тахометрами и настраиваемыми боковыми панелями.",
+      "en": "Twin tachometers and configurable side panels for the M340i layout.",
+      "image": "https://raw.githubusercontent.com/JustG20/g20-sport-plus-cluster/9780750ebc6d00c880088fbac34e52395b4c286c/previews/m340i-track/preview.png"
+    },
+    "ALMSTRA/idv7lol": {
+      "ru": "Создание и проверка собственных тем на Windows и macOS.",
+      "en": "Design and simulate custom cluster themes on Windows and macOS.",
+      "image": "https://raw.githubusercontent.com/ALMSTRA/idv7lol/0787517dc137abf5d9a971256d3a45fec08a02de/docs/assets/screenshots/car-preview.jpg"
+    },
+    "eroobeeroo/idrive7-cluster-info": {
+      "ru": "Свои страницы между шкалами, данные поверх карты и полные темы.",
+      "en": "Custom centre pages, map overlays and complete cluster layouts.",
+      "image": "https://raw.githubusercontent.com/eroobeeroo/idrive7-cluster-info/9c4553532b1f5a1cf1e19d42ad2a614ff0c7f691/docs/analog_sport.png"
+    },
+    "markoni1408/mgu-e39-m5-cluster": {
+      "ru": "Классические шкалы BMW M5 с анимированными стрелками.",
+      "en": "Classic BMW M5 dials with animated needles.",
+      "image": "https://raw.githubusercontent.com/markoni1408/mgu-e39-m5-cluster/d20217f7687aa6c5cb72627375ef681060bffabb/docs/images/e39-live.png"
+    },
+    "supercrossed/artura-cluster": {
+      "ru": "Шкалы в стиле McLaren Artura и выбор из 37 показателей.",
+      "en": "McLaren Artura-style gauges with a choice of 37 readings.",
+      "image": "https://raw.githubusercontent.com/supercrossed/artura-cluster/6ac77983834dcc97a437da3f2718d8858815eb6c/docs/images/sport-plus.png"
+    },
+    "ker7123/ker_cluster": {
+      "ru": "Спортивные шкалы и индикация оборотов для разных режимов езды.",
+      "en": "Sport gauges and shift lights tailored to each driving mode."
+    },
+    "james10424/idrive7-custom": {
+      "ru": "Ретродизайн, спортивная тема с картой и анимация на HUD.",
+      "en": "Retro and sports themes, map integration and HUD animation.",
+      "image": "https://raw.githubusercontent.com/james10424/idrive7-custom/54bc8e2fd07d1098e681b3756ad513c1bb6a5dc2/docs/images/cluster-sport.gif"
+    },
+    "ovcearsasha-svg/custom-logo": {
+      "ru": "Логотип на приборке DKOMBI4 с регулировкой размера и положения.",
+      "en": "Resize and position a logo on the DKOMBI4 cluster."
+    },
+    "skalitov-bit/logo-lab": {
+      "ru": "Выбор и размещение одного из 72 логотипов на приборке.",
+      "en": "Choose and position one of 72 cluster logos.",
+      "image": "https://github.com/skalitov-bit/logo-lab/releases/download/speedcam_logo_lab%400.1.14/rhmi-main.png"
+    },
+    "alexbxl666/arcana": {
+      "ru": "Цветные дуги следуют за штатными стрелками. Есть обложки треков и подсказки передач.",
+      "en": "Coloured arcs follow the factory needles, with album art and shift cues.",
+      "image": "https://raw.githubusercontent.com/alexbxl666/arcana/f7b6f2adfcccab737fb3b3e182c42d465497dd1a/previews/arcana-car.jpg"
+    },
+    "sargsyanvlad/neskuchno": {
+      "ru": "Семь тем для X5 G05, включая M с двойной шкалой оборотов.",
+      "en": "Seven X5 G05 layouts, including an M theme with twin rev counters.",
+      "image": "https://raw.githubusercontent.com/sargsyanvlad/neskuchno/9f17c89f9d4d5323c4458138b6d56448b128ef04/preview/m_drive.png"
+    },
+    "ItsVogue/BimmerD": {
+      "ru": "17 полноэкранных тем. В 0.1.0 при частой смене тем перезапускалась приборка.",
+      "en": "17 full-screen themes. Repeated switching in 0.1.0 could restart the cluster.",
+      "image": "https://raw.githubusercontent.com/ItsVogue/BimmerD/d3a10de260af69bb413d7bc52605facb0b9e0a8a/screenshots/mperf.jpg"
+    },
+    "PenguinDukeYDAuto/idrive7-EVAHUD": {
+      "ru": "Оформление приборки и проекции в стиле Evangelion.",
+      "en": "Evangelion layouts for the cluster and head-up display.",
+      "image": "https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png"
+    },
+    "p0nyque/mgu-custom-obd-indicators": {
+      "ru": "Оранжевые аналоговые шкалы в стиле BMW F10, F15 и F25.",
+      "en": "Orange analogue-style gauges inspired by the BMW F10, F15 and F25.",
+      "image": "https://raw.githubusercontent.com/p0nyque/mgu-custom-obd-indicators/0b38d227042adf1d932f220ce338554f727b7a0c/docs/images/f-analogue.png"
+    },
+    "gladiator175/bleach-mgu-gauges": {
+      "ru": "Две темы Bleach с показаниями автомобиля.",
+      "en": "Two Bleach themes with live vehicle readings.",
+      "image": "https://raw.githubusercontent.com/gladiator175/bleach-mgu-gauges/326ba22008ca4ba3ef9af4cdf58804035f072d31/hollow-ichigo-preview.webp"
+    },
+    "FDX100/KB": {
+      "ru": "18 полноэкранных тем с интерфейсом на курдском языке.",
+      "en": "18 full-screen themes with Sorani Kurdish menus.",
+      "image": "https://raw.githubusercontent.com/FDX100/KB/e675a4dafb9a81d2e55e4899a58c2172d4fc9caf/docs/themes/apex.png"
+    },
+    "onurciner/roi-cluster": {
+      "ru": "24 темы с картой, подсказками поворотов и оповещениями о камерах.",
+      "en": "24 themes with maps, turn guidance and camera alerts.",
+      "image": "https://raw.githubusercontent.com/onurciner/roi-cluster/ebff7bf2852f949815c2c2a5e5625229163cec6b/docs/images/cluster-m.png"
+    },
+    "adivro-hub/Cluster-threeads": {
+      "ru": "Карта на две трети приборки, справа показания автомобиля. Для машин с ДВС.",
+      "en": "Phone map with vehicle readings on the right. No hybrid or EV support.",
+      "image": "https://raw.githubusercontent.com/adivro-hub/Cluster-threeads/5f1c1bbb6074c6827b9e6a5c5d2a27c89a5a13aa/docs/images/navigation.png"
+    },
+    "vlad-baychev/Cluster-Threeads-RU": {
+      "ru": "Русская версия Threeads с настройкой размера и положения карты.",
+      "en": "Russian Threeads variant with map size and position controls.",
+      "image": "https://raw.githubusercontent.com/vlad-baychev/Cluster-Threeads-RU/98b7b36ed6b394b286a395d46caa41654fcfec2b/docs/images/tyre-pressure.png"
+    },
+    "vucko-adv/apps": {
+      "ru": "Темы для Live Cockpit Professional и оповещения о камерах в Сербии и рядом.",
+      "en": "Live Cockpit Professional themes and camera alerts around Serbia.",
+      "image": "https://raw.githubusercontent.com/vucko-adv/apps/e11f7e5520f4d2a4a45df40be47744fdd4a9af11/docs/images/zeiger-horizon.png"
+    },
+    "chyiz/mgu-apps": {
+      "ru": "Показания, фото и обмен файлами на ID7. На ID8 доступна только служба LocalSend.",
+      "en": "Gauges, photos and transfers on ID7. ID8 supports only the LocalSend service.",
+      "ru_id8": "Для ID8 доступна только фоновая служба обмена файлами MGU LocalSend.",
+      "en_id8": "Only the background MGU LocalSend file transfer service is available for ID8."
+    },
+    "chyiz/idrive7-cluster-plus": {
+      "ru": "Исходники и документация Cluster+ для разработчиков.",
+      "en": "Cluster+ source code and developer documentation.",
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg"
+    },
+    "chyiz/idrive7-picture-frame": {
+      "ru": "Фото с USB и телефона на центральном экране.",
+      "en": "Display photos from USB or a phone on the centre screen.",
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg"
+    },
+    "chyiz/mgu-localsend": {
+      "ru": "Передача файлов между MGU, телефоном и компьютером по Wi-Fi.",
+      "en": "Transfer files between MGU, phones and computers over Wi-Fi.",
+      "image": "https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"
+    },
+    "chyiz/idrive7-dashcam-sender": {
+      "ru": "Просмотр, экспорт в MP4 и отправка записей Drive Recorder.",
+      "en": "View, convert and send Drive Recorder clips as MP4 files.",
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png"
+    },
+    "lukyanovmax/hybrid-cluster": {
+      "ru": "Данные гибридной установки и навигация на приборке и проекции.",
+      "en": "Plug-in hybrid data and navigation on the cluster and HUD."
+    },
+    "pinguinooo/idrive7-apps": {
+      "ru": "Спортивная приборка и подсказки переключения передач.",
+      "en": "Sports cluster layout and shift lights.",
+      "image": "https://raw.githubusercontent.com/pinguinooo/idrive7-apps/104540abace4bcd11125138db5ebcf2aafab8c01/docs/ui/home.png"
+    },
+    "schnimo/qm-apps": {
+      "ru": "На ID7 меняет всю приборку, на ID8 добавляет центральный виджет.",
+      "en": "Full cluster theme on ID7 and a centre widget on ID8.",
+      "ru_id8": "Спортивный виджет между штатными шкалами, наддув и температуры на HUD.",
+      "en_id8": "A sports widget between the factory dials, with boost and temperatures on the HUD."
+    },
+    "grabandrey/idrive-apps": {
+      "ru": "Спортивные шкалы, температуры и давление в шинах между штатными приборами.",
+      "en": "Sport dials, temperatures and tyre pressures between the factory gauges.",
+      "image": "https://raw.githubusercontent.com/grabandrey/idrive-apps/6a422890c287f3f74492228dafe73946cb19f3e0/packages/dash/tool/preview.png"
+    },
+    "basckak/boost": {
+      "ru": "Тахометр, передача, наддув и температуры масла двигателя и коробки.",
+      "en": "Revs, gear, boost and engine and gearbox oil temperatures."
+    },
+    "grabandrey/esagono-cluster": {
+      "ru": "Кольцевой тахометр с подсказкой переключения передачи в центре приборки.",
+      "en": "A circular tachometer with a shift cue in the centre of the cluster.",
+      "image": "https://raw.githubusercontent.com/grabandrey/esagono-cluster/5db3f831249bfc7ea0c03f90be4a1434d00ed305/tools/esagono-cluster/preview.png"
+    },
+    "snow1226-code/esagono-id8": {
+      "ru": "Альтернативное меню для установленной службы Esagono Cluster.",
+      "en": "Alternative settings app for the installed Esagono Cluster service."
+    },
+    "sergshamiryan/mgu-gear-cluster": {
+      "ru": "Номер передачи D1–D8 на приборке G20.",
+      "en": "Show the current gear from D1 to D8 on the G20 cluster."
+    },
+    "mlurker/bmw-idrive7-apps": {
+      "ru": "Поворотники, слепые зоны, передача и запас хода на HUD.",
+      "en": "Indicators, blind spot warnings, gear and remaining range on the HUD.",
+      "image": "https://raw.githubusercontent.com/mlurker/bmw-idrive7-apps/7534fc47e3068877e6b059cf0bb4792744a4dadc/tools/mlurker-hud-signals/demo_image.jpg"
+    },
+    "asloocod/bmw-mgu-apps-public": {
+      "ru": "Поворотники и карта CarPlay. «Строб» только для закрытых площадок, ближний свет может погаснуть.",
+      "en": "HUD indicators and CarPlay maps. Strobe is for closed venues only and can disable low beams."
+    },
+    "airatik007/bmw-idrive7-hud-custom": {
+      "ru": "Передача на HUD рядом с поворотниками. Возможен сдвиг штатного спидометра.",
+      "en": "Gear and indicators on the HUD. May shift the factory speed display."
+    },
+    "glnulled/bmw-apps": {
+      "ru": "Индикатор режима движения с цветами и профилями водителей.",
+      "en": "A colour-adjustable drive mode indicator with driver profiles.",
+      "image": "https://raw.githubusercontent.com/glnulled/bmw-apps/5c528968bb133d6b6f3e228f3c198cd9684ecb8c/docs/screens/customizer.png"
+    },
+    "rubenrios/gearhud": {
+      "ru": "Передача в режимах D, S и M на приборке или проекции.",
+      "en": "Display the selected gear in D, S and M on the cluster or HUD."
+    },
+    "barinOdUa/bmwcluster": {
+      "ru": "Средний расход, остаток топлива и температура масла на штатных шкалах.",
+      "en": "Average consumption, remaining fuel and oil temperature on the factory dials.",
+      "image": "https://raw.githubusercontent.com/barinOdUa/bmwcluster/ac7581e4b2129acc59127b34ab79280c867a4517/docs/g15-cluster.jpg"
+    },
+    "onurciner/roi-cluster-assistant": {
+      "ru": "Обложка и текст песни на приборке, предупреждения о камерах.",
+      "en": "Album covers, lyrics and camera alerts on the cluster.",
+      "image": "https://raw.githubusercontent.com/onurciner/roi-cluster-assistant/b2ea8c91197e49d7a8887e7c43eadda7fb18220b/docs/images/readme-cluster-2.png"
+    },
+    "chuted/ted-hud": {
+      "ru": "Давление в шинах, температуры и строки песен CarPlay на проекции.",
+      "en": "Tyre pressures, temperatures and CarPlay lyrics on the HUD.",
+      "image": "https://raw.githubusercontent.com/chuted/ted-hud/2149a1672ca5d17ab2cbd217746d6903b2c1cfe3/docs/images/home.png"
+    },
+    "arefahmad/idrive7-apps": {
+      "ru": "Интервалы ТО, журнал поездок, ошибки и пропуски зажигания.",
+      "en": "Track service intervals, trips, faults and misfires.",
+      "image": "https://raw.githubusercontent.com/arefahmad/idrive7-apps/1ef6562d1aff59be3bede7d57e601e773655dda1/docs/screenshots/aref_carcare/items.png"
+    },
+    "kazdenleo/mgu-car-expenses": {
+      "ru": "Журнал заправок и обслуживания, подсветка и поиск мест рядом.",
+      "en": "Log fuel stops and service, control lighting and find nearby places."
+    },
+    "Paget96/Paget96-Garage": {
+      "ru": "Параметры двигателя, диагностика и управление светом.",
+      "en": "Engine data, vehicle health and lighting controls.",
+      "image": "https://raw.githubusercontent.com/Paget96/Paget96-Garage/d3a2111244d396c046762cf19896eb4069d5bc90/docs/media/cars/datalog-boost-s63-v8.png"
+    },
+    "WoodyCode23/bimmerapps": {
+      "ru": "Журнал поездок, видеозапись, диагностика и виджеты проекции.",
+      "en": "Trip logs, video recording, diagnostics and HUD widgets."
+    },
+    "aurelmarius/bmw-apps": {
+      "ru": "Контроль двигателя и расходов подключаемого гибрида.",
+      "en": "Monitor engine data and plug-in hybrid running costs.",
+      "image": "https://raw.githubusercontent.com/aurelmarius/bmw-apps/6315e0a4d6719458b28fff248d04dbc7b058937a/docs/screenshots/engine_care-oil-health.png"
+    },
+    "Noahbg/mgu-apps": {
+      "ru": "Диагностика BM3 через точку доступа автомобиля.",
+      "en": "Connect BM3 diagnostics through the car hotspot."
+    },
+    "tensai011/sideways-mgu": {
+      "ru": "Телеметрия дрифта с оценкой серий заносов на треке.",
+      "en": "Track drift telemetry and score linked drifts."
+    },
+    "jaimeen77-cmyk/sideways": {
+      "ru": "Копия исходного кода Sideways. Для установки используйте основной источник.",
+      "en": "A Sideways source copy. Use the main source for installation.",
+      "image": "https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg",
+      "image_id8": "https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"
+    },
+    "sas46/idrive7_dpf_app": {
+      "ru": "Загрузка сажевого фильтра, температура выхлопа и история регенераций.",
+      "en": "Track filter loading, exhaust temperature and regeneration history.",
+      "image": "https://raw.githubusercontent.com/sas46/idrive7_dpf_app/c39e88a679a0a5c28490ce3a3a7547982ba9ccbb/screenshots/overview.png"
+    },
+    "daniloz095/vmgauge": {
+      "ru": "Наддув, температуры и давление масла на центральном экране.",
+      "en": "Boost, temperatures and oil pressure on the centre screen."
+    },
+    "miroslavs-ops/MGU-SimpleDashboard": {
+      "ru": "Панель с шестью показателями на выбор из 41. Есть русский интерфейс.",
+      "en": "Pick six of 41 readings for a custom dashboard.",
+      "image": "https://raw.githubusercontent.com/miroslavs-ops/MGU-SimpleDashboard/e4b7310f717a1d2eaa375a3fe79be22422bfc108/previews/en/default.png",
+      "image_ru": "https://raw.githubusercontent.com/miroslavs-ops/MGU-SimpleDashboard/e4b7310f717a1d2eaa375a3fe79be22422bfc108/previews/ru/default.png"
+    },
+    "leks1107/main-data-mgu": {
+      "ru": "Топливо, температуры и сравнение VIN из двух блоков.",
+      "en": "Fuel, temperatures and a VIN comparison between control units."
+    },
+    "snorkmitzumi/idrive-apps": {
+      "ru": "Параметры двигателя, разгон, журнал поездок и настройки салона.",
+      "en": "Engine readings, acceleration timing, trip logs and cabin controls.",
+      "image": "https://raw.githubusercontent.com/snorkmitzumi/idrive-apps/37f6dc4a82a42117ef9d9a693b196c21b5b96586/docs/screens/combo_driving.png"
+    },
+    "usbkrapal/xdrive-offroad-pro": {
+      "ru": "Крен, тангаж, пробуксовка и параметры полного привода.",
+      "en": "Roll, pitch, wheel slip and all-wheel drive readings."
+    },
+    "juaneteavilan-spec/track-day-mode": {
+      "ru": "Давление и температура шин, масло и наддув на одном экране.",
+      "en": "Tyre pressure and temperature, oil readings and boost in one view.",
+      "image": "https://raw.githubusercontent.com/juaneteavilan-spec/track-day-mode/b3016049cb0ba4de5e8fdb5b395569806f68e842/docs/track-day-0.7.0.png"
+    },
+    "KKJatt/M-Power": {
+      "ru": "Мощность, момент, наддув и перегрузки на центральном экране.",
+      "en": "Power, torque, boost and g-force on the centre screen.",
+      "image": "https://raw.githubusercontent.com/KKJatt/M-Power/588d7fd8fc49f72b54b8e9effe354fb71efe8da0/docs/screens/overview.jpg"
+    },
+    "najarro/idrive8-apps": {
+      "ru": "Параметры M2 G87 и GPS-хронометраж круга. Интерфейс на испанском.",
+      "en": "M2 G87 readings and GPS lap timing with Spanish menus.",
+      "image": "https://raw.githubusercontent.com/najarro/idrive8-apps/f4d54cc718f5f60b50f9b0564afccdc249ed00e8/capturas/panel-m2-listo.png"
+    },
+    "kruglofed/kf-bmw-apps": {
+      "ru": "Расчёт расстояния, расход топлива и статистика поездок.",
+      "en": "Distance estimates, fuel consumption and trip statistics."
+    },
+    "giuseppesalatino-boop/mgu-apps": {
+      "ru": "Замеры разгона и торможения, запись данных двигателя и момент по осям.",
+      "en": "Time acceleration and braking, log engine data and view torque by axle.",
+      "image": "https://raw.githubusercontent.com/giuseppesalatino-boop/mgu-apps/6c764d97d6c5613ab0c06f55791bbabe98685f8e/true-time/docs/acceleration.png"
+    },
+    "giuseppesalatino-boop/mgu-apps-id8": {
+      "ru": "Замеры динамики, данные двигателя и мониторинг DPF на широком экране.",
+      "en": "Performance timing, engine data and DPF monitoring on the widescreen display.",
+      "image": "https://raw.githubusercontent.com/giuseppesalatino-boop/mgu-apps-id8/d4091ab6887cd46b563ea2a7f4ae5583a52f5bf2/ecu-live-data/docs/emulator-live.png"
+    },
+    "ker7123/ker_tools": {
+      "ru": "Запись сигналов автомобиля на USB и показания адаптивного круиза.",
+      "en": "Log vehicle signals to USB and monitor adaptive cruise settings."
+    },
+    "openringlabs/m-apps": {
+      "ru": "Графики двигателя и замеры разгона. Индикация передачи доступна на ID7.",
+      "en": "Engine charts and acceleration timing. Gear overlay available on ID7.",
+      "image": "https://raw.githubusercontent.com/openringlabs/m-apps/434abaa422491d2cf77d928eef7ead52c7349a80/docs/m_suits_preview.png",
+      "ru_id8": "Для ID8 заявлен только M Suits с графиками двигателя и замерами разгона.",
+      "en_id8": "ID8 support covers only M Suits, with engine charts and acceleration timing."
+    },
+    "ItzGies/Encore": {
+      "ru": "Обложка трека и синхронный текст песни на центральном экране.",
+      "en": "Album artwork and synchronised lyrics on the centre screen.",
+      "image": "https://raw.githubusercontent.com/ItzGies/Encore/f717fa5cc1632fdea5d6bc038f0b5626fca8ccf3/docs/media/idrive7.png",
+      "image_id8": "https://raw.githubusercontent.com/ItzGies/Encore/f717fa5cc1632fdea5d6bc038f0b5626fca8ccf3/docs/media/idrive8.png"
+    },
+    "JustAnotherPU/ridetube": {
+      "ru": "YouTube с подписками, плейлистами и субтитрами.",
+      "en": "Watch YouTube with subscriptions, playlists and subtitles.",
+      "image": "https://raw.githubusercontent.com/JustAnotherPU/ridetube/e6eee283b8567d48e5192b147ee6ad7dfb625084/docs/media/search-car.png"
+    },
+    "andrug05/tubevpn": {
+      "ru": "Вариант с отдельными настройками плеера. Заменяет оригинальный RideTube.",
+      "en": "Separate player settings. Replaces the original RideTube app and service.",
+      "image": "https://raw.githubusercontent.com/andrug05/tubevpn/1d55a6a95d60c50e18beea4622357c5e77902dd6/docs/media/home.png"
+    },
+    "rainset/rutube-mgu": {
+      "ru": "Поиск открытых роликов и прямых эфиров без авторизации.",
+      "en": "Search and play public videos and live streams without signing in.",
+      "image": "https://raw.githubusercontent.com/rainset/rutube-mgu/32530aa70b51fbee09543834be341dba3d680af2/docs/media/rutube-catalog.png"
+    },
+    "nnddd3-web/idrive7-twitch": {
+      "ru": "Прямые эфиры с чатом или полноэкранным видео и русским меню.",
+      "en": "Watch live streams alongside chat or in full screen, with Russian menus."
+    },
+    "cosminmocan/idrive7-tidal": {
+      "ru": "Музыка и клипы TIDAL с обложкой трека на приборке.",
+      "en": "TIDAL music and videos with album artwork on the cluster.",
+      "image": "https://raw.githubusercontent.com/cosminmocan/idrive7-tidal/7c2ab40b099197d5059d2e5abc3dc64316d3599f/tests/golden/screen-now-playing-paused.png"
+    },
+    "lamer80/mgu-id7-local-music": {
+      "ru": "Импорт с USB и воспроизведение MP3, M4A, FLAC и WAV без сети.",
+      "en": "Import MP3, M4A, FLAC and WAV from USB for offline playback.",
+      "image": "https://raw.githubusercontent.com/lamer80/mgu-id7-local-music/43557da5fd5bbe8f26bae3bd4d2f1069459761fe/docs/screenshot-player.png"
+    },
+    "pllanaio/bmw-airplay": {
+      "ru": "Приём AirPlay на штатном экране iDrive 7.",
+      "en": "Use your iDrive 7 display as an AirPlay receiver."
+    },
+    "pllanaio/mgu-browser": {
+      "ru": "Браузер с управлением шайбой iDrive и движок для Lampa.",
+      "en": "An iDrive controller browser and the engine for Lampa."
+    },
+    "usbkrapal/mgu-lampa": {
+      "ru": "Просмотр фильмов и сериалов с управлением шайбой или касанием.",
+      "en": "Browse films and TV series by touch or with the iDrive controller."
+    },
+    "leschi/mgu-media-client": {
+      "ru": "Доступ к фильмам с собственного сервера Jellyfin.",
+      "en": "Play videos from your own Jellyfin server."
+    },
+    "adivro-hub/cartv": {
+      "ru": "Собственные плейлисты M3U, потоки HLS и видео с телефона или Jellyfin.",
+      "en": "Play your own M3U lists, HLS streams, phone videos and Jellyfin media."
+    },
+    "JustAnotherPU/moonride": {
+      "ru": "Игры и рабочий стол домашнего компьютера на экране BMW.",
+      "en": "Stream games and a PC desktop to the BMW screen.",
+      "image": "https://raw.githubusercontent.com/JustAnotherPU/moonride/e81909824b6ff6111303b1b8fe91c9191694f00e/docs/media/home.png"
+    },
+    "Vizualyse/idrive-apps": {
+      "ru": "Трансляция на экраны BMW и второй экран CarPlay через hook111.",
+      "en": "Cast to BMW displays or show a second CarPlay screen with hook111.",
+      "image": "https://raw.githubusercontent.com/Vizualyse/idrive-apps/9766d42b9c1250c7e78461ea070194fcd2ec6461/native/vizualyse-cluster/docs/car-calibration-grid.jpg"
+    },
+    "clucraft/plex-idrive": {
+      "ru": "Поиск и продолжение просмотра в личной медиатеке Plex.",
+      "en": "Search and resume playback from a personal Plex library.",
+      "image": "https://raw.githubusercontent.com/clucraft/plex-idrive/ddb5819e4efef1bc9f32e7b2b56e20b88e174044/docs/home.png"
+    },
+    "Resul9704/MGU-CarPlay-WAN-Monitor": {
+      "ru": "Состояние CarPlay и статистика трафика без изменения настроек сети.",
+      "en": "Check CarPlay connectivity and traffic without changing network settings."
+    },
+    "JustAnotherPU/mgu-apps": {
+      "ru": "Фоновый контроль процессора и памяти с оповещениями о перегрузке.",
+      "en": "Monitor CPU and memory use and receive low-resource alerts.",
+      "image": "https://raw.githubusercontent.com/JustAnotherPU/mgu-apps/5307bec1af4593a5672a75617658153ebc2ceaa5/docs/media/sysmon.png"
+    },
+    "hexlay/idrive7-system-monitor": {
+      "ru": "Нагрузка на процессор и расход оперативной памяти MGU.",
+      "en": "View MGU processor load and RAM usage.",
+      "image": "https://raw.githubusercontent.com/hexlay/idrive7-system-monitor/145ca1f72b1e3e13ea9b2fb33ab3300700378077/docs/screenshots/sys_monitor.png"
+    },
+    "BMWEnthusiastUK/mgu-storage-monitor": {
+      "ru": "Свободное, занятое и зарезервированное место в памяти MGU.",
+      "en": "Check free, used and reserved storage on the head unit.",
+      "image": "https://raw.githubusercontent.com/BMWEnthusiastUK/mgu-storage-monitor/d57a6963aa92e5a2657479e9e22217e5b3154ab9/preview.png"
+    },
+    "dorindumitras/mgu-widget-app": {
+      "ru": "Запуск выбранных приложений через виджеты главного экрана.",
+      "en": "Launch selected apps from iDrive home screen widgets."
+    },
+    "adammann93/mgu-aa-dpi": {
+      "ru": "Компактный интерфейс Android Auto на центральном экране.",
+      "en": "Reduce the size of Android Auto controls on the centre screen."
+    },
+    "dorindumitras/ambient-drive": {
+      "ru": "Смена цвета подсветки при выборе режима езды или M/S.",
+      "en": "Adjust ambient colour with driving mode or M/S selection.",
+      "image": "https://github.com/user-attachments/assets/0c0f6855-62cd-4048-a3e8-61a513342ee4"
+    },
+    "ker7123/ker_ambient": {
+      "ru": "Девять зон подсветки и три профиля салона. Меню на корейском.",
+      "en": "Nine lighting zones and three cabin profiles with Korean menus."
+    },
+    "sargsyanvlad/teplo": {
+      "ru": "Автоподогрев руля и передних сидений по наружной температуре.",
+      "en": "Automatic steering wheel and seat heating based on outdoor temperature."
+    },
+    "timokhin/id7-eq-config": {
+      "ru": "Настройка звуковой сцены, эквалайзера и объёмного звука.",
+      "en": "Adjust sound stage, equaliser profiles and surround sound.",
+      "image": "https://raw.githubusercontent.com/timokhin/id7-eq-config/90793c8287056c4352885d04d9d1744230f87a26/docs/screenshots/profiles.png"
+    },
+    "markoni1408/mgu-homeassistant": {
+      "ru": "Управление домашним освещением из iDrive.",
+      "en": "Control smart home lighting from iDrive.",
+      "image": "https://raw.githubusercontent.com/markoni1408/mgu-homeassistant/49f3c93ce844626f0548e371a1cc36aaf79b3dfe/docs/screenshots/01-home.png"
+    },
+    "JustAnotherPU/ridewatch": {
+      "ru": "Просмотр домашних камер UniFi Protect и RTSP в машине.",
+      "en": "Watch home cameras through UniFi Protect and RTSP.",
+      "image": "https://raw.githubusercontent.com/JustAnotherPU/ridewatch/4b64fe238f35dce57073278658134691908fe13b/docs/media/live.jpg"
+    },
+    "flash8523/bmw-weather-mgu": {
+      "ru": "Прогноз Open-Meteo и виджет погоды. Меню на румынском.",
+      "en": "Open-Meteo forecast and weather widget with Romanian menus."
+    },
+    "loenne007/idrive-enginesound": {
+      "ru": "Звук двигателя через динамики с учётом оборотов, нагрузки и передачи.",
+      "en": "Engine sound through the speakers follows rpm, load and gear."
+    },
+    "andrug05/bmwweather": {
+      "ru": "Загрузка прогноза для штатного виджета погоды BMW.",
+      "en": "Feed forecast data to the factory BMW weather widget."
+    },
+    "sashkafff-ai/bmw-g30-idrive7-apps": {
+      "ru": "Трансляция игр с PS4 и PS5 на центральный экран.",
+      "en": "Stream PS4 and PS5 games to the centre screen."
+    },
+    "aurelmarius/bmw-games": {
+      "ru": "Гонки, пасьянс, змейка и другие игры под управлением iDrive.",
+      "en": "Racing, solitaire, snake and more games with iDrive controls.",
+      "image": "https://raw.githubusercontent.com/aurelmarius/bmw-games/9c7125cc83ad65dca839a5f9f01c56247679da8d/docs/screenshots/snake-game.png"
+    },
+    "iAbadia/idrive-games": {
+      "ru": "Шесть классических игр и таблица рекордов.",
+      "en": "Six classic games and a high score table.",
+      "image": "https://raw.githubusercontent.com/iAbadia/idrive-games/247324d718be76d5380ce148561676d495c61d26/apps/iabadia_m_arcade/preview/library.png"
+    },
+    "mistergahan/mgu-backgammon": {
+      "ru": "Две офлайн-игры с описанием на русском языке.",
+      "en": "Two offline games with Russian documentation.",
+      "image": "https://raw.githubusercontent.com/mistergahan/mgu-backgammon/24ceba2cdce04dcc31a48ec3590b2412784f7320/preview.png"
+    },
+    "MaxxxFoka/IDRIVE7GAMES": {
+      "ru": "Восемь мини-игр с управлением шайбой или касанием.",
+      "en": "Eight mini-games operated by touch or with the iDrive controller.",
+      "image": "https://raw.githubusercontent.com/MaxxxFoka/IDRIVE7GAMES/5c6ac210301822ec9108610e0c95013ba5136369/docs/media/parked-games/menu.png"
+    },
+    "arudmin/mguapps": {
+      "ru": "Две аркады с отдельной установкой и онлайн-рейтингом в Chrome Dino.",
+      "en": "Two standalone arcade games, with online rankings in Chrome Dino."
+    }
+  }
+}

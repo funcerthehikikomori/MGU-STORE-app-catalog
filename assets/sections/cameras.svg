@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Камеры, лимиты и АЗС">
+  <title>Камеры, лимиты и АЗС</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#ffb453" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#ffb453" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  03</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Камеры, лимиты и АЗС</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="2.4"><circle cx="-19" cy="0" r="71" stroke="#294769"/><circle cx="-19" cy="0" r="48" stroke="#346692"/><circle cx="-19" cy="0" r="30" stroke="#ffb453"/><path d="M-19 0-93-57A92 92 0 0 1 13-83Z" fill="#ffb453" fill-opacity=".2"/><path d="M-19 0-93-57" stroke="#ffb453"/><circle cx="-59" cy="-29" r="5" fill="#e5f9ff"/><circle cx="-19" cy="0" r="6" fill="#ffb453"/><rect x="45" y="-23" width="65" height="46" rx="7" fill="#101e35" stroke="#b9dafa"/><circle cx="80" r="14" stroke="#ffb453"/><circle cx="80" r="6" stroke="white"/><path d="M54-14H60M56 23v28m9-28v28" stroke="#b9dafa"/></g></g>
+  </g>
+</svg>

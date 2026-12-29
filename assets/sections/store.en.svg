@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Store &amp; collections">
+  <title>Store &amp; collections</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#48c2ff" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#48c2ff" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  01</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Store &amp; collections</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="2.5"><rect x="-94" y="-41" width="188" height="82" rx="10" fill="#091928" stroke="#437bb5"/><path d="M-86 -19H86" stroke="#284967"/><path d="M-80 -29H-49M65 -29H79" stroke="#48c2ff"/><g stroke="#d0ecff"><path d="M-66 -4h11v11h-11zm15 0h11v11h-11zm-15 15h11v11h-11zm15 0h11v11h-11z"/><path d="M-12 9a12 12 0 1 1 24 0 12 12 0 1 1-24 0M-4 9l4-4 5 4m-5-4v11" stroke="#48c2ff"/><path d="M47 2h26l-4 16H51L45-4h-5m15 28h1m10 0h1"/></g></g></g>
+  </g>
+</svg>

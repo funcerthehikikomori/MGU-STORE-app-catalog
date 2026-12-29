@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Игры">
+  <title>Игры</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#4ce0bf" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#4ce0bf" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  10</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Игры</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="3.5" stroke-linejoin="round"><path d="M-75-10Q-70-35-45-35H45Q70-35 75-10L87 30Q88 49 68 42L40 21H-40L-68 42Q-88 49-87 30Z" fill="#102441" stroke="#9fc5e8"/><path d="M-48-21V8M-62-7H-34" stroke="#4ce0bf" stroke-width="8" stroke-linecap="round"/><circle cx="45" cy="-19" r="5" fill="#ff7889"/><circle cx="58" cy="-6" r="5" fill="#4ce0bf"/><circle cx="32" cy="-6" r="5" fill="#ffc448"/><circle cx="45" cy="7" r="5" fill="#67a8ff"/><path d="M-12 0H-4M4 0H12" stroke="#739aca"/></g></g>
+  </g>
+</svg>

@@ -11,6 +11,9 @@ on:
       - ID7.en.md
       - ID8.en.md
       - translations/en.json
+      - catalog/projects.md
+      - catalog/cards.json
+      - 'assets/**'
       - tools/catalog.py
       - tools/test_catalog.py
       - .github/workflows/index.yml

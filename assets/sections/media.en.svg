@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Music, video &amp; browsers">
+  <title>Music, video &amp; browsers</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#c58bff" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#c58bff" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  07</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Music, video &amp; browsers</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke="#c58bff" stroke-width="4" stroke-linecap="round"><path d="M-130 -4V4"/><path d="M-120 -12V12"/><path d="M-110 -7V7"/><path d="M-100 -17V17"/><path d="M-90 -24V24"/><path d="M-80 -14V14"/><path d="M-70 -5V5"/><path d="M-60 -8V8"/><path d="M-50 -26V26"/><path d="M-40 -35V35"/><path d="M-30 -17V17"/><path d="M-20 -25V25"/><path d="M-10 -15V15"/><path d="M0 -10V10"/><path d="M10 -25V25"/><path d="M20 -14V14"/><path d="M30 -35V35"/><path d="M40 -27V27"/><path d="M50 -16V16"/><path d="M60 -19V19"/><path d="M70 -9V9"/><path d="M80 -5V5"/><path d="M90 -17V17"/><path d="M100 -25V25"/><path d="M110 -8V8"/><path d="M120 -15V15"/><path d="M130 -6V6"/></g><circle r="33" fill="#081b35" stroke="#cce5ff" stroke-width="3"/><path d="M-8-15 16 0-8 15Z" fill="#eef9ff"/></g>
+  </g>
+</svg>

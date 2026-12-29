@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Темы приборки">
+  <title>Темы приборки</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#ae99ff" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#ae99ff" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  04</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Темы приборки</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="3" stroke-linecap="round"><path d="M-125 31-98-19-77-31H-27L-12-14V10L-30 30H-110M125 31 98-19 77-31H27L12-14V10L30 30H110" stroke="#3a689b"/><path d="M-119 24-98-15-77-26H-29M119 24 98-15 77-26H29" stroke="#ae99ff" stroke-width="4"/><path d="M-79 15-43-15M79 15 51-13" stroke="#ff6676"/><path d="M-107 18-92-9-75-18H-32M107 18 92-9 75-18H32" stroke="#e4eeff" stroke-dasharray="1 6"/><path d="M-13 22h26m-20 5H7" stroke="#91caff"/></g></g>
+  </g>
+</svg>

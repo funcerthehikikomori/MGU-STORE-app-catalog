@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="112" viewBox="0 0 928 112" role="img" aria-label="Comfort &amp; sound">
+  <title>Comfort &amp; sound</title>
+  <defs>
+    <linearGradient id="paint"><stop stop-color="#0c1524"/><stop offset=".77" stop-color="#132e50"/><stop offset="1" stop-color="#081629"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 20V0H20" fill="none" stroke="#73bcff" stroke-width=".7" opacity=".3"/></pattern>
+    <clipPath id="panel"><rect width="928" height="112" rx="11"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="928" height="112" fill="url(#paint)"/>
+    <path d="M564 0H928V112H512Z" fill="url(#grid)"/>
+    <path d="M572 0H579L527 112H520Z" fill="#ffad55" opacity=".25"/>
+    <path d="M590 0H593L541 112H538Z" fill="#ffad55" opacity=".4"/>
+    <g transform="translate(35 21) skewX(-24)"><rect width="8" height="15" fill="#49cbff"/><rect x="11" width="8" height="15" fill="#426fea"/><rect x="22" width="8" height="15" fill="#f34454"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+      <text x="76" y="35" font-size="16" letter-spacing="2.6" fill="#b3d6fc">MGU STORE  /  09</text>
+      <text x="29" y="85" font-size="37" fill="#f5faff">Comfort &amp; sound</text>
+    </g>
+    <g transform="translate(748 56)" fill="none"><g stroke-width="2.6"><path d="M-112 37-76 8-25 3 5-18H41L68 5 107 15 118 37H-112Z" fill="#0e2441" stroke="#91bde8"/><path d="M-70 15-21 10 8-12H37L60 10 102 20" stroke="#ffad55" stroke-width="4"/><path d="M-14 11H50M16-12V11" stroke="#92bce0"/><circle cx="-62" cy="37" r="14" fill="#0c1d35" stroke="#689bc7"/><circle cx="70" cy="37" r="14" fill="#0c1d35" stroke="#689bc7"/><path d="M-88-6c-14-14 12-17 0-32m18 31c-14-14 12-18 0-33m18 34c-14-14 12-17 0-32" stroke="#ffad55" stroke-width="3.5" stroke-linecap="round"/></g></g>
+  </g>
+</svg>

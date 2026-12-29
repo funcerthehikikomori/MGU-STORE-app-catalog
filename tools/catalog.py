@@ -1,4 +1,4 @@
-"""Build the catalog index, iDrive views and offline exports from README.md."""
+"""Build both catalogs, iDrive views and offline exports from the shared project list."""
 import argparse
 import json
 import re
@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 ENGLISH = ROOT / "README.en.md"
 TRANSLATIONS = ROOT / "translations" / "en.json"
+PROJECTS = ROOT / "catalog" / "projects.md"
+GALLERY = ROOT / "catalog" / "cards.json"
 OUT = ROOT / "export"
 GENERATIONS = ("ID7", "ID8")
 ENTRY = re.compile(
@@ -52,15 +54,15 @@ def parse(text):
         if block.startswith('<a name='):
             # The anchor and the heading are separated by a blank line.
             anchor = re.fullmatch(r'<a name="([a-z][a-z0-9-]*)"></a>', block)
-            if not anchor or anchor[1] in groups or anchor[1] in ("contents", "install"):
+            if not anchor or anchor[1] in groups or anchor[1] in ("contents", "install", "new"):
                 raise ValueError(f"Некорректная или повторная ссылка на раздел {block}")
             parent = None
             current = anchor[1]
             groups[current] = {"title": "", "items": []}
         elif current and block.startswith("## ") and not groups[current]["title"]:
             groups[current]["title"] = block[3:].strip()
-        elif current and (block.startswith("> ") or block in (
-                "[К разделам ↑](#contents)", "[Back to contents ↑](#contents)")):
+        elif current and block.startswith("> "):
+            groups[current]["note"] = block[2:]
             parent = None
             continue
         else:
@@ -165,8 +167,11 @@ LEGEND = {
 def switcher(groups, views, active="README", en=False):
     russian = filename(active, False)
     english = filename(active, True)
-    language = (f"[Русский]({russian}) · **English**" if en
-                else f"**Русский** · [English]({english})")
+    # Regional indicator pairs appear as letters on some Windows devices.
+    ru_label = '<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский'
+    en_label = '<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English'
+    language = (f"[{ru_label}]({russian}) · **{en_label}**" if en
+                else f"**{ru_label}** · [{en_label}]({english})")
     labels = []
     for name, selected in {"README": groups, **views}.items():
         label = ("All" if en else "Все") if name == "README" else name
@@ -174,7 +179,8 @@ def switcher(groups, views, active="README", en=False):
         if name != active:
             caption = f"[{caption}]({filename(name, en)})"
         labels.append(caption)
-    legend = "🧪 " + LEGEND["en" if en else "ru"]
+    legend = ("🧪 Experimental or awaiting in-car confirmation. Some screens are from simulators."
+              if en else "🧪 Экспериментально или без проверки на машине. Среди снимков есть кадры из эмуляторов.")
     return "\n\n".join([language, "　·　".join(labels), legend])
 
 
@@ -211,50 +217,143 @@ def markdown_entry(entry, indent=""):
             f"{indent}  [{entry.repo}](https://github.com/{entry.repo})")
 
 
-def project_sections(groups, en, filtered, notes=None):
+def anchor(entry):
+    return "app-" + entry.repo.lower().replace("/", "--").replace(".", "-")
+
+
+def preview(entry, cards, en, active):
+    """Keep screenshot links in the author's repository, independent of the title."""
+    card = cards.get(entry.repo, {})
+    lang = "en" if en else "ru"
+    short = card.get(lang + "_" + active.lower(), card.get(lang, ""))
+    image = card.get("image_" + active.lower(), card.get("image_" + lang, card.get("image", "")))
+    if image:
+        root = re.escape(entry.repo)
+        allowed = (rf"https://(?:raw\.githubusercontent\.com/{root}/[0-9a-f]{{40}}/[^?#]+"
+                   rf"|github\.com/{root}/releases/download/[^?#]+"
+                   r"|github\.com/user-attachments/assets/[a-f0-9-]+)")
+        if not re.fullmatch(allowed, image):
+            raise ValueError(f"Проверьте источник снимка {entry.repo}")
+    return escape(short), escape(image, quote=True)
+
+
+def badges(entry, compact=False):
+    pieces = []
+    for mark in entry.generations:
+        name, _, detail = mark.partition(" ")
+        pieces.append(f'<img src="assets/{name}.svg" width="44" height="19" alt="{name}">')
+        if detail and not compact:
+            pieces.append(escape(detail))
+    if compact and any("🧪" in mark for mark in entry.generations):
+        pieces.append("🧪")
+    return " ".join(pieces)
+
+
+def card_row(entry, cards, en, active, child=False):
+    short, image = preview(entry, cards, en, active)
+    url = f"https://github.com/{entry.repo}"
+    more = "Details and installation" if en else "Описание и установка"
+    alt = ("Screen from " if en else "Экран из ") + entry.repo
+    # A single cell keeps the thumbnail beside its own summary even on narrow displays.
+    row = ['<tr><td width="100%">', f'<a name="{anchor(entry)}"></a>']
+    if image:
+        row.append(f'<a href="{image}"><img align="right" width="23%" src="{image}" alt="{alt}"></a>')
+    prefix = "↳ " if child else ""
+    row.append(f'{prefix}<strong><a href="{url}">{escape(entry.title)}</a></strong>  {badges(entry)}<br>')
+    description = escape(entry.description)
+    row.append(short or description)
+    row.append(f'<details><summary>{more} · <code>{escape(entry.channel)}</code></summary>')
+    if short and short != description:
+        row.append(f'<p>{description}</p>')
+    row.extend([f'<a href="{url}">{entry.repo}</a>', '</details></td></tr>'])
+    return "\n".join(row)
+
+
+def featured(groups, gallery, en, active):
+    entries = {item.repo: item for group in groups.values() for parent in group["items"]
+               for item in (parent, *parent.related)}
+    recent = [entries[key] for key in gallery["new"] if key in entries]
+    if not recent:
+        return ""
+    title = "New arrivals" if en else "Новинки"
+    all_items = "All recent additions" if en else "Все последние добавления"
+    gallery_items = []
+    links = []
+    for entry in recent:
+        _, image = preview(entry, gallery["cards"], en, active)
+        target = "#" + anchor(entry)
+        label = escape(entry.title)
+        if image and len(gallery_items) < 3:
+            gallery_items.append(f'<td align="center" width="33%"><a href="{target}">'
+                                 f'<img src="{image}" width="260" alt="{label}"><br>'
+                                 f'<strong>{label}</strong></a><br>{badges(entry, True)}</td>')
+        ids = " · ".join(escape(mark) for mark in entry.generations)
+        links.append(f'<li><a href="{target}">{label}</a> · {ids}</li>')
+    lines = ['<a name="new"></a>', "", f"## 🔥 {title}", ""]
+    if gallery_items:
+        lines.extend(["<table><tr>", *gallery_items, "</tr></table>", ""])
+    lines.extend([f"<details><summary>{all_items} ({len(recent)})</summary>",
+                  "<ul>", *links, "</ul></details>"])
+    return "\n".join(lines)
+
+
+def project_sections(groups, gallery, en, active, notes=None):
     back = "[Back to contents ↑](#contents)" if en else "[К разделам ↑](#contents)"
     all_label = "All generations" if en else "Все поколения"
     lines = []
     for key, group in groups.items():
-        lines.extend([f'<a name="{key}"></a>', "", "## " + group["title"], ""])
-        if notes and key in notes:
-            lines.extend(["> " + notes[key], ""])
+        banner = "assets/sections/" + key + (".en" if en else "") + ".svg"
+        heading = group["title"]
+        if (ROOT / banner).is_file():
+            heading = f'<img src="{banner}" width="100%" alt="{escape(heading)}">'
+        lines.extend([f'<a name="{key}"></a>', "", "## " + heading, ""])
+        note = (notes or {}).get(key, group.get("note", ""))
+        if note:
+            if len(note) > 235:
+                hint = "Usage notes" if en else "Что стоит знать"
+                lines.extend([f"<details><summary>{hint}</summary>", "", note, "", "</details>", ""])
+            else:
+                lines.extend(["> " + note, ""])
+        # Keep the table contiguous. Blank lines terminate a raw HTML block in GFM.
+        lines.append("<table>")
         for item in group["items"]:
-            lines.extend([markdown_entry(item), ""])
+            lines.append(card_row(item, gallery["cards"], en, active))
             for child in item.related:
-                lines.extend([markdown_entry(child, "  "), ""])
-        link = f" · [{all_label}]({filename('README', en)}#{key})" if filtered else ""
-        lines.extend([back + link, ""])
+                lines.append(card_row(child, gallery["cards"], en, active, child=True))
+        more = f" · [{all_label}]({filename('README', en)}#{key})" if active != "README" else ""
+        lines.extend(["</table>", "", back + more, ""])
     return "\n".join(lines).rstrip()
 
 
-def generation_page(name, groups, views, stamp, notice, en=False):
+def generation_page(name, groups, views, stamp, notice, gallery, en=False):
     view = views[name]
     count = sum(totals(view))
     if en:
-        intro = [f"# BMW iDrive {name[-1]} · Apps for MGU Store",
-                 f"**{name}** compatibility is based on the authors’ notes. Check equipment and firmware "
-                 "before installation. Test while parked.",
-                 "[How to add a source](README.en.md#install) · [Contribute](CONTRIBUTING.en.md)"]
+        title = f"# BMW iDrive {name[-1]} · Apps for MGU Store"
+        links = "[Contents](#contents) · [Add a source](README.en.md#install) · [Contribute](CONTRIBUTING.en.md)"
         contents, summary = "Contents", f"{count} repositories · Updated {stamp}"
         header, empty = "| Section | Repositories |", "No listings for this generation yet."
+        reminder = "Check your firmware and equipment. Install and test while parked."
+        label = "About the catalog"
     else:
-        intro = [f"# BMW iDrive {name[-1]} · Приложения для MGU Store",
-                 f"Подборка для **{name}** по данным авторов. В скобках указаны ограничения и отдельные компоненты. "
-                 "Проверьте комплектацию и прошивку перед установкой. Тестируйте на стоянке.",
-                 "[Как добавить источник](README.md#install) · [Как дополнить каталог](CONTRIBUTING.md)"]
+        title = f"# BMW iDrive {name[-1]} · Приложения для MGU Store"
+        links = "[Разделы](#contents) · [Как добавить источник](README.md#install) · [Дополнить каталог](CONTRIBUTING.md)"
         contents, summary = "Содержание", f"Репозиториев — {count} · Редакция от {stamp}"
         header, empty = "| Раздел | Репозитории |", "Для этого поколения пока нет проектов."
-    lines = ["<!-- Generated by tools/catalog.py -->", "", intro[0], "",
-             switcher(groups, views, name, en), "", intro[1], "", intro[2], "",
-             f"> {notice}", "", '<a name="contents"></a>', "", f"## {contents}", "", summary, ""]
+        reminder = "Проверьте прошивку и комплектацию. Устанавливайте и тестируйте приложения на стоянке."
+        label = "О каталоге"
+    lines = ["<!-- Generated by tools/catalog.py -->", "", title, "",
+             switcher(groups, views, name, en), "", links, "", reminder, "",
+             f"<details><summary>{label}</summary>", "", f"> {notice}", "", "</details>", "",
+             featured(view, gallery, en, name), "", '<a name="contents"></a>', "",
+             f"## {contents}", "", summary, ""]
     if not view:
         lines.append(empty)
     else:
         lines.extend([header, "| --- | ---: |"])
         for key, group in view.items():
             lines.append(f"| [{group['title']}](#{key}) | {sum(counts(group))} |")
-        lines.extend(["", project_sections(view, en, filtered=True)])
+        lines.extend(["", project_sections(view, gallery, en, name)])
     return "\n".join(lines) + "\n"
 
 
@@ -263,7 +362,7 @@ def write_block(text, key, content):
     return text[:start] + "\n\n" + content + "\n\n" + text[end:]
 
 
-def pages(text, groups, stamp, en=False):
+def pages(text, groups, stamp, gallery, en=False, notes=None):
     n, m = between(text, "notice")
     notice = text[n:m].strip().removeprefix("> ").strip()
     if not notice:
@@ -271,9 +370,11 @@ def pages(text, groups, stamp, en=False):
     views = {name: for_generation(groups, name) for name in GENERATIONS}
     text = write_block(text, "index", index(groups, stamp, views, en))
     text = write_block(text, "filters", switcher(groups, views, en=en))
+    text = write_block(text, "featured", featured(groups, gallery, en, "README"))
+    text = write_block(text, "projects", project_sections(groups, gallery, en, "README", notes))
     files = {ROOT / filename("README", en): text}
     for name in views:
-        files[ROOT / filename(name, en)] = generation_page(name, groups, views, stamp, notice, en)
+        files[ROOT / filename(name, en)] = generation_page(name, groups, views, stamp, notice, gallery, en)
     return files, notice
 
 
@@ -293,6 +394,7 @@ def reference_links(text, groups, url, en=False):
         href = page + target if target.startswith("#") else urljoin(url + "/blob/main/", target)
         if href not in seen:
             seen.add(href)
+            label = re.sub(r'<img [^>]+>\s*', '', label)
             links.append((label.strip("*"), href))
     return links
 
@@ -401,7 +503,7 @@ def printable(groups, url, stamp, notice, links, en=False):
     main, extra = totals(groups)
     if en:
         lang, title = "en", "BMW iDrive 7 and 8 · Apps for MGU Store"
-        language_link = '<a id="language" href="catalog.html" lang="ru">Русский</a> · <b>English</b>'
+        language_link = '<a id="language" href="catalog.html" lang="ru">🇷🇺 Русский</a> · <b>🇬🇧 English</b>'
         search, placeholder, all_name = "Search", "Name, description or author", "All"
         only, references = "Show 🧪 only", "Catalog links and sections"
         summary = f"{main + extra} repositories · {main} main and {extra} related."
@@ -410,7 +512,7 @@ def printable(groups, url, stamp, notice, links, en=False):
                  "For USB and source builds follow the project guide. Check compatibility before installing.")
     else:
         lang, title = "ru", "BMW iDrive 7 и 8 · Приложения для MGU Store"
-        language_link = '<b>Русский</b> · <a id="language" href="catalog.en.html" lang="en">English</a>'
+        language_link = '<b>🇷🇺 Русский</b> · <a id="language" href="catalog.en.html" lang="en">🇬🇧 English</a>'
         search, placeholder, all_name = "Поиск", "Название, описание или автор", "Все"
         only, references = "Только с меткой 🧪", "Ссылки и разделы каталога"
         summary = f"Всего репозиториев — {main + extra}. Основных — {main}, дополнительных — {extra}."
@@ -474,7 +576,8 @@ def main():
     mode.add_argument("--date", type=date.fromisoformat, help="дата редакции в формате YYYY-MM-DD")
     args = cli.parse_args()
     text = README.read_text(encoding="utf-8")
-    groups = parse(text)
+    groups = parse(PROJECTS.read_text(encoding="utf-8"))
+    gallery = json.loads(GALLERY.read_text(encoding="utf-8"))
     a, b = between(text, "index")
     if args.check or args.export:
         match = DATE.search(text[a:b])
@@ -486,14 +589,15 @@ def main():
         stamp = args.date or date.today()
     translations = json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
     english = english_groups(groups, translations)
-    en_text = write_block(ENGLISH.read_text(encoding="utf-8"), "projects",
-                          project_sections(english, True, False, translations["notes"]))
+    en_text = ENGLISH.read_text(encoding="utf-8")
     en_stamp = stamp.isoformat()
-    en_files, en_notice = pages(en_text, english, en_stamp, en=True)
+    en_files, en_notice = pages(en_text, english, en_stamp, gallery, en=True, notes=translations["notes"])
     stamp = stamp.strftime("%d.%m.%Y")
-    files, notice = pages(text, groups, stamp)
+    files, notice = pages(text, groups, stamp, gallery)
     files.update(en_files)
     for path, content in files.items():
+        if len(content.encode("utf-8")) >= 500 * 1024:
+            raise ValueError(f"{path.name} превышает лимит отображения на GitHub")
         if path.exists() and path.read_text(encoding="utf-8") == content:
             continue
         if args.check or args.export:

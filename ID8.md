@@ -2,17 +2,42 @@
 
 # BMW iDrive 8 · Приложения для MGU Store
 
-**Русский** · [English](ID8.en.md)
+**<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский** · [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English](ID8.en.md)
 
 [**Все (143)**](README.md)　·　[**ID7 (135)**](ID7.md)　·　**ID8 (30)**
 
-🧪 Автор назвал сборку экспериментальной или пока не подтвердил проверку на машине. В скобках уточнены версия или функция. Отсутствие метки не гарантирует совместимость.
+🧪 Экспериментально или без проверки на машине. Среди снимков есть кадры из эмуляторов.
 
-Подборка для **ID8** по данным авторов. В скобках указаны ограничения и отдельные компоненты. Проверьте комплектацию и прошивку перед установкой. Тестируйте на стоянке.
+[Разделы](#contents) · [Как добавить источник](README.md#install) · [Дополнить каталог](CONTRIBUTING.md)
 
-[Как добавить источник](README.md#install) · [Как дополнить каталог](CONTRIBUTING.md)
+Проверьте прошивку и комплектацию. Устанавливайте и тестируйте приложения на стоянке.
+
+<details><summary>О каталоге</summary>
 
 > Каталог носит справочный характер. При использовании приложений соблюдайте законодательство РФ. Просим не размещать здесь инструкции по обходу ограничений доступа, рекламу соответствующих средств и ссылки на такие материалы. Чтобы сообщить о спорной записи, укажите её название без повторной публикации ссылки.
+
+</details>
+
+<a name="new"></a>
+
+## 🔥 Новинки
+
+<table><tr>
+<td align="center" width="33%"><a href="#app-grabandrey--idrive-apps"><img src="https://raw.githubusercontent.com/grabandrey/idrive-apps/6a422890c287f3f74492228dafe73946cb19f3e0/packages/dash/tool/preview.png" width="260" alt="Dash и Vitals"><br><strong>Dash и Vitals</strong></a><br><img src="assets/ID8.svg" width="44" height="19" alt="ID8"> 🧪</td>
+<td align="center" width="33%"><a href="#app-kkjatt--m-power"><img src="https://raw.githubusercontent.com/KKJatt/M-Power/588d7fd8fc49f72b54b8e9effe354fb71efe8da0/docs/screens/overview.jpg" width="260" alt="M Power"><br><strong>M Power</strong></a><br><img src="assets/ID8.svg" width="44" height="19" alt="ID8"> 🧪</td>
+<td align="center" width="33%"><a href="#app-najarro--idrive8-apps"><img src="https://raw.githubusercontent.com/najarro/idrive8-apps/f4d54cc718f5f60b50f9b0564afccdc249ed00e8/capturas/panel-m2-listo.png" width="260" alt="Panel M2 и M Race Chrono"><br><strong>Panel M2 и M Race Chrono</strong></a><br><img src="assets/ID8.svg" width="44" height="19" alt="ID8"> 🧪</td>
+</tr></table>
+
+<details><summary>Все последние добавления (7)</summary>
+<ul>
+<li><a href="#app-grabandrey--idrive-apps">Dash и Vitals</a> · ID8 (🧪 Dash и Vitals)</li>
+<li><a href="#app-kkjatt--m-power">M Power</a> · ID8 (🧪 1.6.2 и 1.6.3)</li>
+<li><a href="#app-najarro--idrive8-apps">Panel M2 и M Race Chrono</a> · ID8 (🧪 только Panel M2)</li>
+<li><a href="#app-grabandrey--esagono-cluster">Esagono Cluster</a> · ID8 (🧪 виджет по данным автора)</li>
+<li><a href="#app-schnimo--qm-apps">Schnimo</a> · ID8 (центральный виджет)</li>
+<li><a href="#app-basckak--boost">Прогрев и наддув</a> · ID8 (🧪 без проверки на машине)</li>
+<li><a href="#app-snow1226-code--esagono-id8">Esagono Settings для ID8</a> · ID8 (🧪 графический режим)</li>
+</ul></details>
 
 <a name="contents"></a>
 
@@ -32,162 +57,321 @@
 
 <a name="store"></a>
 
-## 📦 Магазин и сборники приложений
+## <img src="assets/sections/store.svg" width="100%" alt="📦 Магазин и сборники приложений">
 
-- **MGU Store** · `Справка` · `ID8`<br>
-  Магазин для установки и обновления приложений на MGU. Автор объясняет, как впервые установить магазин, подключить источники и управлять им с телефона.<br>
-  [robertnisipeanu/mgu-store](https://github.com/robertnisipeanu/mgu-store)
-
-- **Awesome BMW MGU** · `Справка` · `ID8`<br>
-  Подборка приложений, инструментов и материалов для разработчиков с пометками о совместимости.<br>
-  [FidelisClayton/awesome-bmw-mgu](https://github.com/FidelisClayton/awesome-bmw-mgu)
-
-- **AQ MGU** · `Releases` · `ID8 (ветка id8, 🧪 True Time, DPF Monitoring, ECU Live Data)`<br>
-  Сборник приложений для iDrive 7 и 8. Готовые пакеты доступны через Releases. Для сборки на головном устройстве выберите ветку main для ID7 или id8 для ID8. Игры вынесены в ветку games.<br>
-  [tiraUnderCode23/AQ_MGU](https://github.com/tiraUnderCode23/AQ_MGU)
-
-  - **Car Lyrics для iDrive 8** · `main` · `ID8`<br>
-    Отдельная сборка Car Lyrics 0.3.10 для вывода текста песни. Может помочь, если при установке из AQ MGU магазин не определяет поколение iDrive, а повторная загрузка превышает лимит 64 МБ. Один пользователь подтвердил работу на ID8.<br>
-    [snow1226-code/car-lyrics-id8](https://github.com/snow1226-code/car-lyrics-id8)
-
-- **Приложения на русском** · `main` · `ID8 (в том числе Fault Scanner, Live Data и Redline)`<br>
-  Темы, виджеты, диагностика, управление подсветкой и сиденьями. Для браузера, AirPlay и видео откройте «Дополнительные приложения» и выберите «Подключить медиа-каталог». Основной источник оставьте подключённым.<br>
-  [DarkMuse1/idrive7-apps-ru](https://github.com/DarkMuse1/idrive7-apps-ru)
-
-- **«Яндекс Стрелка», «Студия света» и мультимедиа** · `Releases` · `ID8 (только «Студия света»)`<br>
-  На ID8 доступна «Студия света». На ID7 «Яндекс Стрелка» показывает на приборке и HUD расстояние до камеры, вид контроля и известный лимит. Есть данные по Москве и области. Работа поверх подсказок Яндекса в CarPlay требует проверки. Для ID7 также есть «Маяк», Bimmer Code, VK Видео и RUTUBE.<br>
-  [istt1899/x3](https://github.com/istt1899/x3)
-
-- **iDrive Custom Apps** · `main` · `ID8 (M Vitals, Redline, Fault Scanner)`<br>
-  M Vitals, Redline, замеры разгона и диагностика. Здесь же лежат движок отрисовки и инструменты, которые нужны некоторым сторонним приложениям.<br>
-  [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps)
-
-- **IterioDev** · `Tags` · `ID8`<br>
-  Drive Recorder, вывод камеры при повороте и трансляция экрана. В Overlays для ID8 есть ярлыки в панели климата и подсказки переключения передач для машин без штатных Shift Lights. Поддержка ID7 зависит от приложения и его версии.<br>
-  [IterioDev/car-apps](https://github.com/IterioDev/car-apps)
+<table>
+<tr><td width="100%">
+<a name="app-robertnisipeanu--mgu-store"></a>
+<a href="https://raw.githubusercontent.com/robertnisipeanu/mgu-store/3b38db159b695f8db511aa0629d42e1079354728/docs/screenshots/store.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/robertnisipeanu/mgu-store/3b38db159b695f8db511aa0629d42e1079354728/docs/screenshots/store.png" alt="Экран из robertnisipeanu/mgu-store"></a>
+<strong><a href="https://github.com/robertnisipeanu/mgu-store">MGU Store</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Установка приложений, обновления и управление магазином с телефона.
+<details><summary>Описание и установка · <code>Справка</code></summary>
+<p>Магазин для установки и обновления приложений на MGU. Автор объясняет, как впервые установить магазин, подключить источники и управлять им с телефона.</p>
+<a href="https://github.com/robertnisipeanu/mgu-store">robertnisipeanu/mgu-store</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-fidelisclayton--awesome-bmw-mgu"></a>
+<strong><a href="https://github.com/FidelisClayton/awesome-bmw-mgu">Awesome BMW MGU</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Подборка приложений, инструментов и документации для разработчиков.
+<details><summary>Описание и установка · <code>Справка</code></summary>
+<p>Подборка приложений, инструментов и материалов для разработчиков с пометками о совместимости.</p>
+<a href="https://github.com/FidelisClayton/awesome-bmw-mgu">FidelisClayton/awesome-bmw-mgu</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-tiraundercode23--aq_mgu"></a>
+<a href="https://raw.githubusercontent.com/tiraUnderCode23/AQ_MGU/abb478abc1a187c2b26f7d8bd76ebb769b241b71/docs/assets/apps/redline/preview-01.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/tiraUnderCode23/AQ_MGU/abb478abc1a187c2b26f7d8bd76ebb769b241b71/docs/assets/apps/redline/preview-01.png" alt="Экран из tiraUnderCode23/AQ_MGU"></a>
+<strong><a href="https://github.com/tiraUnderCode23/AQ_MGU">AQ MGU</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (ветка id8, 🧪 True Time, DPF Monitoring, ECU Live Data)<br>
+Сборник приложений с готовыми пакетами и отдельными ветками для ID7 и ID8.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>Сборник приложений для iDrive 7 и 8. Готовые пакеты доступны через Releases. Для сборки на головном устройстве выберите ветку main для ID7 или id8 для ID8. Игры вынесены в ветку games.</p>
+<a href="https://github.com/tiraUnderCode23/AQ_MGU">tiraUnderCode23/AQ_MGU</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-snow1226-code--car-lyrics-id8"></a>
+↳ <strong><a href="https://github.com/snow1226-code/car-lyrics-id8">Car Lyrics для iDrive 8</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Отдельная сборка для вывода текста песен на iDrive 8.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Отдельная сборка Car Lyrics 0.3.10 для вывода текста песни. Может помочь, если при установке из AQ MGU магазин не определяет поколение iDrive, а повторная загрузка превышает лимит 64 МБ. Один пользователь подтвердил работу на ID8.</p>
+<a href="https://github.com/snow1226-code/car-lyrics-id8">snow1226-code/car-lyrics-id8</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-darkmuse1--idrive7-apps-ru"></a>
+<strong><a href="https://github.com/DarkMuse1/idrive7-apps-ru">Приложения на русском</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (в том числе Fault Scanner, Live Data и Redline)<br>
+Русский интерфейс для диагностики, виджетов, подсветки и управления сиденьями.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Темы, виджеты, диагностика, управление подсветкой и сиденьями. Для браузера, AirPlay и видео откройте «Дополнительные приложения» и выберите «Подключить медиа-каталог». Основной источник оставьте подключённым.</p>
+<a href="https://github.com/DarkMuse1/idrive7-apps-ru">DarkMuse1/idrive7-apps-ru</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-istt1899--x3"></a>
+<a href="https://raw.githubusercontent.com/istt1899/x3/798cf2c49db8b41ad519bf2d158b5cfa036325a5/media/docs/preview/rutube-search.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/istt1899/x3/798cf2c49db8b41ad519bf2d158b5cfa036325a5/media/docs/preview/rutube-search.png" alt="Экран из istt1899/x3"></a>
+<strong><a href="https://github.com/istt1899/x3">«Яндекс Стрелка», «Студия света» и мультимедиа</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (только «Студия света»)<br>
+«Студия света» для управления подсветкой. Остальные приложения сборника доступны на ID7.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>На ID8 доступна «Студия света». На ID7 «Яндекс Стрелка» показывает на приборке и HUD расстояние до камеры, вид контроля и известный лимит. Есть данные по Москве и области. Работа поверх подсказок Яндекса в CarPlay требует проверки. Для ID7 также есть «Маяк», Bimmer Code, VK Видео и RUTUBE.</p>
+<a href="https://github.com/istt1899/x3">istt1899/x3</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-cauliflowermossgrape--idrive7-apps"></a>
+<a href="https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/53188a0c7ffb3e147346a969fe1ecba8eef414cb/docs/screens/draggy.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/53188a0c7ffb3e147346a969fe1ecba8eef414cb/docs/screens/draggy.png" alt="Экран из cauliflowermossgrape/idrive7-apps"></a>
+<strong><a href="https://github.com/cauliflowermossgrape/idrive7-apps">iDrive Custom Apps</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (M Vitals, Redline, Fault Scanner)<br>
+Спортивные приборы, диагностика и компоненты для других приложений.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>M Vitals, Redline, замеры разгона и диагностика. Здесь же лежат движок отрисовки и инструменты, которые нужны некоторым сторонним приложениям.</p>
+<a href="https://github.com/cauliflowermossgrape/idrive7-apps">cauliflowermossgrape/idrive7-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-iteriodev--car-apps"></a>
+<a href="https://raw.githubusercontent.com/IterioDev/car-apps/7a460bda7968c686611cdcaaaa0db287e31d888d/apps/oap-driverecorder-next/screenshots/clips.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/IterioDev/car-apps/7a460bda7968c686611cdcaaaa0db287e31d888d/apps/oap-driverecorder-next/screenshots/clips.png" alt="Экран из IterioDev/car-apps"></a>
+<strong><a href="https://github.com/IterioDev/car-apps">IterioDev</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Видеорегистратор, боковые камеры и трансляция экрана.
+<details><summary>Описание и установка · <code>Tags</code></summary>
+<p>Drive Recorder, вывод камеры при повороте и трансляция экрана. В Overlays для ID8 есть ярлыки в панели климата и подсказки переключения передач для машин без штатных Shift Lights. Поддержка ID7 зависит от приложения и его версии.</p>
+<a href="https://github.com/IterioDev/car-apps">IterioDev/car-apps</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#store)
 
 <a name="maps"></a>
 
-## 🗺️ Карты и навигация
+## <img src="assets/sections/maps.svg" width="100%" alt="🗺️ Карты и навигация">
 
-- **Maps on Cluster** · `Releases` · `ID8 (CarPlay, 🧪 HUD)`<br>
-  На ID7 выводит Яндекс Карты, Waze, Apple Maps и Google Maps через CarPlay, Google Maps через Android Auto. Для карты CarPlay на приборке есть режимы Dark, Light и Auto. Можно выбрать карточку манёвра от телефона или приложения, для второй изменить размер от 75 до 150%. На ID8 поддержка зависит от прошивки. Карта на HUD экспериментальная, на ID8 нужен уже работающий вывод на приборке.<br>
-  [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps)
+<table>
+<tr><td width="100%">
+<a name="app-robertnisipeanu--idrive-apps"></a>
+<a href="https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/apps/robertn_waze_cluster/docs/id8-main-carplay-patched.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/robertnisipeanu/idrive-apps/8afcf2122ebf3f38fdda6ef2edf478f88d05b6d8/apps/robertn_waze_cluster/docs/id8-main-carplay-patched.png" alt="Экран из robertnisipeanu/idrive-apps"></a>
+<strong><a href="https://github.com/robertnisipeanu/idrive-apps">Maps on Cluster</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (CarPlay, 🧪 HUD)<br>
+Карта CarPlay на приборке. Доступность вывода на HUD зависит от прошивки.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>На ID7 выводит Яндекс Карты, Waze, Apple Maps и Google Maps через CarPlay, Google Maps через Android Auto. Для карты CarPlay на приборке есть режимы Dark, Light и Auto. Можно выбрать карточку манёвра от телефона или приложения, для второй изменить размер от 75 до 150%. На ID8 поддержка зависит от прошивки. Карта на HUD экспериментальная, на ID8 нужен уже работающий вывод на приборке.</p>
+<a href="https://github.com/robertnisipeanu/idrive-apps">robertnisipeanu/idrive-apps</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#maps)
 
 <a name="cameras"></a>
 
-## 📷 Камеры, ограничения скорости и АЗС
+## <img src="assets/sections/cameras.svg" width="100%" alt="📷 Камеры, ограничения скорости и АЗС">
 
-- **SpeedCAM для iDrive 8** · `Releases` · `ID8 (🧪 GPS, звук и вывод на приборку)`<br>
-  В версии 0.1.9 дальность предупреждения зависит от типа камеры или препятствия. База устанавливается автоматически и работает без интернета. Нужны SpeedCAM ID8 Voice и cluster-render от 0.10.0. Приборку и HUD включают в настройках. Автор пока не подтвердил работу GPS, звука и вывода на машине.<br>
-  [skalitov-bit/speedcam-id8-beta](https://github.com/skalitov-bit/speedcam-id8-beta)
-
-- **BimmerVision** · `Releases` · `ID8 (🧪 запись на x86-64, бета)`<br>
-  Записывает видео с четырёх штатных камер Surround View на флешку USB 3.0 или новее. Для ID7 вышла версия 0.2.156, для ID8 на x86-64 — бета 0.2.146. Запись с камер на ID8 пока не подтверждена. На ARM64 доступен только тест меню и контроллера без записи.<br>
-  [Hexphase/BimmerVision](https://github.com/Hexphase/BimmerVision)
-
-- **Fuel MGU · Где бензин** · `main` · `ID8 (🧪 прототип, по манифесту)`<br>
-  Ищет ближайшую заправку по координатам автомобиля и выводит информацию на приборку или HUD. Прототип.<br>
-  [arudmin/mgugdebenz](https://github.com/arudmin/mgugdebenz)
+<table>
+<tr><td width="100%">
+<a name="app-skalitov-bit--speedcam-id8-beta"></a>
+<strong><a href="https://github.com/skalitov-bit/speedcam-id8-beta">SpeedCAM для iDrive 8</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 GPS, звук и вывод на приборку)<br>
+Предупреждения о камерах на ID8 с отдельной службой озвучки.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>В версии 0.1.9 дальность предупреждения зависит от типа камеры или препятствия. База устанавливается автоматически и работает без интернета. Нужны SpeedCAM ID8 Voice и cluster-render от 0.10.0. Приборку и HUD включают в настройках. Автор пока не подтвердил работу GPS, звука и вывода на машине.</p>
+<a href="https://github.com/skalitov-bit/speedcam-id8-beta">skalitov-bit/speedcam-id8-beta</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-hexphase--bimmervision"></a>
+<a href="https://raw.githubusercontent.com/Hexphase/BimmerVision/0423bb028ff291527bdb48e2157f1ea4c1d63f89/docs/images/idrive-four-cameras.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/Hexphase/BimmerVision/0423bb028ff291527bdb48e2157f1ea4c1d63f89/docs/images/idrive-four-cameras.jpg" alt="Экран из Hexphase/BimmerVision"></a>
+<strong><a href="https://github.com/Hexphase/BimmerVision">BimmerVision</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 запись на x86-64, бета)<br>
+Бета для x86-64. На ARM64 можно проверить меню и контроллер без записи видео.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>Записывает видео с четырёх штатных камер Surround View на флешку USB 3.0 или новее. Для ID7 вышла версия 0.2.156, для ID8 на x86-64 — бета 0.2.146. Запись с камер на ID8 пока не подтверждена. На ARM64 доступен только тест меню и контроллера без записи.</p>
+<a href="https://github.com/Hexphase/BimmerVision">Hexphase/BimmerVision</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-arudmin--mgugdebenz"></a>
+<strong><a href="https://github.com/arudmin/mgugdebenz">Fuel MGU · Где бензин</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 прототип, по манифесту)<br>
+Поиск ближайшей АЗС с выводом на приборку или HUD.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Ищет ближайшую заправку по координатам автомобиля и выводит информацию на приборку или HUD. Прототип.</p>
+<a href="https://github.com/arudmin/mgugdebenz">arudmin/mgugdebenz</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#cameras)
 
 <a name="hud"></a>
 
-## 📊 Показания приборки и проекция HUD
+## <img src="assets/sections/hud.svg" width="100%" alt="📊 Показания приборки и проекция HUD">
 
-- **Cluster+ и приложения chyiz** · `Releases` · `ID8 (только служба MGU LocalSend)`<br>
-  На ID7 Cluster+ добавляет к штатным шкалам мощность, температуру и передачу через cluster-render. Picture Frame показывает фото с USB, Dashcam Sender передаёт записи BMW Drive Recorder, LocalSend обменивается файлами по Wi-Fi. Для ID8 доступна только фоновая служба LocalSend.<br>
-  [chyiz/mgu-apps](https://github.com/chyiz/mgu-apps)
-
-  - **Исходники MGU LocalSend** · `Исходники` · `ID8 (только служба)`<br>
-    Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.<br>
-    [chyiz/mgu-localsend](https://github.com/chyiz/mgu-localsend)
-
-- **Schnimo** · `main` · `ID8 (центральный виджет)`<br>
-  На ID7 можно выбрать гоночную панель или круглые шкалы. На ID8 виджет занимает середину приборки. Есть индикаторы переключения передач над картой, вывод наддува и температур на HUD. Для приборки нужен cluster-render.<br>
-  [schnimo/qm-apps](https://github.com/schnimo/qm-apps)
-
-- **Dash и Vitals** · `main` · `ID8 (🧪 Dash и Vitals)`<br>
-  Dash выводит между штатными шкалами два циферблата, спортивный тахометр или цифровую скорость. Можно создать свою компоновку. Vitals показывает температуры жидкостей, давление и температуру шин. Автор пока не проверял эти виджеты на машине.<br>
-  [grabandrey/idrive-apps](https://github.com/grabandrey/idrive-apps)
-
-- **Прогрев и наддув** · `main` · `ID8 (🧪 без проверки на машине)`<br>
-  Виджет для приборки с тахометром, передачей, давлением наддува и температурой масла в двигателе и коробке. Два варианта отображения. Нужен cluster-render. На машине пока не проверен.<br>
-  [basckak/boost](https://github.com/basckak/boost)
-
-- **Esagono Cluster** · `main` · `ID8 (🧪 виджет по данным автора)`<br>
-  Кольцевой тахометр с подсказкой переключения передачи в центре приборки. Есть цвета Comfort, Sport и Track. Нужен cluster-render от 0.6.9, для чтения оборотов — hmictl из Overlays или Comfort от IterioDev.<br>
-  [grabandrey/esagono-cluster](https://github.com/grabandrey/esagono-cluster)
-
-  - **Esagono Settings для ID8** · `main` · `ID8 (🧪 графический режим)`<br>
-    Альтернативное меню настроек для тех, у кого не открывается штатная плитка Esagono. Заменяет только приложение настроек, нужна установленная служба Esagono Cluster. Владелец M340i 2024 года подтвердил работу 0.1.2. Новый графический режим проверяли в симуляторе.<br>
-    [snow1226-code/esagono-id8](https://github.com/snow1226-code/esagono-id8)
+<table>
+<tr><td width="100%">
+<a name="app-chyiz--mgu-apps"></a>
+<strong><a href="https://github.com/chyiz/mgu-apps">Cluster+ и приложения chyiz</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (только служба MGU LocalSend)<br>
+Для ID8 доступна только фоновая служба обмена файлами MGU LocalSend.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>На ID7 Cluster+ добавляет к штатным шкалам мощность, температуру и передачу через cluster-render. Picture Frame показывает фото с USB, Dashcam Sender передаёт записи BMW Drive Recorder, LocalSend обменивается файлами по Wi-Fi. Для ID8 доступна только фоновая служба LocalSend.</p>
+<a href="https://github.com/chyiz/mgu-apps">chyiz/mgu-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-chyiz--mgu-localsend"></a>
+<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Экран из chyiz/mgu-localsend"></a>
+↳ <strong><a href="https://github.com/chyiz/mgu-localsend">Исходники MGU LocalSend</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (только служба)<br>
+Передача файлов между MGU, телефоном и компьютером по Wi-Fi.
+<details><summary>Описание и установка · <code>Исходники</code></summary>
+<p>Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.</p>
+<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-schnimo--qm-apps"></a>
+<strong><a href="https://github.com/schnimo/qm-apps">Schnimo</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (центральный виджет)<br>
+Спортивный виджет между штатными шкалами, наддув и температуры на HUD.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>На ID7 можно выбрать гоночную панель или круглые шкалы. На ID8 виджет занимает середину приборки. Есть индикаторы переключения передач над картой, вывод наддува и температур на HUD. Для приборки нужен cluster-render.</p>
+<a href="https://github.com/schnimo/qm-apps">schnimo/qm-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-grabandrey--idrive-apps"></a>
+<a href="https://raw.githubusercontent.com/grabandrey/idrive-apps/6a422890c287f3f74492228dafe73946cb19f3e0/packages/dash/tool/preview.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/grabandrey/idrive-apps/6a422890c287f3f74492228dafe73946cb19f3e0/packages/dash/tool/preview.png" alt="Экран из grabandrey/idrive-apps"></a>
+<strong><a href="https://github.com/grabandrey/idrive-apps">Dash и Vitals</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 Dash и Vitals)<br>
+Спортивные шкалы, температуры и давление в шинах между штатными приборами.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Dash выводит между штатными шкалами два циферблата, спортивный тахометр или цифровую скорость. Можно создать свою компоновку. Vitals показывает температуры жидкостей, давление и температуру шин. Автор пока не проверял эти виджеты на машине.</p>
+<a href="https://github.com/grabandrey/idrive-apps">grabandrey/idrive-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-basckak--boost"></a>
+<strong><a href="https://github.com/basckak/boost">Прогрев и наддув</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 без проверки на машине)<br>
+Тахометр, передача, наддув и температуры масла двигателя и коробки.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Виджет для приборки с тахометром, передачей, давлением наддува и температурой масла в двигателе и коробке. Два варианта отображения. Нужен cluster-render. На машине пока не проверен.</p>
+<a href="https://github.com/basckak/boost">basckak/boost</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-grabandrey--esagono-cluster"></a>
+<a href="https://raw.githubusercontent.com/grabandrey/esagono-cluster/5db3f831249bfc7ea0c03f90be4a1434d00ed305/tools/esagono-cluster/preview.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/grabandrey/esagono-cluster/5db3f831249bfc7ea0c03f90be4a1434d00ed305/tools/esagono-cluster/preview.png" alt="Экран из grabandrey/esagono-cluster"></a>
+<strong><a href="https://github.com/grabandrey/esagono-cluster">Esagono Cluster</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 виджет по данным автора)<br>
+Кольцевой тахометр с подсказкой переключения передачи в центре приборки.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Кольцевой тахометр с подсказкой переключения передачи в центре приборки. Есть цвета Comfort, Sport и Track. Нужен cluster-render от 0.6.9, для чтения оборотов — hmictl из Overlays или Comfort от IterioDev.</p>
+<a href="https://github.com/grabandrey/esagono-cluster">grabandrey/esagono-cluster</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-snow1226-code--esagono-id8"></a>
+↳ <strong><a href="https://github.com/snow1226-code/esagono-id8">Esagono Settings для ID8</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 графический режим)<br>
+Альтернативное меню для установленной службы Esagono Cluster.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Альтернативное меню настроек для тех, у кого не открывается штатная плитка Esagono. Заменяет только приложение настроек, нужна установленная служба Esagono Cluster. Владелец M340i 2024 года подтвердил работу 0.1.2. Новый графический режим проверяли в симуляторе.</p>
+<a href="https://github.com/snow1226-code/esagono-id8">snow1226-code/esagono-id8</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#hud)
 
 <a name="diagnostics"></a>
 
-## 🔧 Диагностика и телеметрия
+## <img src="assets/sections/diagnostics.svg" width="100%" alt="🔧 Диагностика и телеметрия">
 
-- **Расходы, Подсветка и Рядом** · `main` · `ID8`<br>
-  Приложение «Расходы» определяет заправки по изменению уровня топлива, ведёт журнал работ и отслеживает интервалы ТО. Данные хранятся на MGU. В том же источнике есть «Подсветка» и «Рядом». Последнее приложение по GPS находит интересные места поблизости. Нужен idrive7-renderd.<br>
-  [kazdenleo/mgu-car-expenses](https://github.com/kazdenleo/mgu-car-expenses)
-
-- **Paget96 Garage** · `Releases` · `ID8 (Datalog, Health, Electric, Lights, Exhaust, 🧪 световые шоу)`<br>
-  Параметры двигателя, состояние автомобиля, управление светом и выхлопной заслонкой.<br>
-  [Paget96/Paget96-Garage](https://github.com/Paget96/Paget96-Garage)
-
-- **Sideways** · `main` · `ID8`<br>
-  Телеметрия дрифта для трека. Оценивает серии заносов и показывает результат на центральном экране. MGU Store собирает приложение прямо на головном устройстве. Нужен mgu-render.<br>
-  [tensai011/sideways-mgu](https://github.com/tensai011/sideways-mgu)
-
-  - **Исходный код Sideways** · `Исходники` · `ID8`<br>
-    Копия исходников Sideways. Для установки через MGU Store используйте источник tensai011/sideways-mgu выше.<br>
-    [jaimeen77-cmyk/sideways](https://github.com/jaimeen77-cmyk/sideways)
-
-- **DPF/OPF Monitor** · `main` · `ID8 (🧪 эмулятор)`<br>
-  Показывает загрузку сажевого фильтра, температуру выхлопа и историю регенераций. Мониторинг дизеля автор проверял на X5 G05 25d с ID7. Для некоторых бензиновых моторов есть предварительный режим чтения OPF. Запрос регенерации дизеля проверяли только в симуляции.<br>
-  [sas46/idrive7_dpf_app](https://github.com/sas46/idrive7_dpf_app)
-
-- **M Power** · `main` · `ID8 (🧪 1.6.2 и 1.6.3)`<br>
-  Показывает на центральном экране мощность, крутящий момент, наддув, передачу и перегрузки. Есть бортовой компьютер и таймер. Версию 1.6.1 автор проверил на M3 G80 с механической коробкой и ID8.<br>
-  [KKJatt/M-Power](https://github.com/KKJatt/M-Power)
-
-- **Panel M2 и M Race Chrono** · `main` · `ID8 (🧪 только Panel M2)`<br>
-  Panel M2 показывает температуры и наддув на M2 G87 с S58. M Race Chrono измеряет время круга по GPS. Меню на испанском. Автор проверил хронометраж на G87, а Panel M2 — в эмуляторе.<br>
-  [najarro/idrive8-apps](https://github.com/najarro/idrive8-apps)
-
-- **True Time, ECU Live Data и DPF Monitoring для ID8** · `main` · `ID8 (🧪 эмулятор)`<br>
-  Отдельная версия трёх приложений для широкого экрана. Нужен mgu-render. В этом источнике нет xDrive Live Data. На автомобиле с ID8 сборку пока не проверяли.<br>
-  [giuseppesalatino-boop/mgu-apps-id8](https://github.com/giuseppesalatino-boop/mgu-apps-id8)
-
-- **M Suits и Center Gear Overlay** · `main` · `ID8 (🧪 только M Suits)`<br>
-  M Suits показывает параметры двигателя, строит графики за пять минут, выгружает данные в CSV, измеряет разгон и читает ошибки. Center Gear Overlay выводит передачу поверх штатных шкал и требует cluster-render.<br>
-  [openringlabs/m-apps](https://github.com/openringlabs/m-apps)
+<table>
+<tr><td width="100%">
+<a name="app-kazdenleo--mgu-car-expenses"></a>
+<strong><a href="https://github.com/kazdenleo/mgu-car-expenses">Расходы, Подсветка и Рядом</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Журнал заправок и обслуживания, подсветка и поиск мест рядом.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Приложение «Расходы» определяет заправки по изменению уровня топлива, ведёт журнал работ и отслеживает интервалы ТО. Данные хранятся на MGU. В том же источнике есть «Подсветка» и «Рядом». Последнее приложение по GPS находит интересные места поблизости. Нужен idrive7-renderd.</p>
+<a href="https://github.com/kazdenleo/mgu-car-expenses">kazdenleo/mgu-car-expenses</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-paget96--paget96-garage"></a>
+<a href="https://raw.githubusercontent.com/Paget96/Paget96-Garage/d3a2111244d396c046762cf19896eb4069d5bc90/docs/media/cars/datalog-boost-s63-v8.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/Paget96/Paget96-Garage/d3a2111244d396c046762cf19896eb4069d5bc90/docs/media/cars/datalog-boost-s63-v8.png" alt="Экран из Paget96/Paget96-Garage"></a>
+<strong><a href="https://github.com/Paget96/Paget96-Garage">Paget96 Garage</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (Datalog, Health, Electric, Lights, Exhaust, 🧪 световые шоу)<br>
+Параметры двигателя, диагностика и управление светом.
+<details><summary>Описание и установка · <code>Releases</code></summary>
+<p>Параметры двигателя, состояние автомобиля, управление светом и выхлопной заслонкой.</p>
+<a href="https://github.com/Paget96/Paget96-Garage">Paget96/Paget96-Garage</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-tensai011--sideways-mgu"></a>
+<strong><a href="https://github.com/tensai011/sideways-mgu">Sideways</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Телеметрия дрифта с оценкой серий заносов на треке.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Телеметрия дрифта для трека. Оценивает серии заносов и показывает результат на центральном экране. MGU Store собирает приложение прямо на головном устройстве. Нужен mgu-render.</p>
+<a href="https://github.com/tensai011/sideways-mgu">tensai011/sideways-mgu</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-jaimeen77-cmyk--sideways"></a>
+<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg" alt="Экран из jaimeen77-cmyk/sideways"></a>
+↳ <strong><a href="https://github.com/jaimeen77-cmyk/sideways">Исходный код Sideways</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Копия исходного кода Sideways. Для установки используйте основной источник.
+<details><summary>Описание и установка · <code>Исходники</code></summary>
+<p>Копия исходников Sideways. Для установки через MGU Store используйте источник tensai011/sideways-mgu выше.</p>
+<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-sas46--idrive7_dpf_app"></a>
+<a href="https://raw.githubusercontent.com/sas46/idrive7_dpf_app/c39e88a679a0a5c28490ce3a3a7547982ba9ccbb/screenshots/overview.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/sas46/idrive7_dpf_app/c39e88a679a0a5c28490ce3a3a7547982ba9ccbb/screenshots/overview.png" alt="Экран из sas46/idrive7_dpf_app"></a>
+<strong><a href="https://github.com/sas46/idrive7_dpf_app">DPF/OPF Monitor</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 эмулятор)<br>
+Загрузка сажевого фильтра, температура выхлопа и история регенераций.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Показывает загрузку сажевого фильтра, температуру выхлопа и историю регенераций. Мониторинг дизеля автор проверял на X5 G05 25d с ID7. Для некоторых бензиновых моторов есть предварительный режим чтения OPF. Запрос регенерации дизеля проверяли только в симуляции.</p>
+<a href="https://github.com/sas46/idrive7_dpf_app">sas46/idrive7_dpf_app</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-kkjatt--m-power"></a>
+<a href="https://raw.githubusercontent.com/KKJatt/M-Power/588d7fd8fc49f72b54b8e9effe354fb71efe8da0/docs/screens/overview.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/KKJatt/M-Power/588d7fd8fc49f72b54b8e9effe354fb71efe8da0/docs/screens/overview.jpg" alt="Экран из KKJatt/M-Power"></a>
+<strong><a href="https://github.com/KKJatt/M-Power">M Power</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 1.6.2 и 1.6.3)<br>
+Мощность, момент, наддув и перегрузки на центральном экране.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Показывает на центральном экране мощность, крутящий момент, наддув, передачу и перегрузки. Есть бортовой компьютер и таймер. Версию 1.6.1 автор проверил на M3 G80 с механической коробкой и ID8.</p>
+<a href="https://github.com/KKJatt/M-Power">KKJatt/M-Power</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-najarro--idrive8-apps"></a>
+<a href="https://raw.githubusercontent.com/najarro/idrive8-apps/f4d54cc718f5f60b50f9b0564afccdc249ed00e8/capturas/panel-m2-listo.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/najarro/idrive8-apps/f4d54cc718f5f60b50f9b0564afccdc249ed00e8/capturas/panel-m2-listo.png" alt="Экран из najarro/idrive8-apps"></a>
+<strong><a href="https://github.com/najarro/idrive8-apps">Panel M2 и M Race Chrono</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 только Panel M2)<br>
+Параметры M2 G87 и GPS-хронометраж круга. Интерфейс на испанском.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Panel M2 показывает температуры и наддув на M2 G87 с S58. M Race Chrono измеряет время круга по GPS. Меню на испанском. Автор проверил хронометраж на G87, а Panel M2 — в эмуляторе.</p>
+<a href="https://github.com/najarro/idrive8-apps">najarro/idrive8-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-giuseppesalatino-boop--mgu-apps-id8"></a>
+<a href="https://raw.githubusercontent.com/giuseppesalatino-boop/mgu-apps-id8/d4091ab6887cd46b563ea2a7f4ae5583a52f5bf2/ecu-live-data/docs/emulator-live.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/giuseppesalatino-boop/mgu-apps-id8/d4091ab6887cd46b563ea2a7f4ae5583a52f5bf2/ecu-live-data/docs/emulator-live.png" alt="Экран из giuseppesalatino-boop/mgu-apps-id8"></a>
+<strong><a href="https://github.com/giuseppesalatino-boop/mgu-apps-id8">True Time, ECU Live Data и DPF Monitoring для ID8</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 эмулятор)<br>
+Замеры динамики, данные двигателя и мониторинг DPF на широком экране.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Отдельная версия трёх приложений для широкого экрана. Нужен mgu-render. В этом источнике нет xDrive Live Data. На автомобиле с ID8 сборку пока не проверяли.</p>
+<a href="https://github.com/giuseppesalatino-boop/mgu-apps-id8">giuseppesalatino-boop/mgu-apps-id8</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-openringlabs--m-apps"></a>
+<a href="https://raw.githubusercontent.com/openringlabs/m-apps/434abaa422491d2cf77d928eef7ead52c7349a80/docs/m_suits_preview.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/openringlabs/m-apps/434abaa422491d2cf77d928eef7ead52c7349a80/docs/m_suits_preview.png" alt="Экран из openringlabs/m-apps"></a>
+<strong><a href="https://github.com/openringlabs/m-apps">M Suits и Center Gear Overlay</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 только M Suits)<br>
+Для ID8 заявлен только M Suits с графиками двигателя и замерами разгона.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>M Suits показывает параметры двигателя, строит графики за пять минут, выгружает данные в CSV, измеряет разгон и читает ошибки. Center Gear Overlay выводит передачу поверх штатных шкал и требует cluster-render.</p>
+<a href="https://github.com/openringlabs/m-apps">openringlabs/m-apps</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#diagnostics)
 
 <a name="media"></a>
 
-## 🎬 Музыка, видео и браузер
+## <img src="assets/sections/media.svg" width="100%" alt="🎬 Музыка, видео и браузер">
 
-- **Encore** · `main` · `ID8 (🧪 0.1.0, симулятор)`<br>
-  Обложка и синхронный текст текущей композиции на центральном экране. Текст загружается из LRCLIB, обложки — из iTunes или Deezer. Нужны интернет на MGU и рендерер. Для двух поколений предусмотрены разные пакеты. Версия 0.1.0 проверена в симуляторе.<br>
-  [ItzGies/Encore](https://github.com/ItzGies/Encore)
+<table>
+<tr><td width="100%">
+<a name="app-itzgies--encore"></a>
+<a href="https://raw.githubusercontent.com/ItzGies/Encore/f717fa5cc1632fdea5d6bc038f0b5626fca8ccf3/docs/media/idrive8.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/ItzGies/Encore/f717fa5cc1632fdea5d6bc038f0b5626fca8ccf3/docs/media/idrive8.png" alt="Экран из ItzGies/Encore"></a>
+<strong><a href="https://github.com/ItzGies/Encore">Encore</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 0.1.0, симулятор)<br>
+Обложка трека и синхронный текст песни на центральном экране.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Обложка и синхронный текст текущей композиции на центральном экране. Текст загружается из LRCLIB, обложки — из iTunes или Deezer. Нужны интернет на MGU и рендерер. Для двух поколений предусмотрены разные пакеты. Версия 0.1.0 проверена в симуляторе.</p>
+<a href="https://github.com/ItzGies/Encore">ItzGies/Encore</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#media)
 
 <a name="games"></a>
 
-## 🎮 Игры
+## <img src="assets/sections/games.svg" width="100%" alt="🎮 Игры">
 
-- **Flappy Bird и Chrome Dino** · `main` · `ID8 (🧪 симулятор)`<br>
-  Две аркады с управлением шайбой или касанием. В Chrome Dino есть четыре уровня сложности, личные рекорды и онлайн-рейтинг. Игры устанавливаются по отдельности.<br>
-  [arudmin/mguapps](https://github.com/arudmin/mguapps)
+<table>
+<tr><td width="100%">
+<a name="app-arudmin--mguapps"></a>
+<strong><a href="https://github.com/arudmin/mguapps">Flappy Bird и Chrome Dino</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (🧪 симулятор)<br>
+Две аркады с отдельной установкой и онлайн-рейтингом в Chrome Dino.
+<details><summary>Описание и установка · <code>main</code></summary>
+<p>Две аркады с управлением шайбой или касанием. В Chrome Dino есть четыре уровня сложности, личные рекорды и онлайн-рейтинг. Игры устанавливаются по отдельности.</p>
+<a href="https://github.com/arudmin/mguapps">arudmin/mguapps</a>
+</details></td></tr>
+</table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#games)

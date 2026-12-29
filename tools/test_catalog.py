@@ -1,6 +1,8 @@
 """Run from the repository root with python -m unittest discover -s tools."""
+import json
 import re
 import unittest
+import xml.etree.ElementTree as ET
 
 import catalog
 
@@ -54,27 +56,59 @@ class PublishedPagesTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.text = catalog.README.read_text(encoding="utf-8")
-        cls.groups = catalog.parse(cls.text)
+        cls.groups = catalog.parse(catalog.PROJECTS.read_text(encoding="utf-8"))
 
-    def test_exact_repository_lists_in_source_order(self):
-        for name in catalog.GENERATIONS:
-            expected = [entry.repo for group in self.groups.values() for item in group["items"]
-                        for entry in (item, *item.related)
-                        if any(mark.startswith(name) for mark in entry.generations)]
+    def test_pages_match_source_order_and_generation_scope(self):
+        entries = [entry for group in self.groups.values() for item in group["items"]
+                   for entry in (item, *item.related)]
+        for name in ("README", *catalog.GENERATIONS):
+            expected = [entry for entry in entries if name == "README" or
+                        any(mark.startswith(name) for mark in entry.generations)]
             for en in (False, True):
                 page = (catalog.ROOT / catalog.filename(name, en)).read_text(encoding="utf-8")
-                actual = re.findall(r"^ +\[([^\]]+)\]\(https://github\.com/", page, re.M)
-                self.assertEqual(actual, expected, name)
-                self.assertIn(f"**{name} ({len(expected)})**", page)
+                rows = re.findall(r'<tr><td width="100%">(.*?)</td></tr>', page, re.S)
+                self.assertEqual(len(rows), len(expected))
+                self.assertIn(f"({len(expected)})**", page)
+                for entry, row in zip(expected, rows):
+                    self.assertIn(f'href="https://github.com/{entry.repo}"', row)
+                    self.assertIn(f'<a name="{catalog.anchor(entry)}"></a>', row)
+                    self.assertIn("<details><summary>", row)
+                    marks = [m for m in entry.generations if name == "README" or m.startswith(name)]
+                    self.assertEqual(re.findall(r'alt="(ID[78])"', row), [m[:3] for m in marks])
+                    self.assertEqual(row.count("🧪"), sum("🧪" in m for m in marks))
+                    self.assertNotIn("\n\n", row, "Blank lines break GFM tables")
 
-    def test_same_projects_and_testing_scope(self):
-        def inventory(groups):
-            return [(key, item.repo, entry.repo, catalog.CHANNELS.get(entry.channel, entry.channel),
-                     [(mark[:3], "🧪" in mark) for mark in entry.generations])
-                    for key, group in groups.items() for item in group["items"]
-                    for entry in (item, *item.related)]
-        translated = catalog.parse(catalog.ENGLISH.read_text(encoding="utf-8"))
-        self.assertEqual(inventory(self.groups), inventory(translated))
+    def test_card_images_and_new_arrivals(self):
+        gallery = json.loads(catalog.GALLERY.read_text(encoding="utf-8"))
+        entries = {entry.repo: entry for group in self.groups.values() for item in group["items"]
+                   for entry in (item, *item.related)}
+        self.assertEqual(len(gallery["new"]), len(set(gallery["new"])))
+        self.assertTrue(set(gallery["new"]) <= entries.keys())
+        for repo, card in gallery["cards"].items():
+            self.assertIn(repo, entries)
+            self.assertTrue(card["ru"].strip() and card["en"].strip())
+            for active in ("README", "ID7", "ID8"):
+                for en in (False, True):
+                    _, image = catalog.preview(entries[repo], gallery["cards"], en, active)
+                    if "image" in card:
+                        self.assertTrue(image)
+        self.assertNotIn("<img align=", catalog.card_row(entries[next(iter(entries))], {}, False, "ID7"))
+
+    def test_asset_files(self):
+        for svg in (catalog.ROOT / "assets").rglob("*.svg"):
+            self.assertTrue(ET.parse(svg).getroot().tag.endswith("svg"), svg)
+        for name in ("README", *catalog.GENERATIONS):
+            for en in (False, True):
+                page = (catalog.ROOT / catalog.filename(name, en)).read_text(encoding="utf-8")
+                self.assertIn("🇬🇧", page)
+                self.assertIn("🇷🇺", page)
+                local = re.findall(r'src="(assets/[^"]+)"', page)
+                self.assertTrue(local)
+                for path in set(local):
+                    self.assertTrue((catalog.ROOT / path).is_file(), path)
+                for anchor in re.findall(r'href="#([^"]+)"', page):
+                    self.assertEqual(page.count(f'<a name="{anchor}"></a>'), 1, anchor)
+                self.assertLess(len(page.encode()), 500 * 1024)
 
     def test_navigation(self):
         names = ("README", *catalog.GENERATIONS)

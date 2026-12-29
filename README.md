@@ -221,7 +221,7 @@
     [skalitov-bit/speedcam-id8-beta](https://github.com/skalitov-bit/speedcam-id8-beta)
 
 - **BMW Sugar Apps** · `main` · `ID7 (🧪 Яндекс на G20)`<br>
-  SpeedCam предупреждает о камерах по GPS на HUD и приборке. Тестовый HUD Turn показывает следующий манёвр по данным BMW или подключённого телефона, встроенная геометрия поворотов охватывает запад Украины. Нужен cluster-render. Отдельное приложение DeX Drive выводит Samsung DeX на центральный экран. Яндекс на G20 не проверен.<br>
+  SpeedCam предупреждает о камерах по GPS на HUD и приборке. Тестовый HUD Turn показывает следующий манёвр по данным BMW или подключённого телефона. Встроенные схемы поворотов доступны только для части дорог. Нужен cluster-render. Отдельное приложение DeX Drive выводит Samsung DeX на центральный экран. Яндекс на G20 не проверен.<br>
   [Zakh294/bmw-sugar-apps](https://github.com/Zakh294/bmw-sugar-apps)
 
   - **SpeedCam с контролем средней скорости** · `main` · `ID7`<br>

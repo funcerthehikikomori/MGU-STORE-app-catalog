@@ -178,7 +178,7 @@
       "description": "In 0.1.9 alert range depends on the camera or hazard. The database installs automatically and works offline. Requires SpeedCAM ID8 Voice and cluster-render 0.10.0+. Enable cluster and HUD output in settings. GPS, audio and display still need in-car confirmation."
     },
     "Zakh294/bmw-sugar-apps": {
-      "description": "GPS camera alerts on the HUD and cluster. Experimental HUD Turn uses BMW or phone directions and includes junction geometry for western Ukraine. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20."
+      "description": "GPS camera alerts on the HUD and cluster. Experimental HUD Turn shows the next manoeuvre using directions from BMW or a connected phone. Built-in junction data covers only some roads. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20."
     },
     "RomanZubriychuk/idrive7-speedcam": {
       "title": "SpeedCam with average speed monitoring",

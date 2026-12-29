@@ -221,7 +221,7 @@ If the on-screen keyboard is unavailable on iDrive 8, enable **Settings → Phon
     [skalitov-bit/speedcam-id8-beta](https://github.com/skalitov-bit/speedcam-id8-beta)
 
 - **BMW Sugar Apps** · `main` · `ID7 (🧪 Yandex on the G20)`<br>
-  GPS camera alerts on the HUD and cluster. Experimental HUD Turn uses BMW or phone directions and includes junction geometry for western Ukraine. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20.<br>
+  GPS camera alerts on the HUD and cluster. Experimental HUD Turn shows the next manoeuvre using directions from BMW or a connected phone. Built-in junction data covers only some roads. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20.<br>
   [Zakh294/bmw-sugar-apps](https://github.com/Zakh294/bmw-sugar-apps)
 
   - **SpeedCam with average speed monitoring** · `main` · `ID7`<br>

@@ -50,15 +50,17 @@
 | Раздел | Репозитории |
 | --- | ---: |
 | [📦 Магазин и сборники приложений](#store) | 10 |
-| [🗺️ Карты и навигация](#maps) | 17 |
+| [🗺️ Карты и навигация](#maps) | 15 |
 | [📷 Камеры, ограничения скорости и АЗС](#cameras) | 14 |
-| [🎨 Темы приборной панели](#themes) | 21 |
-| [📊 Показания приборки и проекция HUD](#hud) | 17 |
-| [🔧 Диагностика и телеметрия](#diagnostics) | 20 |
+| [🎨 Темы приборной панели](#themes) | 20 |
+| [📊 Показания приборки и проекция HUD](#hud) | 13 |
+| [🔧 Диагностика и телеметрия](#diagnostics) | 19 |
 | [🎬 Музыка, видео и браузер](#media) | 15 |
 | [🖥️ Система и виджеты MGU](#network) | 6 |
 | [💡 Комфорт, звук и умный дом](#comfort) | 9 |
 | [🎮 Игры](#games) | 6 |
+| [💻 Для разработчиков](#developers) | 7 |
+| [🗄️ Архив](#archive) | 1 |
 
 <a name="store"></a>
 
@@ -191,19 +193,11 @@
 <tr><td width="100%">
 <a name="app-str8spir--fast-maps-cluster"></a>
 <a href="https://raw.githubusercontent.com/str8spir/fast-maps-cluster/271874efbeea9fb9cfc334b8a686e09a20140334/docs/images/car-full-2026-12-16.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/str8spir/fast-maps-cluster/271874efbeea9fb9cfc334b8a686e09a20140334/docs/images/car-full-2026-12-16.jpg" alt="Экран из str8spir/fast-maps-cluster"></a>
-↳ <strong><a href="https://github.com/str8spir/fast-maps-cluster">Maps on cluster (fast)</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+↳ <strong><a href="https://github.com/str8spir/fast-maps-cluster">Maps on cluster (fast)</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 графическое меню)<br>
 Масштаб карты до 400% и сдвиг по обеим осям без перезапуска.
 <details><summary>Описание и установка · <code>Releases</code></summary>
-<p>Масштаб от 100 до 400% и сдвиг увеличенной карты по обеим осям применяются сразу. Для смены разрешения нужен перезапуск MGU. Заменяет приложение и службу waze-on-cluster. Нужен оригинальный cluster-render. Автор проверял Android Auto на X5 G05 45e.</p>
+<p>Масштаб от 100 до 400% и сдвиг увеличенной карты по обеим осям применяются сразу. Для смены разрешения нужен перезапуск MGU. Заменяет приложение и службу waze-on-cluster. Нужен оригинальный cluster-render. Карту через Android Auto автор проверил на X5 G05 45e. Графическое меню на машине пока не проверял.</p>
 <a href="https://github.com/str8spir/fast-maps-cluster">str8spir/fast-maps-cluster</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-cebep-spb--mguapps"></a>
-↳ <strong><a href="https://github.com/CEBEP-SPB/MGUAPPS">Yandex Map Fix для старых версий</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Центрирование Яндекс Карт для версий waze-on-cluster до 0.15.0.
-<details><summary>Описание и установка · <code>main</code></summary>
-<p>Центрирует карту Яндекса в CarPlay. По данным автора, начиная с waze-on-cluster 0.15.0 отдельное исправление обычно не требуется.</p>
-<a href="https://github.com/CEBEP-SPB/MGUAPPS">CEBEP-SPB/MGUAPPS</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-dimanqe--cluster-yandex-safearea-fix"></a>
@@ -269,10 +263,10 @@
 <tr><td width="100%">
 <a name="app-justanotherpu--waze-hud"></a>
 <a href="https://raw.githubusercontent.com/JustAnotherPU/waze-hud/da89649de210d0d6695225b14be8cb3e8f24a6a4/docs/media/carplay-car.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/JustAnotherPU/waze-hud/da89649de210d0d6695225b14be8cb3e8f24a6a4/docs/media/carplay-car.png" alt="Экран из JustAnotherPU/waze-hud"></a>
-<strong><a href="https://github.com/JustAnotherPU/waze-hud">Waze HUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+<strong><a href="https://github.com/JustAnotherPU/waze-hud">Waze HUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 левостороннее движение)<br>
 Карта Waze на приборке, стрелка и расстояние до поворота на HUD.
 <details><summary>Описание и установка · <code>Releases</code></summary>
-<p>Выводит карту Waze на приборку. Считывает подсказку с изображения CarPlay, чтобы показать стрелку и расстояние на штатной проекции BMW.</p>
+<p>Выводит карту Waze на приборку. Считывает подсказку с изображения CarPlay, чтобы показать стрелку и расстояние на штатной проекции BMW. При левостороннем движении подсказки для круговых развязок не проверены и могут отображаться зеркально.</p>
 <a href="https://github.com/JustAnotherPU/waze-hud">JustAnotherPU/waze-hud</a>
 </details></td></tr>
 <tr><td width="100%">
@@ -283,14 +277,6 @@
 <details><summary>Описание и установка · <code>main</code></summary>
 <p>Экспериментальные Яндекс Карты на центральном экране без CarPlay. Есть дневная и ночная темы, поиск и построение маршрута. Нужны свои ключи API Яндекса. В версии 0.2.2 отсутствуют подсказки поворотов, вывод на приборку и HUD.</p>
 <a href="https://github.com/arenaren999/mgu-yandex-navigation">arenaren999/mgu-yandex-navigation</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-yongqi3566--bmw-navigation-hud"></a>
-<strong><a href="https://github.com/yongqi3566/bmw-navigation-hud">BMW Navigation HUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Подсказки CarPlay на HUD. Сохранены исходники, источник установки недоступен.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Показывает на штатной проекции манёвры, расстояние и время прибытия из CarPlay. Для Amap есть подсказки по полосам и схемы перекрёстков. Поддержка Яндекса не подтверждена. Здесь сохранена копия кода. Указанный в инструкции источник Uiisland недоступен.</p>
-<a href="https://github.com/yongqi3566/bmw-navigation-hud">yongqi3566/bmw-navigation-hud</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-emuhume--bmw-id7-carplay-cards-pro"></a>
@@ -563,15 +549,6 @@
 <a href="https://github.com/ItsVogue/BimmerD">ItsVogue/BimmerD</a>
 </details></td></tr>
 <tr><td width="100%">
-<a name="app-penguindukeydauto--idrive7-evahud"></a>
-<a href="https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png" alt="Экран из PenguinDukeYDAuto/idrive7-EVAHUD"></a>
-<strong><a href="https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD">EVAHUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Оформление приборки и проекции в стиле Evangelion.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Приборка и HUD в стиле Evangelion с разным оформлением для Sport, Comfort и Eco Pro. Для сборки понадобятся шрифты и SDK.</p>
-<a href="https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD">PenguinDukeYDAuto/idrive7-EVAHUD</a>
-</details></td></tr>
-<tr><td width="100%">
 <a name="app-p0nyque--mgu-custom-obd-indicators"></a>
 <a href="https://raw.githubusercontent.com/p0nyque/mgu-custom-obd-indicators/0b38d227042adf1d932f220ce338554f727b7a0c/docs/images/f-analogue.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/p0nyque/mgu-custom-obd-indicators/0b38d227042adf1d932f220ce338554f727b7a0c/docs/images/f-analogue.png" alt="Экран из p0nyque/mgu-custom-obd-indicators"></a>
 <strong><a href="https://github.com/p0nyque/mgu-custom-obd-indicators">F-Series Cluster</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 стенд)<br>
@@ -650,42 +627,7 @@
 <details><summary>Описание и установка · <code>Releases</code></summary>
 <p>На ID7 Cluster+ добавляет к штатным шкалам мощность, температуру и передачу через cluster-render. Picture Frame показывает фото с USB, Dashcam Sender передаёт записи BMW Drive Recorder, LocalSend обменивается файлами по Wi-Fi. Для ID8 доступна только фоновая служба LocalSend.</p>
 <a href="https://github.com/chyiz/mgu-apps">chyiz/mgu-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--idrive7-cluster-plus"></a>
-<a href="https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg" alt="Экран из chyiz/idrive7-cluster-plus"></a>
-↳ <strong><a href="https://github.com/chyiz/idrive7-cluster-plus">Исходный код Cluster+</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Исходники и документация Cluster+ для разработчиков.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Код и документация для разработчиков. Для установки через MGU Store используйте готовые выпуски chyiz/mgu-apps.</p>
-<a href="https://github.com/chyiz/idrive7-cluster-plus">chyiz/idrive7-cluster-plus</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--idrive7-picture-frame"></a>
-<a href="https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg" alt="Экран из chyiz/idrive7-picture-frame"></a>
-↳ <strong><a href="https://github.com/chyiz/idrive7-picture-frame">Исходники Picture Frame</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Фото с USB и телефона на центральном экране.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Фотографии и альбомы на центральном экране. Готовое приложение ставится из основного источника через Releases. USB работает самостоятельно, для передачи с телефона нужна служба MGU LocalSend от 0.2.3.</p>
-<a href="https://github.com/chyiz/idrive7-picture-frame">chyiz/idrive7-picture-frame</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--mgu-localsend"></a>
-<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Экран из chyiz/mgu-localsend"></a>
-↳ <strong><a href="https://github.com/chyiz/mgu-localsend">Исходники MGU LocalSend</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Передача файлов между MGU, телефоном и компьютером по Wi-Fi.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.</p>
-<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--idrive7-dashcam-sender"></a>
-<a href="https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png" alt="Экран из chyiz/idrive7-dashcam-sender"></a>
-↳ <strong><a href="https://github.com/chyiz/idrive7-dashcam-sender">Исходники Dashcam Sender</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Просмотр, экспорт в MP4 и отправка записей Drive Recorder.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Просмотр записей BMW Drive Recorder и перевод в MP4. Для отправки видео на телефон нужна служба MGU LocalSend из того же источника.</p>
-<a href="https://github.com/chyiz/idrive7-dashcam-sender">chyiz/idrive7-dashcam-sender</a>
+<p><strong>Исходники</strong> · <a href="#app-chyiz--idrive7-cluster-plus">Cluster+</a> · <a href="#app-chyiz--idrive7-picture-frame">Picture Frame</a> · <a href="#app-chyiz--mgu-localsend">MGU LocalSend</a> · <a href="#app-chyiz--idrive7-dashcam-sender">Dashcam Sender</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-lukyanovmax--hybrid-cluster"></a>
@@ -856,15 +798,7 @@
 <details><summary>Описание и установка · <code>main</code></summary>
 <p>Телеметрия дрифта для трека. Оценивает серии заносов и показывает результат на центральном экране. MGU Store собирает приложение прямо на головном устройстве. Нужен mgu-render.</p>
 <a href="https://github.com/tensai011/sideways-mgu">tensai011/sideways-mgu</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-jaimeen77-cmyk--sideways"></a>
-<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg" alt="Экран из jaimeen77-cmyk/sideways"></a>
-↳ <strong><a href="https://github.com/jaimeen77-cmyk/sideways">Исходный код Sideways</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Копия исходного кода Sideways. Для установки используйте основной источник.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Копия исходников Sideways. Для установки через MGU Store используйте источник tensai011/sideways-mgu выше.</p>
-<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Исходники</strong> · <a href="#app-jaimeen77-cmyk--sideways">Sideways</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-sas46--idrive7_dpf_app"></a>
@@ -990,7 +924,7 @@
 <tr><td width="100%">
 <a name="app-justanotherpu--ridetube"></a>
 <a href="https://raw.githubusercontent.com/JustAnotherPU/ridetube/e6eee283b8567d48e5192b147ee6ad7dfb625084/docs/media/search-car.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/JustAnotherPU/ridetube/e6eee283b8567d48e5192b147ee6ad7dfb625084/docs/media/search-car.png" alt="Экран из JustAnotherPU/ridetube"></a>
-<strong><a href="https://github.com/JustAnotherPU/ridetube">RideTube</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+<strong><a href="https://github.com/JustAnotherPU/ridetube">RideTube</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 экспериментальная сборка)<br>
 YouTube с подписками, плейлистами и субтитрами.
 <details><summary>Описание и установка · <code>Releases</code></summary>
 <p>YouTube на центральном экране, русский интерфейс, подписки, плейлисты и субтитры. Версия 0.7.5 восстанавливает воспроизведение при смене сети и лучше синхронизирует звук с видео. Нужны интернет на MGU, служба плеера 0.5.16 и jap-node22.</p>
@@ -999,7 +933,7 @@ YouTube с подписками, плейлистами и субтитрами.
 <tr><td width="100%">
 <a name="app-andrug05--tubevpn"></a>
 <a href="https://raw.githubusercontent.com/andrug05/tubevpn/1d55a6a95d60c50e18beea4622357c5e77902dd6/docs/media/home.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/andrug05/tubevpn/1d55a6a95d60c50e18beea4622357c5e77902dd6/docs/media/home.png" alt="Экран из andrug05/tubevpn"></a>
-↳ <strong><a href="https://github.com/andrug05/tubevpn">RideTube от andrug05</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+↳ <strong><a href="https://github.com/andrug05/tubevpn">RideTube от andrug05</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 экспериментальная сборка)<br>
 Вариант с отдельными настройками плеера. Заменяет оригинальный RideTube.
 <details><summary>Описание и установка · <code>Releases</code></summary>
 <p>Версия 0.7.2 с отдельными настройками подключения для плеера. Поставляется со службой 0.6.7 и заменяет приложение и службу оригинального RideTube. Для обновлений выберите один источник.</p>
@@ -1187,10 +1121,10 @@ YouTube с подписками, плейлистами и субтитрами.
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-ker7123--ker_ambient"></a>
-<strong><a href="https://github.com/ker7123/ker_ambient">KER Ambient</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+<strong><a href="https://github.com/ker7123/ker_ambient">KER Ambient</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 логика подсветки 0.8.2)<br>
 Девять зон подсветки и три профиля салона. Меню на корейском.
 <details><summary>Описание и установка · <code>main</code></summary>
-<p>Настройка цвета подсветки по девяти зонам и три профиля для всего салона. Приложение на корейском языке рассчитано на X4 G02 с экраном 1920 × 720. Нужен сенсорный ввод.</p>
+<p>Настройка цвета подсветки по девяти зонам и три профиля для всего салона. Приложение на корейском языке рассчитано на X4 G02 с экраном 1920 × 720. Нужен сенсорный ввод. Изменения в работе подсветки при поворотах и открытии дверей в версии службы 0.8.2 проверяли только с имитацией блока BDC.</p>
 <a href="https://github.com/ker7123/ker_ambient">ker7123/ker_ambient</a>
 </details></td></tr>
 <tr><td width="100%">
@@ -1263,7 +1197,7 @@ YouTube с подписками, плейлистами и субтитрами.
 <table>
 <tr><td width="100%">
 <a name="app-sashkafff-ai--bmw-g30-idrive7-apps"></a>
-<strong><a href="https://github.com/sashkafff-ai/bmw-g30-idrive7-apps">PS Remote Play</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+<strong><a href="https://github.com/sashkafff-ai/bmw-g30-idrive7-apps">PS Remote Play</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 экспериментальная сборка)<br>
 Трансляция игр с PS4 и PS5 на центральный экран.
 <details><summary>Описание и установка · <code>USB</code></summary>
 <p>Транслирует игры с PS4 и PS5 на центральный экран. Поддерживает подключение по локальной сети и через PSN. Настройка с телефона по QR-коду. Автор проверял сборку на G30 с iDrive 7. Для установки выберите отдельный USB-архив PS Remote Play в Releases.</p>
@@ -1316,3 +1250,100 @@ YouTube с подписками, плейлистами и субтитрами.
 </table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#games)
+
+<a name="developers"></a>
+
+## <img src="assets/sections/developers.svg" width="100%" alt="💻 Для разработчиков">
+
+> Здесь собраны исходники и требования к сборке. Если у приложения есть отдельный источник для установки, ссылка на его карточку находится в подробностях.
+
+<table>
+<tr><td width="100%">
+<a name="app-yongqi3566--bmw-navigation-hud"></a>
+<strong><a href="https://github.com/yongqi3566/bmw-navigation-hud">BMW Navigation HUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Подсказки CarPlay на HUD. Сохранены исходники, источник установки недоступен.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Показывает на штатной проекции манёвры, расстояние и время прибытия из CarPlay. Для Amap есть подсказки по полосам и схемы перекрёстков. Поддержка Яндекса не подтверждена. Здесь сохранена копия кода. Указанный в инструкции источник Uiisland недоступен.</p>
+<a href="https://github.com/yongqi3566/bmw-navigation-hud">yongqi3566/bmw-navigation-hud</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-penguindukeydauto--idrive7-evahud"></a>
+<a href="https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png" alt="Экран из PenguinDukeYDAuto/idrive7-EVAHUD"></a>
+<strong><a href="https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD">EVAHUD</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Тема приборки и HUD в стиле Evangelion. Для сборки нужны шрифты и SDK.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Приборка и HUD в стиле Evangelion с разным оформлением для Sport, Comfort и Eco Pro. Готового пакета нет. Для сборки нужны шрифты и SDK, их автор не распространяет.</p>
+<a href="https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD">PenguinDukeYDAuto/idrive7-EVAHUD</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-chyiz--idrive7-cluster-plus"></a>
+<a href="https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg" alt="Экран из chyiz/idrive7-cluster-plus"></a>
+<strong><a href="https://github.com/chyiz/idrive7-cluster-plus">Cluster+</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Исходники и документация Cluster+ для разработчиков.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Код и документация для разработчиков. Для установки через MGU Store используйте готовые выпуски chyiz/mgu-apps.</p>
+<a href="https://github.com/chyiz/idrive7-cluster-plus">chyiz/idrive7-cluster-plus</a>
+<p><strong>Источник для установки</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ и приложения chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-chyiz--idrive7-picture-frame"></a>
+<a href="https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg" alt="Экран из chyiz/idrive7-picture-frame"></a>
+<strong><a href="https://github.com/chyiz/idrive7-picture-frame">Picture Frame</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Фото с USB и телефона на центральном экране.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Фотографии и альбомы на центральном экране. Готовое приложение ставится из основного источника через Releases. USB работает самостоятельно, для передачи с телефона нужна служба MGU LocalSend от 0.2.3.</p>
+<a href="https://github.com/chyiz/idrive7-picture-frame">chyiz/idrive7-picture-frame</a>
+<p><strong>Источник для установки</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ и приложения chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-chyiz--mgu-localsend"></a>
+<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Экран из chyiz/mgu-localsend"></a>
+<strong><a href="https://github.com/chyiz/mgu-localsend">MGU LocalSend</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Передача файлов между MGU, телефоном и компьютером по Wi-Fi.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.</p>
+<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+<p><strong>Источник для установки</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ и приложения chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-chyiz--idrive7-dashcam-sender"></a>
+<a href="https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png" alt="Экран из chyiz/idrive7-dashcam-sender"></a>
+<strong><a href="https://github.com/chyiz/idrive7-dashcam-sender">Dashcam Sender</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Просмотр, экспорт в MP4 и отправка записей Drive Recorder.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Просмотр записей BMW Drive Recorder и перевод в MP4. Для отправки видео на телефон нужна служба MGU LocalSend из того же источника.</p>
+<a href="https://github.com/chyiz/idrive7-dashcam-sender">chyiz/idrive7-dashcam-sender</a>
+<p><strong>Источник для установки</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ и приложения chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-jaimeen77-cmyk--sideways"></a>
+<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg" alt="Экран из jaimeen77-cmyk/sideways"></a>
+<strong><a href="https://github.com/jaimeen77-cmyk/sideways">Sideways</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Исходники Sideways. Для установки выберите tensai011/sideways-mgu.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Сохранённая копия кода. Источник idrive-labs/mgu-apps из инструкции недоступен. Для установки используйте ветку main в tensai011/sideways-mgu.</p>
+<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Источник для установки</strong> · <a href="#app-tensai011--sideways-mgu">Sideways</a></p>
+</details></td></tr>
+</table>
+
+[К разделам ↑](#contents) · [Все поколения](README.md#developers)
+
+<a name="archive"></a>
+
+## <img src="assets/sections/archive.svg" width="100%" alt="🗄️ Архив">
+
+> Здесь собраны исправления для старых версий. Перед установкой сверьте версию приложения с описанием исправления.
+
+<table>
+<tr><td width="100%">
+<a name="app-cebep-spb--mguapps"></a>
+<strong><a href="https://github.com/CEBEP-SPB/MGUAPPS">Yandex Map Fix для старых версий</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Центрирование Яндекс Карт для версий waze-on-cluster до 0.15.0.
+<details><summary>Когда нужно исправление · <code>main</code></summary>
+<p>Центрирует карту Яндекса в CarPlay на старых версиях Maps on Cluster. По данным автора, с версии 0.15.0 карта центрируется автоматически. Для такой версии отдельное исправление обычно не требуется.</p>
+<a href="https://github.com/CEBEP-SPB/MGUAPPS">CEBEP-SPB/MGUAPPS</a>
+</details></td></tr>
+</table>
+
+[К разделам ↑](#contents) · [Все поколения](README.md#archive)

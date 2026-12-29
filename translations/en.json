@@ -9,7 +9,9 @@
     "media": "🎬 Music, video and browsers",
     "network": "🖥️ MGU system and widgets",
     "comfort": "💡 Comfort, sound and smart home",
-    "games": "🎮 Games"
+    "games": "🎮 Games",
+    "developers": "💻 For developers",
+    "archive": "🗄️ Archive"
   },
   "notes": {
     "store": "Start with the MGU Store guide if you have yet to install the store. Check Sources before adding a repository. Some projects, including Maps on Cluster, are already included.",
@@ -20,7 +22,9 @@
     "diagnostics": "Some collections include both read-only tools and tools that change vehicle settings. Save fault codes and check what a tool does before clearing faults.",
     "media": "Some apps need an internet connection on the head unit or your own media server. Watch videos only when parked.",
     "network": "Home screen utilities and tools for checking head unit status.",
-    "games": "Play only when parked. Check whether each game supports the iDrive controller or requires a touchscreen."
+    "games": "Play only when parked. Check whether each game supports the iDrive controller or requires a touchscreen.",
+    "developers": "Source code and build requirements. Where a separate installation source is available, the details link back to its catalog entry.",
+    "archive": "Fixes for older versions. Check the version you have before installing a fix."
   },
   "labels": {
     "в том числе Fault Scanner, Live Data и Redline": "including Fault Scanner, Live Data and Redline",
@@ -72,7 +76,10 @@
     "🧪 карта на HUD": "🧪 HUD map",
     "🧪 отрисовка карты на GPU": "🧪 GPU map rendering",
     "🧪 0.8.1, офлайн-тесты": "🧪 0.8.1, offline tests",
-    "🧪 бензиновый DME, запрос регенерации": "🧪 petrol DME, regeneration request"
+    "🧪 бензиновый DME, запрос регенерации": "🧪 petrol DME, regeneration request",
+    "🧪 графическое меню": "🧪 graphical controls",
+    "🧪 левостороннее движение": "🧪 left-hand traffic",
+    "🧪 логика подсветки 0.8.2": "🧪 lighting logic in 0.8.2"
   },
   "projects": {
     "robertnisipeanu/mgu-store": {
@@ -124,11 +131,11 @@
       "description": "Adjust resolution, zoom and placement on both axes. Replaces Maps on Cluster components and uses an older waze-on-cluster 0.14.18. Also offers BMW Maintenance, a separate service log for the G30 LCI 530i."
     },
     "str8spir/fast-maps-cluster": {
-      "description": "Zoom from 100 to 400% and pan instantly. Resolution changes require an MGU restart. Replaces the app and waze-on-cluster service. Requires the original cluster-render. The author tested Android Auto on an X5 G05 45e."
+      "description": "Zoom from 100 to 400% and pan instantly. Resolution changes require an MGU restart. Replaces the app and waze-on-cluster service. Requires the original cluster-render. The author tested the map via Android Auto on an X5 G05 45e. The graphical controls still await in-car testing."
     },
     "CEBEP-SPB/MGUAPPS": {
       "title": "Yandex Map Fix for older versions",
-      "description": "Centres Yandex Maps in CarPlay. The author says a separate fix is usually unnecessary with waze-on-cluster 0.15.0 or later."
+      "description": "Centres Yandex Maps in CarPlay on older versions of Maps on Cluster. According to the author, version 0.15.0 and later centre the map automatically, so a separate fix is usually unnecessary."
     },
     "Dimanqe/cluster-yandex-safearea-fix": {
       "description": "Moves the CarPlay guidance area for Yandex. This affects other navigation apps as well. Check your waze-on-cluster version before installing."
@@ -153,7 +160,7 @@
       "description": "Crops the map from CarPlay Dashboard and shows it on the instrument cluster. The map position depends on the Dashboard layout."
     },
     "JustAnotherPU/waze-hud": {
-      "description": "Displays Waze on the cluster and reads the CarPlay image to show a turn arrow and distance on the factory BMW HUD."
+      "description": "Displays Waze on the cluster and reads the CarPlay image to show a turn arrow and distance on the factory BMW HUD. Roundabout guidance is untested in left-hand traffic and may show mirrored exits."
     },
     "arenaren999/mgu-yandex-navigation": {
       "description": "Experimental Yandex Maps on the centre screen without CarPlay. Day and night modes, search and routing require your own Yandex API keys. Version 0.2.2 lacks turn guidance, cluster and HUD output."
@@ -260,7 +267,7 @@
       "description": "17 full-screen themes with extra readings in Sport and Sport Plus. Repeated theme changes in 0.1.0 caused the cluster to restart on an M340i. The author has tested subsequent fixes only in a simulator."
     },
     "PenguinDukeYDAuto/idrive7-EVAHUD": {
-      "description": "Evangelion-inspired cluster and HUD layouts for Sport, Comfort and Eco Pro. Building requires fonts and the SDK."
+      "description": "Evangelion-inspired cluster and HUD layouts for Sport, Comfort and Eco Pro. No prebuilt package is available. The required fonts and SDK must be supplied separately."
     },
     "p0nyque/mgu-custom-obd-indicators": {
       "description": "Orange backlit analogue-style dials inspired by the BMW F10, F15 and F25 on a digital cluster. Bench-tested only."
@@ -290,19 +297,15 @@
       "description": "On ID7, Cluster+ adds power, temperature and gear to the factory dials via cluster-render. Picture Frame displays USB photos, Dashcam Sender transfers Drive Recorder clips and LocalSend shares files over Wi-Fi. ID8 supports only the LocalSend background service."
     },
     "chyiz/idrive7-cluster-plus": {
-      "title": "Cluster+ source code",
       "description": "Code and developer documentation. Install ready-made releases from chyiz/mgu-apps in MGU Store."
     },
     "chyiz/idrive7-picture-frame": {
-      "title": "Picture Frame source code",
       "description": "Photos and albums on the centre screen. Install from the main source via Releases. USB works on its own. Phone transfers require MGU LocalSend service 0.2.3+."
     },
     "chyiz/mgu-localsend": {
-      "title": "MGU LocalSend source code",
       "description": "Share files with phones or computers on the local network. The main source provides an ID7 app and a separate service for ID7 and ID8."
     },
     "chyiz/idrive7-dashcam-sender": {
-      "title": "Dashcam Sender source code",
       "description": "View BMW Drive Recorder clips and convert them to MP4. Phone transfers require the MGU LocalSend service from the same source."
     },
     "lukyanovmax/hybrid-cluster": {
@@ -386,8 +389,7 @@
       "description": "Track drifting telemetry. Scores linked drifts and displays the result on the centre screen. MGU Store builds the app on the head unit. Requires mgu-render."
     },
     "jaimeen77-cmyk/sideways": {
-      "title": "Sideways source code",
-      "description": "A copy of the Sideways source. For MGU Store installation, use tensai011/sideways-mgu above."
+      "description": "Source code mirror. The guide points to idrive-labs/mgu-apps, which is unavailable. Install from the main branch of tensai011/sideways-mgu."
     },
     "sas46/idrive7_dpf_app": {
       "description": "Filter loading, exhaust temperature and regeneration history. Diesel monitoring was tested on an X5 G05 25d with ID7. Some petrol engines support a read-only OPF preview. The diesel regeneration request has only been simulated."
@@ -507,7 +509,7 @@
       "description": "Changes ambient lighting when switching driving modes or moving the selector to M/S."
     },
     "ker7123/ker_ambient": {
-      "description": "Nine lighting zones and three whole-interior profiles. A Korean-language app for X4 G02 with a 1920 × 720 screen. Requires touch input."
+      "description": "Nine lighting zones and three whole-interior profiles. A Korean-language app for X4 G02 with a 1920 × 720 screen. Requires touch input. Changes to turn signal and door lighting in service 0.8.2 were tested only with a simulated BDC."
     },
     "sargsyanvlad/teplo": {
       "description": "Activates steering wheel and front seat heating on cold starts based on outdoor temperature. Set each seat separately. Automation is off by default. Version 0.2.1 has only been bench-tested."

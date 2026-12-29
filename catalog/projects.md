@@ -72,13 +72,9 @@
     Позволяет настроить разрешение, масштаб и сдвиг карты по обеим осям. Заменяет компоненты Maps on Cluster. В сборке используется более ранняя версия waze-on-cluster 0.14.18. В том же источнике есть отдельный журнал ТО BMW Maintenance для G30 LCI 530i.<br>
     [Vlad95v/yandex-maps-mgu](https://github.com/Vlad95v/yandex-maps-mgu)
 
-  - **Maps on cluster (fast)** · `Releases` · `ID7`<br>
-    Масштаб от 100 до 400% и сдвиг увеличенной карты по обеим осям применяются сразу. Для смены разрешения нужен перезапуск MGU. Заменяет приложение и службу waze-on-cluster. Нужен оригинальный cluster-render. Автор проверял Android Auto на X5 G05 45e.<br>
+  - **Maps on cluster (fast)** · `Releases` · `ID7 (🧪 графическое меню)`<br>
+    Масштаб от 100 до 400% и сдвиг увеличенной карты по обеим осям применяются сразу. Для смены разрешения нужен перезапуск MGU. Заменяет приложение и службу waze-on-cluster. Нужен оригинальный cluster-render. Карту через Android Auto автор проверил на X5 G05 45e. Графическое меню на машине пока не проверял.<br>
     [str8spir/fast-maps-cluster](https://github.com/str8spir/fast-maps-cluster)
-
-  - **Yandex Map Fix для старых версий** · `main` · `ID7`<br>
-    Центрирует карту Яндекса в CarPlay. По данным автора, начиная с waze-on-cluster 0.15.0 отдельное исправление обычно не требуется.<br>
-    [CEBEP-SPB/MGUAPPS](https://github.com/CEBEP-SPB/MGUAPPS)
 
   - **Yandex Safe Area** · `main` · `ID7`<br>
     Сдвигает область подсказок CarPlay для Яндекса. Изменение затрагивает и другие навигаторы. Перед установкой проверьте совместимость со своей версией waze-on-cluster.<br>
@@ -108,17 +104,13 @@
   Вырезает область карты из CarPlay Dashboard и выводит её на приборку. Положение карты зависит от раскладки Dashboard.<br>
   [Brusk-eng/carplay-map-cluster](https://github.com/Brusk-eng/carplay-map-cluster)
 
-- **Waze HUD** · `Releases` · `ID7`<br>
-  Выводит карту Waze на приборку. Считывает подсказку с изображения CarPlay, чтобы показать стрелку и расстояние на штатной проекции BMW.<br>
+- **Waze HUD** · `Releases` · `ID7 (🧪 левостороннее движение)`<br>
+  Выводит карту Waze на приборку. Считывает подсказку с изображения CarPlay, чтобы показать стрелку и расстояние на штатной проекции BMW. При левостороннем движении подсказки для круговых развязок не проверены и могут отображаться зеркально.<br>
   [JustAnotherPU/waze-hud](https://github.com/JustAnotherPU/waze-hud)
 
 - **MGU Yandex Navigation** · `main` · `ID7 (🧪 сборка на MGU)`<br>
   Экспериментальные Яндекс Карты на центральном экране без CarPlay. Есть дневная и ночная темы, поиск и построение маршрута. Нужны свои ключи API Яндекса. В версии 0.2.2 отсутствуют подсказки поворотов, вывод на приборку и HUD.<br>
   [arenaren999/mgu-yandex-navigation](https://github.com/arenaren999/mgu-yandex-navigation)
-
-- **BMW Navigation HUD** · `Исходники` · `ID7`<br>
-  Показывает на штатной проекции манёвры, расстояние и время прибытия из CarPlay. Для Amap есть подсказки по полосам и схемы перекрёстков. Поддержка Яндекса не подтверждена. Здесь сохранена копия кода. Указанный в инструкции источник Uiisland недоступен.<br>
-  [yongqi3566/bmw-navigation-hud](https://github.com/yongqi3566/bmw-navigation-hud)
 
 - **CarPlay Cards Pro** · `Releases` · `ID7`<br>
   Распознаёт манёвры, полосы и развязки по изображению CarPlay на центральном экране и рисует карточки на приборке. В 1.5.0 поддержаны два режима масштаба iOS для Amap и Baidu. Для Яндекса подтверждения нет. Нужны cluster-render и waze-on-cluster.<br>
@@ -252,10 +244,6 @@
   17 полноэкранных тем с дополнительными показаниями в Sport и Sport Plus. На M340i с версией 0.1.0 после многократной смены тем перезапускалась приборка. Последующие исправления автор проверял только в симуляторе.<br>
   [ItsVogue/BimmerD](https://github.com/ItsVogue/BimmerD)
 
-- **EVAHUD** · `Исходники` · `ID7`<br>
-  Приборка и HUD в стиле Evangelion с разным оформлением для Sport, Comfort и Eco Pro. Для сборки понадобятся шрифты и SDK.<br>
-  [PenguinDukeYDAuto/idrive7-EVAHUD](https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD)
-
 - **F-Series Cluster** · `main` · `ID7 (🧪 стенд)`<br>
   Аналоговые шкалы в стиле BMW F10, F15 и F25 с оранжевой подсветкой на цифровой приборке. Автор проверял оформление только на стенде.<br>
   [p0nyque/mgu-custom-obd-indicators](https://github.com/p0nyque/mgu-custom-obd-indicators)
@@ -293,22 +281,6 @@
 - **Cluster+ и приложения chyiz** · `Releases` · `ID7` · `ID8 (только служба MGU LocalSend)`<br>
   На ID7 Cluster+ добавляет к штатным шкалам мощность, температуру и передачу через cluster-render. Picture Frame показывает фото с USB, Dashcam Sender передаёт записи BMW Drive Recorder, LocalSend обменивается файлами по Wi-Fi. Для ID8 доступна только фоновая служба LocalSend.<br>
   [chyiz/mgu-apps](https://github.com/chyiz/mgu-apps)
-
-  - **Исходный код Cluster+** · `Исходники` · `ID7`<br>
-    Код и документация для разработчиков. Для установки через MGU Store используйте готовые выпуски chyiz/mgu-apps.<br>
-    [chyiz/idrive7-cluster-plus](https://github.com/chyiz/idrive7-cluster-plus)
-
-  - **Исходники Picture Frame** · `Исходники` · `ID7`<br>
-    Фотографии и альбомы на центральном экране. Готовое приложение ставится из основного источника через Releases. USB работает самостоятельно, для передачи с телефона нужна служба MGU LocalSend от 0.2.3.<br>
-    [chyiz/idrive7-picture-frame](https://github.com/chyiz/idrive7-picture-frame)
-
-  - **Исходники MGU LocalSend** · `Исходники` · `ID7` · `ID8 (только служба)`<br>
-    Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.<br>
-    [chyiz/mgu-localsend](https://github.com/chyiz/mgu-localsend)
-
-  - **Исходники Dashcam Sender** · `Исходники` · `ID7`<br>
-    Просмотр записей BMW Drive Recorder и перевод в MP4. Для отправки видео на телефон нужна служба MGU LocalSend из того же источника.<br>
-    [chyiz/idrive7-dashcam-sender](https://github.com/chyiz/idrive7-dashcam-sender)
 
 - **Hybrid Cluster** · `Releases` · `ID7`<br>
   Для BMW G05 xDrive45e и совместимых подключаемых гибридов. Выводит на приборку и штатный HUD дополнительные показания, манёвры и расстояние. В 0.3.5 исправили пропадающие обложки альбомов из CarPlay и Bluetooth. Нужен cluster-render. Источник обновлений называется hybrid-cluster.<br>
@@ -408,10 +380,6 @@
   Телеметрия дрифта для трека. Оценивает серии заносов и показывает результат на центральном экране. MGU Store собирает приложение прямо на головном устройстве. Нужен mgu-render.<br>
   [tensai011/sideways-mgu](https://github.com/tensai011/sideways-mgu)
 
-  - **Исходный код Sideways** · `Исходники` · `ID7` · `ID8`<br>
-    Копия исходников Sideways. Для установки через MGU Store используйте источник tensai011/sideways-mgu выше.<br>
-    [jaimeen77-cmyk/sideways](https://github.com/jaimeen77-cmyk/sideways)
-
 - **DPF/OPF Monitor** · `main` · `ID7 (🧪 запрос регенерации)` · `ID8 (🧪 эмулятор)`<br>
   Показывает загрузку сажевого фильтра, температуру выхлопа и историю регенераций. Мониторинг дизеля автор проверял на X5 G05 25d с ID7. Для некоторых бензиновых моторов есть предварительный режим чтения OPF. Запрос регенерации дизеля проверяли только в симуляции.<br>
   [sas46/idrive7_dpf_app](https://github.com/sas46/idrive7_dpf_app)
@@ -478,11 +446,11 @@
   Обложка и синхронный текст текущей композиции на центральном экране. Текст загружается из LRCLIB, обложки — из iTunes или Deezer. Нужны интернет на MGU и рендерер. Для двух поколений предусмотрены разные пакеты. Версия 0.1.0 проверена в симуляторе.<br>
   [ItzGies/Encore](https://github.com/ItzGies/Encore)
 
-- **RideTube** · `Releases` · `ID7`<br>
+- **RideTube** · `Releases` · `ID7 (🧪 экспериментальная сборка)`<br>
   YouTube на центральном экране, русский интерфейс, подписки, плейлисты и субтитры. Версия 0.7.5 восстанавливает воспроизведение при смене сети и лучше синхронизирует звук с видео. Нужны интернет на MGU, служба плеера 0.5.16 и jap-node22.<br>
   [JustAnotherPU/ridetube](https://github.com/JustAnotherPU/ridetube)
 
-  - **RideTube от andrug05** · `Releases` · `ID7`<br>
+  - **RideTube от andrug05** · `Releases` · `ID7 (🧪 экспериментальная сборка)`<br>
     Версия 0.7.2 с отдельными настройками подключения для плеера. Поставляется со службой 0.6.7 и заменяет приложение и службу оригинального RideTube. Для обновлений выберите один источник.<br>
     [andrug05/tubevpn](https://github.com/andrug05/tubevpn)
 
@@ -572,8 +540,8 @@
   Меняет цвет подсветки салона при смене режима езды или переводе селектора в M/S.<br>
   [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive)
 
-- **KER Ambient** · `main` · `ID7`<br>
-  Настройка цвета подсветки по девяти зонам и три профиля для всего салона. Приложение на корейском языке рассчитано на X4 G02 с экраном 1920 × 720. Нужен сенсорный ввод.<br>
+- **KER Ambient** · `main` · `ID7 (🧪 логика подсветки 0.8.2)`<br>
+  Настройка цвета подсветки по девяти зонам и три профиля для всего салона. Приложение на корейском языке рассчитано на X4 G02 с экраном 1920 × 720. Нужен сенсорный ввод. Изменения в работе подсветки при поворотах и открытии дверей в версии службы 0.8.2 проверяли только с имитацией блока BDC.<br>
   [ker7123/ker_ambient](https://github.com/ker7123/ker_ambient)
 
 - **Teplo** · `main` · `ID7 (🧪 0.2.1, стенд)`<br>
@@ -610,7 +578,7 @@
 
 > Запускайте игры на стоянке. Перед установкой посмотрите, поддерживает ли игра управление шайбой iDrive или требует сенсорного экрана.
 
-- **PS Remote Play** · `USB` · `ID7`<br>
+- **PS Remote Play** · `USB` · `ID7 (🧪 экспериментальная сборка)`<br>
   Транслирует игры с PS4 и PS5 на центральный экран. Поддерживает подключение по локальной сети и через PSN. Настройка с телефона по QR-коду. Автор проверял сборку на G30 с iDrive 7. Для установки выберите отдельный USB-архив PS Remote Play в Releases.<br>
   [sashkafff-ai/bmw-g30-idrive7-apps](https://github.com/sashkafff-ai/bmw-g30-idrive7-apps)
 
@@ -633,5 +601,49 @@
 - **Flappy Bird и Chrome Dino** · `main` · `ID7` · `ID8 (🧪 симулятор)`<br>
   Две аркады с управлением шайбой или касанием. В Chrome Dino есть четыре уровня сложности, личные рекорды и онлайн-рейтинг. Игры устанавливаются по отдельности.<br>
   [arudmin/mguapps](https://github.com/arudmin/mguapps)
+
+<a name="developers"></a>
+
+## 💻 Для разработчиков
+
+> Здесь собраны исходники и требования к сборке. Если у приложения есть отдельный источник для установки, ссылка на его карточку находится в подробностях.
+
+- **BMW Navigation HUD** · `Исходники` · `ID7`<br>
+  Показывает на штатной проекции манёвры, расстояние и время прибытия из CarPlay. Для Amap есть подсказки по полосам и схемы перекрёстков. Поддержка Яндекса не подтверждена. Здесь сохранена копия кода. Указанный в инструкции источник Uiisland недоступен.<br>
+  [yongqi3566/bmw-navigation-hud](https://github.com/yongqi3566/bmw-navigation-hud)
+
+- **EVAHUD** · `Исходники` · `ID7`<br>
+  Приборка и HUD в стиле Evangelion с разным оформлением для Sport, Comfort и Eco Pro. Готового пакета нет. Для сборки нужны шрифты и SDK, их автор не распространяет.<br>
+  [PenguinDukeYDAuto/idrive7-EVAHUD](https://github.com/PenguinDukeYDAuto/idrive7-EVAHUD)
+
+- **Cluster+** · `Исходники` · `ID7`<br>
+  Код и документация для разработчиков. Для установки через MGU Store используйте готовые выпуски chyiz/mgu-apps.<br>
+  [chyiz/idrive7-cluster-plus](https://github.com/chyiz/idrive7-cluster-plus)
+
+- **Picture Frame** · `Исходники` · `ID7`<br>
+  Фотографии и альбомы на центральном экране. Готовое приложение ставится из основного источника через Releases. USB работает самостоятельно, для передачи с телефона нужна служба MGU LocalSend от 0.2.3.<br>
+  [chyiz/idrive7-picture-frame](https://github.com/chyiz/idrive7-picture-frame)
+
+- **MGU LocalSend** · `Исходники` · `ID7` · `ID8 (только служба)`<br>
+  Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.<br>
+  [chyiz/mgu-localsend](https://github.com/chyiz/mgu-localsend)
+
+- **Dashcam Sender** · `Исходники` · `ID7`<br>
+  Просмотр записей BMW Drive Recorder и перевод в MP4. Для отправки видео на телефон нужна служба MGU LocalSend из того же источника.<br>
+  [chyiz/idrive7-dashcam-sender](https://github.com/chyiz/idrive7-dashcam-sender)
+
+- **Sideways** · `Исходники` · `ID7` · `ID8`<br>
+  Сохранённая копия кода. Источник idrive-labs/mgu-apps из инструкции недоступен. Для установки используйте ветку main в tensai011/sideways-mgu.<br>
+  [jaimeen77-cmyk/sideways](https://github.com/jaimeen77-cmyk/sideways)
+
+<a name="archive"></a>
+
+## 🗄️ Архив
+
+> Здесь собраны исправления для старых версий. Перед установкой сверьте версию приложения с описанием исправления.
+
+- **Yandex Map Fix для старых версий** · `main` · `ID7`<br>
+  Центрирует карту Яндекса в CarPlay на старых версиях Maps on Cluster. По данным автора, с версии 0.15.0 карта центрируется автоматически. Для такой версии отдельное исправление обычно не требуется.<br>
+  [CEBEP-SPB/MGUAPPS](https://github.com/CEBEP-SPB/MGUAPPS)
 
 <!-- /projects -->

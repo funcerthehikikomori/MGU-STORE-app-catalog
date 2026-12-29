@@ -200,7 +200,9 @@ def index(groups, stamp, views, en=False):
                 "Числа в столбцах ID7 и ID8 открывают подборку по разделу.")
     lines = [summary, "", header, "| --- | ---: | ---: | ---: |"]
     for key, group in groups.items():
-        cells = [f"[{group['title']}](#{key})", str(sum(counts(group)))]
+        # Allow the long Russian section name to wrap in the four-column mobile index.
+        title = group["title"].replace("разработчиков", "разработ&shy;чиков")
+        cells = [f"[{title}](#{key})", str(sum(counts(group)))]
         for name, view in views.items():
             target = filename(name, en)
             cells.append(f"[{sum(counts(view[key]))}]({target}#{key})" if key in view else "—")
@@ -249,10 +251,14 @@ def badges(entry, compact=False):
     return " ".join(pieces)
 
 
-def card_row(entry, cards, en, active, child=False):
+def card_row(entry, cards, en, active, child=False, section="", links=()):
     short, image = preview(entry, cards, en, active)
     url = f"https://github.com/{entry.repo}"
     more = "Details and installation" if en else "Описание и установка"
+    if section == "developers":
+        more = "Project details" if en else "О проекте"
+    elif section == "archive":
+        more = "When this fix is needed" if en else "Когда нужно исправление"
     alt = ("Screen from " if en else "Экран из ") + entry.repo
     # A single cell keeps the thumbnail beside its own summary even on narrow displays.
     row = ['<tr><td width="100%">', f'<a name="{anchor(entry)}"></a>']
@@ -265,13 +271,37 @@ def card_row(entry, cards, en, active, child=False):
     row.append(f'<details><summary>{more} · <code>{escape(entry.channel)}</code></summary>')
     if short and short != description:
         row.append(f'<p>{description}</p>')
-    row.extend([f'<a href="{url}">{entry.repo}</a>', '</details></td></tr>'])
+    row.append(f'<a href="{url}">{entry.repo}</a>')
+    if links:
+        if section == "developers":
+            label = "Install from" if en else "Источник для установки"
+        else:
+            label = "Source code" if en else "Исходники"
+        targets = " · ".join(f'<a href="#{anchor(item)}">{escape(item.title)}</a>' for item in links)
+        row.append(f'<p><strong>{label}</strong> · {targets}</p>')
+    row.append('</details></td></tr>')
     return "\n".join(row)
 
 
+def entry_index(groups):
+    return {item.repo: item for group in groups.values() for parent in group["items"]
+            for item in (parent, *parent.related)}
+
+
+def source_links(groups, cards):
+    """Connect code and installation cards only within the current generation."""
+    entries = entry_index(groups)
+    links = {}
+    for source in groups.get("developers", {}).get("items", []):
+        target = cards.get(source.repo, {}).get("install_repo")
+        if target in entries:
+            links[source.repo] = [entries[target]]
+            links.setdefault(target, []).append(source)
+    return links
+
+
 def featured(groups, gallery, en, active):
-    entries = {item.repo: item for group in groups.values() for parent in group["items"]
-               for item in (parent, *parent.related)}
+    entries = entry_index(groups)
     recent = [entries[key] for key in gallery["new"] if key in entries]
     if not recent:
         return ""
@@ -300,6 +330,7 @@ def featured(groups, gallery, en, active):
 def project_sections(groups, gallery, en, active, notes=None):
     back = "[Back to contents ↑](#contents)" if en else "[К разделам ↑](#contents)"
     all_label = "All generations" if en else "Все поколения"
+    links = source_links(groups, gallery["cards"])
     lines = []
     for key, group in groups.items():
         banner = "assets/sections/" + key + (".en" if en else "") + ".svg"
@@ -317,9 +348,9 @@ def project_sections(groups, gallery, en, active, notes=None):
         # Keep the table contiguous. Blank lines terminate a raw HTML block in GFM.
         lines.append("<table>")
         for item in group["items"]:
-            lines.append(card_row(item, gallery["cards"], en, active))
-            for child in item.related:
-                lines.append(card_row(child, gallery["cards"], en, active, child=True))
+            for entry in (item, *item.related):
+                lines.append(card_row(entry, gallery["cards"], en, active, child=entry is not item,
+                                      section=key, links=links.get(entry.repo, ())))
         more = f" · [{all_label}]({filename('README', en)}#{key})" if active != "README" else ""
         lines.extend(["</table>", "", back + more, ""])
     return "\n".join(lines).rstrip()
@@ -368,6 +399,11 @@ def pages(text, groups, stamp, gallery, en=False, notes=None):
     if not notice:
         raise ValueError("Отсутствует памятка для читателей")
     views = {name: for_generation(groups, name) for name in GENERATIONS}
+    # The two reference sections have the same scope on both generation pages.
+    for view in views.values():
+        for key in ("developers", "archive"):
+            if key in view:
+                view[key]["note"] = (notes or {}).get(key, groups[key].get("note", ""))
     text = write_block(text, "index", index(groups, stamp, views, en))
     text = write_block(text, "filters", switcher(groups, views, en=en))
     text = write_block(text, "featured", featured(groups, gallery, en, "README"))
@@ -395,7 +431,7 @@ def reference_links(text, groups, url, en=False):
         if href not in seen:
             seen.add(href)
             label = re.sub(r'<img [^>]+>\s*', '', label)
-            links.append((label.strip("*"), href))
+            links.append((label.strip("*").replace("&shy;", ""), href))
     return links
 
 

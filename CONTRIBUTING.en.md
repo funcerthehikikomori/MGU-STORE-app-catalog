@@ -20,11 +20,18 @@ Missing test information is inconclusive. An unmarked entry carries no guarantee
 
 ## Editing entries
 
-1. The [project list](catalog/projects.md) defines each repository, its channel, supported generations, order and nesting. Copy an existing three-line entry, keep a blank line between entries and list each repository once. Indent related variants and source links by two spaces on all three lines. A matching port stays visible even if the main app is for a different generation.
+1. The [project list](catalog/projects.md) defines each repository, its channel, supported generations, order and nesting. Copy an existing three-line entry, keep a blank line between entries and list each repository once. Indent related variants by two spaces on all three lines. A matching port stays visible even if the main app is for a different generation.
 2. In [translations/en.json](translations/en.json), update the entry under `projects` keyed by `owner/repository`. Provide a `description` and a `title` if the English name differs. Translate new bracketed qualifiers under `labels`, keeping the 🧪 flag. Use `sections` and `notes` for section titles and notes. If a translation is missing, the catalog shows the Russian description with a pending translation notice.
 3. In [catalog/cards.json](catalog/cards.json), add an entry under `cards` using the same repository key. Write a one-line summary in `ru` and `en`. Keep critical limitations visible. Use `ru_id8` and `en_id8` for an optional ID8 summary.
 4. For `image`, use a screenshot from the author's repository pinned to a commit, a release file or a GitHub attachment. Use `image_id8` or `image_ru` for a more specific screenshot. Omit the field when no suitable image is available. Check for personal information. A simulator screenshot alone does not establish in-car compatibility.
 5. The `new` list selects recent additions. Each page features the first three matching entries with screenshots. Both project lists, switches, indexes, new arrivals and all four generation pages are generated. Edit the introductions and installation guides outside these blocks. Preserve section anchors so links from chats still work.
+
+## Source code and older fixes
+
+- List standalone source projects and separate code repositories under [For developers](README.en.md#developers). Use an unindented entry with the channel `Исходники` and explain build requirements. If the installable app is listed separately, set `install_repo` on the source card in `catalog/cards.json`, for example `"install_repo": "chyiz/mgu-apps"`. The two entries link to each other in the details for shared iDrive generations.
+- Move fixes that only apply to older versions to the [Archive](README.en.md#archive). Keep the installation channel and specify the first version that no longer needs the fix.
+
+## Rebuild and check
 
 GitHub Actions [updates the pages](https://github.com/funcerthehikikomori/MGU-STORE-app-catalog/actions/workflows/index.yml) after changes on `main`. To rebuild locally, use Python 3.9 or newer from the repository root. No extra packages are needed.
 

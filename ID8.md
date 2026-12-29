@@ -50,10 +50,11 @@
 | [📦 Магазин и сборники приложений](#store) | 8 |
 | [🗺️ Карты и навигация](#maps) | 1 |
 | [📷 Камеры, ограничения скорости и АЗС](#cameras) | 3 |
-| [📊 Показания приборки и проекция HUD](#hud) | 7 |
-| [🔧 Диагностика и телеметрия](#diagnostics) | 9 |
+| [📊 Показания приборки и проекция HUD](#hud) | 6 |
+| [🔧 Диагностика и телеметрия](#diagnostics) | 8 |
 | [🎬 Музыка, видео и браузер](#media) | 1 |
 | [🎮 Игры](#games) | 1 |
+| [💻 Для разработчиков](#developers) | 2 |
 
 <a name="store"></a>
 
@@ -197,15 +198,7 @@
 <details><summary>Описание и установка · <code>Releases</code></summary>
 <p>На ID7 Cluster+ добавляет к штатным шкалам мощность, температуру и передачу через cluster-render. Picture Frame показывает фото с USB, Dashcam Sender передаёт записи BMW Drive Recorder, LocalSend обменивается файлами по Wi-Fi. Для ID8 доступна только фоновая служба LocalSend.</p>
 <a href="https://github.com/chyiz/mgu-apps">chyiz/mgu-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--mgu-localsend"></a>
-<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Экран из chyiz/mgu-localsend"></a>
-↳ <strong><a href="https://github.com/chyiz/mgu-localsend">Исходники MGU LocalSend</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (только служба)<br>
-Передача файлов между MGU, телефоном и компьютером по Wi-Fi.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.</p>
-<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+<p><strong>Исходники</strong> · <a href="#app-chyiz--mgu-localsend">MGU LocalSend</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-schnimo--qm-apps"></a>
@@ -282,15 +275,7 @@
 <details><summary>Описание и установка · <code>main</code></summary>
 <p>Телеметрия дрифта для трека. Оценивает серии заносов и показывает результат на центральном экране. MGU Store собирает приложение прямо на головном устройстве. Нужен mgu-render.</p>
 <a href="https://github.com/tensai011/sideways-mgu">tensai011/sideways-mgu</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-jaimeen77-cmyk--sideways"></a>
-<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg" alt="Экран из jaimeen77-cmyk/sideways"></a>
-↳ <strong><a href="https://github.com/jaimeen77-cmyk/sideways">Исходный код Sideways</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
-Копия исходного кода Sideways. Для установки используйте основной источник.
-<details><summary>Описание и установка · <code>Исходники</code></summary>
-<p>Копия исходников Sideways. Для установки через MGU Store используйте источник tensai011/sideways-mgu выше.</p>
-<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Исходники</strong> · <a href="#app-jaimeen77-cmyk--sideways">Sideways</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-sas46--idrive7_dpf_app"></a>
@@ -375,3 +360,34 @@
 </table>
 
 [К разделам ↑](#contents) · [Все поколения](README.md#games)
+
+<a name="developers"></a>
+
+## <img src="assets/sections/developers.svg" width="100%" alt="💻 Для разработчиков">
+
+> Здесь собраны исходники и требования к сборке. Если у приложения есть отдельный источник для установки, ссылка на его карточку находится в подробностях.
+
+<table>
+<tr><td width="100%">
+<a name="app-chyiz--mgu-localsend"></a>
+<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Экран из chyiz/mgu-localsend"></a>
+<strong><a href="https://github.com/chyiz/mgu-localsend">MGU LocalSend</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (только служба)<br>
+Передача файлов между MGU, телефоном и компьютером по Wi-Fi.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Обмен файлами с телефоном или компьютером в локальной сети. В основном источнике доступны приложение для ID7 и отдельная служба для ID7 и ID8.</p>
+<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+<p><strong>Источник для установки</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ и приложения chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-jaimeen77-cmyk--sideways"></a>
+<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg" alt="Экран из jaimeen77-cmyk/sideways"></a>
+<strong><a href="https://github.com/jaimeen77-cmyk/sideways">Sideways</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Исходники Sideways. Для установки выберите tensai011/sideways-mgu.
+<details><summary>О проекте · <code>Исходники</code></summary>
+<p>Сохранённая копия кода. Источник idrive-labs/mgu-apps из инструкции недоступен. Для установки используйте ветку main в tensai011/sideways-mgu.</p>
+<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Источник для установки</strong> · <a href="#app-tensai011--sideways-mgu">Sideways</a></p>
+</details></td></tr>
+</table>
+
+[К разделам ↑](#contents) · [Все поколения](README.md#developers)

@@ -50,10 +50,11 @@ Check your firmware and equipment. Install and test while parked.
 | [📦 Store and app collections](#store) | 8 |
 | [🗺️ Maps and navigation](#maps) | 1 |
 | [📷 Cameras, speed limits and fuel stations](#cameras) | 3 |
-| [📊 Cluster readings and head-up display](#hud) | 7 |
-| [🔧 Diagnostics and telemetry](#diagnostics) | 9 |
+| [📊 Cluster readings and head-up display](#hud) | 6 |
+| [🔧 Diagnostics and telemetry](#diagnostics) | 8 |
 | [🎬 Music, video and browsers](#media) | 1 |
 | [🎮 Games](#games) | 1 |
+| [💻 For developers](#developers) | 2 |
 
 <a name="store"></a>
 
@@ -197,15 +198,7 @@ Only the background MGU LocalSend file transfer service is available for ID8.
 <details><summary>Details and installation · <code>Releases</code></summary>
 <p>On ID7, Cluster+ adds power, temperature and gear to the factory dials via cluster-render. Picture Frame displays USB photos, Dashcam Sender transfers Drive Recorder clips and LocalSend shares files over Wi-Fi. ID8 supports only the LocalSend background service.</p>
 <a href="https://github.com/chyiz/mgu-apps">chyiz/mgu-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-chyiz--mgu-localsend"></a>
-<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Screen from chyiz/mgu-localsend"></a>
-↳ <strong><a href="https://github.com/chyiz/mgu-localsend">MGU LocalSend source code</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (service only)<br>
-Transfer files between MGU, phones and computers over Wi-Fi.
-<details><summary>Details and installation · <code>Source code</code></summary>
-<p>Share files with phones or computers on the local network. The main source provides an ID7 app and a separate service for ID7 and ID8.</p>
-<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+<p><strong>Source code</strong> · <a href="#app-chyiz--mgu-localsend">MGU LocalSend</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-schnimo--qm-apps"></a>
@@ -282,15 +275,7 @@ Track drift telemetry and score linked drifts.
 <details><summary>Details and installation · <code>main</code></summary>
 <p>Track drifting telemetry. Scores linked drifts and displays the result on the centre screen. MGU Store builds the app on the head unit. Requires mgu-render.</p>
 <a href="https://github.com/tensai011/sideways-mgu">tensai011/sideways-mgu</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-jaimeen77-cmyk--sideways"></a>
-<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg" alt="Screen from jaimeen77-cmyk/sideways"></a>
-↳ <strong><a href="https://github.com/jaimeen77-cmyk/sideways">Sideways source code</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
-A Sideways source copy. Use the main source for installation.
-<details><summary>Details and installation · <code>Source code</code></summary>
-<p>A copy of the Sideways source. For MGU Store installation, use tensai011/sideways-mgu above.</p>
-<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Source code</strong> · <a href="#app-jaimeen77-cmyk--sideways">Sideways</a></p>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-sas46--idrive7_dpf_app"></a>
@@ -375,3 +360,34 @@ Two standalone arcade games, with online rankings in Chrome Dino.
 </table>
 
 [Back to contents ↑](#contents) · [All generations](README.en.md#games)
+
+<a name="developers"></a>
+
+## <img src="assets/sections/developers.en.svg" width="100%" alt="💻 For developers">
+
+> Source code and build requirements. Where a separate installation source is available, the details link back to its catalog entry.
+
+<table>
+<tr><td width="100%">
+<a name="app-chyiz--mgu-localsend"></a>
+<a href="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png" alt="Screen from chyiz/mgu-localsend"></a>
+<strong><a href="https://github.com/chyiz/mgu-localsend">MGU LocalSend</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"> (service only)<br>
+Transfer files between MGU, phones and computers over Wi-Fi.
+<details><summary>Project details · <code>Source code</code></summary>
+<p>Share files with phones or computers on the local network. The main source provides an ID7 app and a separate service for ID7 and ID8.</p>
+<a href="https://github.com/chyiz/mgu-localsend">chyiz/mgu-localsend</a>
+<p><strong>Install from</strong> · <a href="#app-chyiz--mgu-apps">Cluster+ and apps by chyiz</a></p>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-jaimeen77-cmyk--sideways"></a>
+<a href="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg" alt="Screen from jaimeen77-cmyk/sideways"></a>
+<strong><a href="https://github.com/jaimeen77-cmyk/sideways">Sideways</a></strong>  <img src="assets/ID8.svg" width="44" height="19" alt="ID8"><br>
+Sideways source code. Install from tensai011/sideways-mgu.
+<details><summary>Project details · <code>Source code</code></summary>
+<p>Source code mirror. The guide points to idrive-labs/mgu-apps, which is unavailable. Install from the main branch of tensai011/sideways-mgu.</p>
+<a href="https://github.com/jaimeen77-cmyk/sideways">jaimeen77-cmyk/sideways</a>
+<p><strong>Install from</strong> · <a href="#app-tensai011--sideways-mgu">Sideways</a></p>
+</details></td></tr>
+</table>
+
+[Back to contents ↑](#contents) · [All generations](README.en.md#developers)

@@ -94,6 +94,31 @@ class PublishedPagesTests(unittest.TestCase):
                         self.assertTrue(image)
         self.assertNotIn("<img align=", catalog.card_row(entries[next(iter(entries))], {}, False, "ID7"))
 
+    def test_developer_sources_and_installation_links(self):
+        cards = json.loads(catalog.GALLERY.read_text(encoding="utf-8"))["cards"]
+        entries = catalog.entry_index(self.groups)
+        sources = {entry.repo for entry in self.groups["developers"]["items"]}
+        self.assertEqual(sources, {repo for repo, entry in entries.items() if entry.channel == "Исходники"})
+        pairs = [(repo, card["install_repo"]) for repo, card in cards.items() if "install_repo" in card]
+        for repo, target in pairs:
+            self.assertIn(repo, sources)
+            self.assertIn(target, entries.keys() - sources)
+            self.assertTrue({m[:3] for m in entries[repo].generations} &
+                            {m[:3] for m in entries[target].generations})
+        for name in ("README", *catalog.GENERATIONS):
+            groups = self.groups if name == "README" else catalog.for_generation(self.groups, name)
+            visible = catalog.entry_index(groups)
+            for en in (False, True):
+                page = (catalog.ROOT / catalog.filename(name, en)).read_text(encoding="utf-8")
+                for key in ("developers", "archive"):
+                    self.assertEqual(f'<a name="{key}"></a>' in page, key in groups)
+                for repo, target in pairs:
+                    if repo in visible and target in visible:
+                        for start, end in ((repo, target), (target, repo)):
+                            marker = f'<a name="{catalog.anchor(entries[start])}"></a>'
+                            row = page.split(marker, 1)[1].split("</td>", 1)[0]
+                            self.assertIn(f'href="#{catalog.anchor(entries[end])}"', row)
+
     def test_asset_files(self):
         for svg in (catalog.ROOT / "assets").rglob("*.svg"):
             self.assertTrue(ET.parse(svg).getroot().tag.endswith("svg"), svg)

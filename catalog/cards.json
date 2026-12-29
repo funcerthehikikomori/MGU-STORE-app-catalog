@@ -287,8 +287,8 @@
       "image": "https://raw.githubusercontent.com/ItsVogue/BimmerD/d3a10de260af69bb413d7bc52605facb0b9e0a8a/screenshots/mperf.jpg"
     },
     "PenguinDukeYDAuto/idrive7-EVAHUD": {
-      "ru": "Оформление приборки и проекции в стиле Evangelion.",
-      "en": "Evangelion layouts for the cluster and head-up display.",
+      "ru": "Тема приборки и HUD в стиле Evangelion. Для сборки нужны шрифты и SDK.",
+      "en": "Evangelion theme for the cluster and HUD. Building requires fonts and the SDK.",
       "image": "https://raw.githubusercontent.com/PenguinDukeYDAuto/idrive7-EVAHUD/94f155a4c7b400c85035f346614f6fbdafc8f362/docs/screenshots/sport.png"
     },
     "p0nyque/mgu-custom-obd-indicators": {
@@ -335,22 +335,26 @@
     "chyiz/idrive7-cluster-plus": {
       "ru": "Исходники и документация Cluster+ для разработчиков.",
       "en": "Cluster+ source code and developer documentation.",
-      "image": "https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg"
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-cluster-plus/9738cefa18ad0e04a308b2c6628743607f562994/docs/images/cluster-driving.jpg",
+      "install_repo": "chyiz/mgu-apps"
     },
     "chyiz/idrive7-picture-frame": {
       "ru": "Фото с USB и телефона на центральном экране.",
       "en": "Display photos from USB or a phone on the centre screen.",
-      "image": "https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg"
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-picture-frame/2c4af19a5971e3917c73453182192b7ce4d48d6b/docs/images/howto-shortcut-fullscreen.jpg",
+      "install_repo": "chyiz/mgu-apps"
     },
     "chyiz/mgu-localsend": {
       "ru": "Передача файлов между MGU, телефоном и компьютером по Wi-Fi.",
       "en": "Transfer files between MGU, phones and computers over Wi-Fi.",
-      "image": "https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png"
+      "image": "https://raw.githubusercontent.com/chyiz/mgu-localsend/b554e832ea9b0b79fb7cba468d2ba57386b8db2a/docs/images/receive.png",
+      "install_repo": "chyiz/mgu-apps"
     },
     "chyiz/idrive7-dashcam-sender": {
       "ru": "Просмотр, экспорт в MP4 и отправка записей Drive Recorder.",
       "en": "View, convert and send Drive Recorder clips as MP4 files.",
-      "image": "https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png"
+      "image": "https://raw.githubusercontent.com/chyiz/idrive7-dashcam-sender/2213f42386b9cfb2a588c7e9b15448ff17cefcda/docs/images/library.png",
+      "install_repo": "chyiz/mgu-apps"
     },
     "lukyanovmax/hybrid-cluster": {
       "ru": "Данные гибридной установки и навигация на приборке и проекции.",
@@ -458,10 +462,11 @@
       "en": "Track drift telemetry and score linked drifts."
     },
     "jaimeen77-cmyk/sideways": {
-      "ru": "Копия исходного кода Sideways. Для установки используйте основной источник.",
-      "en": "A Sideways source copy. Use the main source for installation.",
+      "ru": "Исходники Sideways. Для установки выберите tensai011/sideways-mgu.",
+      "en": "Sideways source code. Install from tensai011/sideways-mgu.",
       "image": "https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive.jpg",
-      "image_id8": "https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg"
+      "image_id8": "https://raw.githubusercontent.com/jaimeen77-cmyk/sideways/33e6013c1c2eb1d9725dea4f43448ecaf081ae07/docs/screenshots/drive-id8.jpg",
+      "install_repo": "tensai011/sideways-mgu"
     },
     "sas46/idrive7_dpf_app": {
       "ru": "Загрузка сажевого фильтра, температура выхлопа и история регенераций.",

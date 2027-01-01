@@ -4,7 +4,7 @@
 
 [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский](ID8.md) · **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English**
 
-[**All (143)**](README.en.md)　·　[**ID7 (135)**](ID7.en.md)　·　**ID8 (30)**
+[**All (149)**](README.en.md)　·　[**ID7 (141)**](ID7.en.md)　·　**ID8 (30)**
 
 🧪 Experimental or awaiting in-car confirmation. Some screens are from simulators.
 
@@ -43,7 +43,7 @@ Check your firmware and equipment. Install and test while parked.
 
 ## Contents
 
-30 repositories · Updated 2026-12-29
+30 repositories · Updated 2027-01-01
 
 | Section | Repositories |
 | --- | ---: |

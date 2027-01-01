@@ -4,7 +4,7 @@
 
 [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский](ID7.md) · **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English**
 
-[**All (143)**](README.en.md)　·　**ID7 (135)**　·　[**ID8 (30)**](ID8.en.md)
+[**All (149)**](README.en.md)　·　**ID7 (141)**　·　[**ID8 (30)**](ID8.en.md)
 
 🧪 Experimental or awaiting in-car confirmation. Some screens are from simulators.
 
@@ -23,13 +23,19 @@ Check your firmware and equipment. Install and test while parked.
 ## 🔥 New arrivals
 
 <table><tr>
-<td align="center" width="33%"><a href="#app-alexbxl666--arcana"><img src="https://raw.githubusercontent.com/alexbxl666/arcana/f7b6f2adfcccab737fb3b3e182c42d465497dd1a/previews/arcana-car.jpg" width="260" alt="ARCANA"><br><strong>ARCANA</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"> 🧪</td>
-<td align="center" width="33%"><a href="#app-kkjatt--m-power"><img src="https://raw.githubusercontent.com/KKJatt/M-Power/588d7fd8fc49f72b54b8e9effe354fb71efe8da0/docs/screens/overview.jpg" width="260" alt="M Power"><br><strong>M Power</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"> 🧪</td>
-<td align="center" width="33%"><a href="#app-itsvogue--bimmerd"><img src="https://raw.githubusercontent.com/ItsVogue/BimmerD/d3a10de260af69bb413d7bc52605facb0b9e0a8a/screenshots/mperf.jpg" width="260" alt="Bimmer&#x27;D"><br><strong>Bimmer&#x27;D</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"> 🧪</td>
+<td align="center" width="33%"><a href="#app-drake1804--meridian-cluster"><img src="https://raw.githubusercontent.com/Drake1804/meridian-cluster/612cbd429fd8273b8eb00078734e8bc32d616448/docs/meridian.jpg" width="260" alt="Meridian"><br><strong>Meridian</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"></td>
+<td align="center" width="33%"><a href="#app-bt2--bmw-seat-climate"><img src="https://raw.githubusercontent.com/BT2/bmw-seat-climate/36d4d58b9d1cca9ed90581f5252f65bb3df1abbc/docs/screens/bt2_seat_climate.png" width="260" alt="Seat Climate"><br><strong>Seat Climate</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"> 🧪</td>
+<td align="center" width="33%"><a href="#app-t3rrortoast--afterglow"><img src="https://raw.githubusercontent.com/T3RRORTOAST/afterglow/ff0a9bac18f275e47217850e31396448e4c98db9/docs/screenshots/player-glow.jpg" width="260" alt="Afterglow"><br><strong>Afterglow</strong></a><br><img src="assets/ID7.svg" width="44" height="19" alt="ID7"></td>
 </tr></table>
 
-<details><summary>All recent additions (9)</summary>
+<details><summary>All recent additions (15)</summary>
 <ul>
+<li><a href="#app-drake1804--meridian-cluster">Meridian</a> · ID7</li>
+<li><a href="#app-bt2--bmw-seat-climate">Seat Climate</a> · ID7 (🧪 учёт температуры салона)</li>
+<li><a href="#app-t3rrortoast--afterglow">Afterglow</a> · ID7</li>
+<li><a href="#app-szymonstach19--ambient-modes">Ambient Modes</a> · ID7</li>
+<li><a href="#app-markwwd--bmw-apps">M Track для KOMBI4</a> · ID7 (🧪 build 0.6.6)</li>
+<li><a href="#app-hexlay--idrive7-speed-limit">Speed Limit</a> · ID7</li>
 <li><a href="#app-alexbxl666--arcana">ARCANA</a> · ID7 (🧪 0.24.0 profiles)</li>
 <li><a href="#app-kkjatt--m-power">M Power</a> · ID7 (🧪 simulator)</li>
 <li><a href="#app-itsvogue--bimmerd">Bimmer&#x27;D</a> · ID7 (🧪 fixes after 0.1.0)</li>
@@ -45,19 +51,19 @@ Check your firmware and equipment. Install and test while parked.
 
 ## Contents
 
-135 repositories · Updated 2026-12-29
+141 repositories · Updated 2027-01-01
 
 | Section | Repositories |
 | --- | ---: |
-| [📦 Store and app collections](#store) | 10 |
+| [📦 Store and app collections](#store) | 11 |
 | [🗺️ Maps and navigation](#maps) | 15 |
 | [📷 Cameras, speed limits and fuel stations](#cameras) | 14 |
-| [🎨 Instrument cluster themes](#themes) | 20 |
-| [📊 Cluster readings and head-up display](#hud) | 13 |
+| [🎨 Instrument cluster themes](#themes) | 21 |
+| [📊 Cluster readings and head-up display](#hud) | 14 |
 | [🔧 Diagnostics and telemetry](#diagnostics) | 19 |
-| [🎬 Music, video and browsers](#media) | 15 |
+| [🎬 Music, video and browsers](#media) | 16 |
 | [🖥️ MGU system and widgets](#network) | 6 |
-| [💡 Comfort, sound and smart home](#comfort) | 9 |
+| [💡 Comfort, sound and smart home](#comfort) | 11 |
 | [🎮 Games](#games) | 6 |
 | [💻 For developers](#developers) | 7 |
 | [🗄️ Archive](#archive) | 1 |
@@ -153,6 +159,15 @@ HUD indicators, side camera views and plug-in hybrid apps.
 <details><summary>Details and installation · <code>Releases</code></summary>
 <p>HUD Signals 0.3.3 can add up to three readings beside the indicators. Includes Side View for cars with 360° cameras, Russian versions of Cluster+ and iDrive Monitor, and Cockpit Plus and Auto Mode for plug-in hybrids. Language follows iDrive settings.</p>
 <a href="https://github.com/shakhid/idrive7-apps">shakhid/idrive7-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-hexlay--idrive7-custom-apps"></a>
+<a href="https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/cf2e204c278b1892ceb9833a0a39fe6cb99299ba/docs/screenshots/spotify.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/cf2e204c278b1892ceb9833a0a39fe6cb99299ba/docs/screenshots/spotify.png" alt="Screen from hexlay/idrive7-custom-apps"></a>
+<strong><a href="https://github.com/hexlay/idrive7-custom-apps">Spotify and M-Copilot</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Spotify Connect and a vehicle data assistant. Speed Limit has moved.
+<details><summary>Details and installation · <code>main</code></summary>
+<p>Control Spotify Connect on the centre display with Premium. M-Copilot answers questions using vehicle readings and fault data via an external service. Requires a personal service key for the assistant, MGU internet, idrive7-renderd and mgu-inputgate. Speed Limit moved to hexlay/idrive7-speed-limit.</p>
+<a href="https://github.com/hexlay/idrive7-custom-apps">hexlay/idrive7-custom-apps</a>
 </details></td></tr>
 </table>
 
@@ -365,9 +380,18 @@ HUD camera alerts around St Petersburg and a GPS reception check.
 <a href="https://github.com/sashkosanta-web/bmw-cameras">sashkosanta-web/bmw-cameras</a>
 </details></td></tr>
 <tr><td width="100%">
+<a name="app-hexlay--idrive7-speed-limit"></a>
+<a href="https://raw.githubusercontent.com/hexlay/idrive7-speed-limit/e7f36e304b0ed6350fb7973c87a87075f65f53f0/docs/screenshots/speed_limit.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/hexlay/idrive7-speed-limit/e7f36e304b0ed6350fb7973c87a87075f65f53f0/docs/screenshots/speed_limit.png" alt="Screen from hexlay/idrive7-speed-limit"></a>
+<strong><a href="https://github.com/hexlay/idrive7-speed-limit">Speed Limit</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Offline speed limits for Georgia on the cluster and HUD. No map for Russia.
+<details><summary>Details and installation · <code>Releases</code></summary>
+<p>Speed Limit moved out of the hexlay collection. Version 1.1.0 uses GPS and OpenStreetMap. Requires cluster-render and mgu-uplink for map updates. Tested on G15. The Romanian build shares the speed_limit ID. Choose one source.</p>
+<a href="https://github.com/hexlay/idrive7-speed-limit">hexlay/idrive7-speed-limit</a>
+</details></td></tr>
+<tr><td width="100%">
 <a name="app-metil31--idrive7-speed-limit-romania"></a>
 <a href="https://raw.githubusercontent.com/metil31/idrive7-speed-limit-romania/77b05b0d6bf6aebda431770fd37e3dd2b7ecca1d/docs/screenshots/speed_limit_cluster.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/metil31/idrive7-speed-limit-romania/77b05b0d6bf6aebda431770fd37e3dd2b7ecca1d/docs/screenshots/speed_limit_cluster.png" alt="Screen from metil31/idrive7-speed-limit-romania"></a>
-<strong><a href="https://github.com/metil31/idrive7-speed-limit-romania">Speed Limit România</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 Romanian fork on the X3 G01 30e)<br>
+↳ <strong><a href="https://github.com/metil31/idrive7-speed-limit-romania">Speed Limit România</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 Romanian fork on the X3 G01 30e)<br>
 Road speed limits using an offline map of Romania.
 <details><summary>Details and installation · <code>main</code></summary>
 <p>A Speed Limit fork with an offline map of Romania. Uses GPS to show the current road’s limit on the cluster or HUD. No coverage for Russia.</p>
@@ -380,15 +404,6 @@ Mirror the iPhone HUD Speed tile on the factory BMW head-up display.
 <details><summary>Details and installation · <code>main</code></summary>
 <p>Mirrors the HUD Speed tile with camera details, speed limit and distance on the BMW HUD. Requires an iPhone with the tile visible in CarPlay Dashboard.</p>
 <a href="https://github.com/leytis/HUD_Radar">leytis/HUD_Radar</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-hexlay--idrive7-custom-apps"></a>
-<a href="https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01/docs/screenshots/speed_limit.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01/docs/screenshots/speed_limit.png" alt="Screen from hexlay/idrive7-custom-apps"></a>
-<strong><a href="https://github.com/hexlay/idrive7-custom-apps">Speed Limit, Spotify and M-Copilot</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Speed limits in Georgia, Spotify Connect and the M-Copilot assistant.
-<details><summary>Details and installation · <code>main</code></summary>
-<p>Speed Limit uses GPS and an offline map of Georgia to display the current road’s limit on the HUD or over the cluster map. Also includes Spotify Connect and M-Copilot.</p>
-<a href="https://github.com/hexlay/idrive7-custom-apps">hexlay/idrive7-custom-apps</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-hexphase--bimmervision"></a>
@@ -611,6 +626,15 @@ Live Cockpit Professional themes and camera alerts around Serbia.
 <p>Zeiger themes for 12.3-inch Live Cockpit Professional. Some show limits recognised by the factory camera. Tested on a G20. Requires cluster-render. Blitzer warns about cameras in Serbia and nearby countries. Russia is outside its stated coverage.</p>
 <a href="https://github.com/vucko-adv/apps">vucko-adv/apps</a>
 </details></td></tr>
+<tr><td width="100%">
+<a name="app-drake1804--meridian-cluster"></a>
+<a href="https://raw.githubusercontent.com/Drake1804/meridian-cluster/612cbd429fd8273b8eb00078734e8bc32d616448/docs/meridian.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/Drake1804/meridian-cluster/612cbd429fd8273b8eb00078734e8bc32d616448/docs/meridian.jpg" alt="Screen from Drake1804/meridian-cluster"></a>
+<strong><a href="https://github.com/Drake1804/meridian-cluster">Meridian</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Large map with gauges in the lower corners. Tested on an X5 G05. Bench image.
+<details><summary>Details and installation · <code>Releases</code></summary>
+<p>The phone map fills most of the cluster. Turns, distance and lanes depend on BMW guidance data. The car supplies speed limits. Version 0.1.15 needs cluster-render 0.10.0+ and waze-on-cluster 0.18.0+. Stop other themes. Tested on an X5 xDrive40i. An X3 G01 user reported two black boxes. Redline fixed at 6500 rpm. Yandex and G20 unverified.</p>
+<a href="https://github.com/Drake1804/meridian-cluster">Drake1804/meridian-cluster</a>
+</details></td></tr>
 </table>
 
 [Back to contents ↑](#contents) · [All generations](README.en.md#themes)
@@ -645,6 +669,15 @@ Sports cluster layout and shift lights.
 <details><summary>Details and installation · <code>main</code></summary>
 <p>Sports cluster design, shift cues, boost pressure and temperatures.</p>
 <a href="https://github.com/pinguinooo/idrive7-apps">pinguinooo/idrive7-apps</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-markwwd--bmw-apps"></a>
+<a href="https://raw.githubusercontent.com/markwwd/BMW-Apps/bd909205665dfcc1c20c71770ba70d769083ccbd/screenshots/01-sport-pull.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/markwwd/BMW-Apps/bd909205665dfcc1c20c71770ba70d769083ccbd/screenshots/01-sport-pull.png" alt="Screen from markwwd/BMW-Apps"></a>
+↳ <strong><a href="https://github.com/markwwd/BMW-Apps">M Track для KOMBI4</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 build 0.6.6)<br>
+Separate M Track theme for KOMBI4. Simulator screenshot and a report from a Z4 G29 owner.
+<details><summary>Details and installation · <code>main</code></summary>
+<p>Diesel and petrol scales, trip pages and tyre pressures on a 1920×720 KOMBI4. An earlier build showed incorrect tyre temperatures on a Z4 G29. The author reported a fix in 0.6.5. Version 0.6.6 has no confirmed vehicle test. ID markwwd_mtrack differs from adam_mtrack. Needs cluster-render 0.9.0+ and idrive7-renderd 2.1.7+. Run one theme.</p>
+<a href="https://github.com/markwwd/BMW-Apps">markwwd/BMW-Apps</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-schnimo--qm-apps"></a>
@@ -1041,6 +1074,15 @@ Search and resume playback from a personal Plex library.
 <p>Browse your own Plex library on the centre screen, search and resume playback. The author tested it in an emulator.</p>
 <a href="https://github.com/clucraft/plex-idrive">clucraft/plex-idrive</a>
 </details></td></tr>
+<tr><td width="100%">
+<a name="app-t3rrortoast--afterglow"></a>
+<a href="https://raw.githubusercontent.com/T3RRORTOAST/afterglow/ff0a9bac18f275e47217850e31396448e4c98db9/docs/screenshots/player-glow.jpg"><img align="right" width="23%" src="https://raw.githubusercontent.com/T3RRORTOAST/afterglow/ff0a9bac18f275e47217850e31396448e4c98db9/docs/screenshots/player-glow.jpg" alt="Screen from T3RRORTOAST/afterglow"></a>
+<strong><a href="https://github.com/T3RRORTOAST/afterglow">Afterglow</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Album art with soft colour transitions. Bluetooth tested on G23.
+<details><summary>Details and installation · <code>main</code></summary>
+<p>Album art and music controls on the centre screen. Track changes and seeking verified over Bluetooth on G23. CarPlay and USB unconfirmed. Requires idrive7-renderd 2.1.11+ and mgu-inputgate 1.0.0+. Version 1.0.1 has optional cabin lighting support for compatible BDC_G05 units. Use one lighting controller at a time.</p>
+<a href="https://github.com/T3RRORTOAST/afterglow">T3RRORTOAST/afterglow</a>
+</details></td></tr>
 </table>
 
 [Back to contents ↑](#contents) · [All generations](README.en.md#media)
@@ -1184,6 +1226,24 @@ Feed forecast data to the factory BMW weather widget.
 <details><summary>Details and installation · <code>main</code></summary>
 <p>Experimental integration with the factory weather widget. Downloads forecasts, updates local data and displays diagnostics. Display in the factory interface remains unconfirmed on a car.</p>
 <a href="https://github.com/andrug05/bmwweather">andrug05/bmwweather</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-bt2--bmw-seat-climate"></a>
+<a href="https://raw.githubusercontent.com/BT2/bmw-seat-climate/36d4d58b9d1cca9ed90581f5252f65bb3df1abbc/docs/screens/bt2_seat_climate.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/BT2/bmw-seat-climate/36d4d58b9d1cca9ed90581f5252f65bb3df1abbc/docs/screens/bt2_seat_climate.png" alt="Screen from BT2/bmw-seat-climate"></a>
+<strong><a href="https://github.com/BT2/bmw-seat-climate">Seat Climate</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 учёт температуры салона)<br>
+Seat and wheel heating based on outside temperature. Partly tested in a car.
+<details><summary>Details and installation · <code>main</code></summary>
+<p>Set thresholds and durations per seat. Requires factory heating or ventilation. Installation, outside temperature, seat levels and steering wheel heat were checked on one car. Behaviour after short stops is unconfirmed. Disable automation where a child seat is fitted. Avoid running with Teplo.</p>
+<a href="https://github.com/BT2/bmw-seat-climate">BT2/bmw-seat-climate</a>
+</details></td></tr>
+<tr><td width="100%">
+<a name="app-szymonstach19--ambient-modes"></a>
+<a href="https://raw.githubusercontent.com/SzymonStach19/ambient-modes/4b5db1dc024bf9529f7278f01e225120b67903c2/docs/1-wyglad.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/SzymonStach19/ambient-modes/4b5db1dc024bf9529f7278f01e225120b67903c2/docs/1-wyglad.png" alt="Screen from SzymonStach19/ambient-modes"></a>
+<strong><a href="https://github.com/SzymonStach19/ambient-modes">Ambient Modes</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
+Zone colours and effects by drive mode. Used on an X5 xDrive45e.
+<details><summary>Details and installation · <code>master</code></summary>
+<p>Set colour and effects for individual factory lighting zones. Drive modes and driver profiles work on X5 xDrive45e. Zones depend on equipment. Needs idrive7-renderd 2.1.7+ and mgu-inputgate 1.0.0+. Run one lighting controller at a time.</p>
+<a href="https://github.com/SzymonStach19/ambient-modes">SzymonStach19/ambient-modes</a>
 </details></td></tr>
 </table>
 

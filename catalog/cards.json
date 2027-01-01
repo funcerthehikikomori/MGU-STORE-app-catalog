@@ -1,5 +1,11 @@
 {
   "new": [
+    "Drake1804/meridian-cluster",
+    "BT2/bmw-seat-climate",
+    "T3RRORTOAST/afterglow",
+    "SzymonStach19/ambient-modes",
+    "markwwd/BMW-Apps",
+    "hexlay/idrive7-speed-limit",
     "alexbxl666/arcana",
     "grabandrey/idrive-apps",
     "KKJatt/M-Power",
@@ -199,9 +205,9 @@
       "en": "Mirror the iPhone HUD Speed tile on the factory BMW head-up display."
     },
     "hexlay/idrive7-custom-apps": {
-      "ru": "Лимиты скорости в Грузии, Spotify Connect и помощник M-Copilot.",
-      "en": "Speed limits in Georgia, Spotify Connect and the M-Copilot assistant.",
-      "image": "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01/docs/screenshots/speed_limit.png"
+      "ru": "Spotify Connect и помощник по данным машины. Speed Limit переехал.",
+      "en": "Spotify Connect and a vehicle data assistant. Speed Limit has moved.",
+      "image": "https://raw.githubusercontent.com/hexlay/idrive7-custom-apps/cf2e204c278b1892ceb9833a0a39fe6cb99299ba/docs/screenshots/spotify.png"
     },
     "Hexphase/BimmerVision": {
       "ru": "Запись четырёх камер Surround View на USB. На ID8 есть ограничения.",
@@ -700,6 +706,36 @@
     "arudmin/mguapps": {
       "ru": "Две аркады с отдельной установкой и онлайн-рейтингом в Chrome Dino.",
       "en": "Two standalone arcade games, with online rankings in Chrome Dino."
+    },
+    "Drake1804/meridian-cluster": {
+      "ru": "Большая карта и шкалы в нижних углах. Автор проверил на X5 G05. На снимке стенд.",
+      "en": "Large map with gauges in the lower corners. Tested on an X5 G05. Bench image.",
+      "image": "https://raw.githubusercontent.com/Drake1804/meridian-cluster/612cbd429fd8273b8eb00078734e8bc32d616448/docs/meridian.jpg"
+    },
+    "BT2/bmw-seat-climate": {
+      "ru": "Обогрев сидений и руля по наружной температуре. Часть функций проверена на машине.",
+      "en": "Seat and wheel heating based on outside temperature. Partly tested in a car.",
+      "image": "https://raw.githubusercontent.com/BT2/bmw-seat-climate/36d4d58b9d1cca9ed90581f5252f65bb3df1abbc/docs/screens/bt2_seat_climate.png"
+    },
+    "T3RRORTOAST/afterglow": {
+      "ru": "Экран плеера с плавной сменой цветов под обложку. Проверено по Bluetooth на G23.",
+      "en": "Album art with soft colour transitions. Bluetooth tested on G23.",
+      "image": "https://raw.githubusercontent.com/T3RRORTOAST/afterglow/ff0a9bac18f275e47217850e31396448e4c98db9/docs/screenshots/player-glow.jpg"
+    },
+    "SzymonStach19/ambient-modes": {
+      "ru": "Цвет и эффекты по зонам салона и режимам движения. Автор использует на X5 xDrive45e.",
+      "en": "Zone colours and effects by drive mode. Used on an X5 xDrive45e.",
+      "image": "https://raw.githubusercontent.com/SzymonStach19/ambient-modes/4b5db1dc024bf9529f7278f01e225120b67903c2/docs/1-wyglad.png"
+    },
+    "markwwd/BMW-Apps": {
+      "ru": "Отдельная тема M Track для KOMBI4. На снимке симулятор. Есть отзыв владельца Z4 G29.",
+      "en": "Separate M Track theme for KOMBI4. Simulator screenshot and a report from a Z4 G29 owner.",
+      "image": "https://raw.githubusercontent.com/markwwd/BMW-Apps/bd909205665dfcc1c20c71770ba70d769083ccbd/screenshots/01-sport-pull.png"
+    },
+    "hexlay/idrive7-speed-limit": {
+      "ru": "Лимиты на приборке и HUD по офлайн-карте Грузии. Для России карты нет.",
+      "en": "Offline speed limits for Georgia on the cluster and HUD. No map for Russia.",
+      "image": "https://raw.githubusercontent.com/hexlay/idrive7-speed-limit/e7f36e304b0ed6350fb7973c87a87075f65f53f0/docs/screenshots/speed_limit.png"
     }
   }
 }

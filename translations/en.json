@@ -79,7 +79,8 @@
     "🧪 бензиновый DME, запрос регенерации": "🧪 petrol DME, regeneration request",
     "🧪 графическое меню": "🧪 graphical controls",
     "🧪 левостороннее движение": "🧪 left-hand traffic",
-    "🧪 логика подсветки 0.8.2": "🧪 lighting logic in 0.8.2"
+    "🧪 логика подсветки 0.8.2": "🧪 lighting logic in 0.8.2",
+    "🧪 сборка 0.6.6": "🧪 build 0.6.6"
   },
   "projects": {
     "robertnisipeanu/mgu-store": {
@@ -208,8 +209,8 @@
       "description": "Mirrors the HUD Speed tile with camera details, speed limit and distance on the BMW HUD. Requires an iPhone with the tile visible in CarPlay Dashboard."
     },
     "hexlay/idrive7-custom-apps": {
-      "title": "Speed Limit, Spotify and M-Copilot",
-      "description": "Speed Limit uses GPS and an offline map of Georgia to display the current road’s limit on the HUD or over the cluster map. Also includes Spotify Connect and M-Copilot."
+      "title": "Spotify and M-Copilot",
+      "description": "Control Spotify Connect on the centre display with Premium. M-Copilot answers questions using vehicle readings and fault data via an external service. Requires a personal service key for the assistant, MGU internet, idrive7-renderd and mgu-inputgate. Speed Limit moved to hexlay/idrive7-speed-limit."
     },
     "Hexphase/BimmerVision": {
       "description": "Records four factory Surround View cameras to USB 3.0 or faster storage. ID7 has version 0.2.156. ID8 x86-64 has beta 0.2.146 with recording still unconfirmed. The ARM64 test covers menus and controller input only, without recording."
@@ -551,6 +552,30 @@
     "arudmin/mguapps": {
       "title": "Flappy Bird and Chrome Dino",
       "description": "Two separately installed arcade games with touch and controller support. Chrome Dino offers four difficulty levels, personal records and an online leaderboard."
+    },
+    "Drake1804/meridian-cluster": {
+      "title": "Meridian",
+      "description": "The phone map fills most of the cluster. Turns, distance and lanes depend on BMW guidance data. The car supplies speed limits. Version 0.1.15 needs cluster-render 0.10.0+ and waze-on-cluster 0.18.0+. Stop other themes. Tested on an X5 xDrive40i. An X3 G01 user reported two black boxes. Redline fixed at 6500 rpm. Yandex and G20 unverified."
+    },
+    "BT2/bmw-seat-climate": {
+      "title": "Seat Climate",
+      "description": "Set thresholds and durations per seat. Requires factory heating or ventilation. Installation, outside temperature, seat levels and steering wheel heat were checked on one car. Behaviour after short stops is unconfirmed. Disable automation where a child seat is fitted. Avoid running with Teplo."
+    },
+    "T3RRORTOAST/afterglow": {
+      "title": "Afterglow",
+      "description": "Album art and music controls on the centre screen. Track changes and seeking verified over Bluetooth on G23. CarPlay and USB unconfirmed. Requires idrive7-renderd 2.1.11+ and mgu-inputgate 1.0.0+. Version 1.0.1 has optional cabin lighting support for compatible BDC_G05 units. Use one lighting controller at a time."
+    },
+    "SzymonStach19/ambient-modes": {
+      "title": "Ambient Modes",
+      "description": "Set colour and effects for individual factory lighting zones. Drive modes and driver profiles work on X5 xDrive45e. Zones depend on equipment. Needs idrive7-renderd 2.1.7+ and mgu-inputgate 1.0.0+. Run one lighting controller at a time."
+    },
+    "markwwd/BMW-Apps": {
+      "title": "M Track для KOMBI4",
+      "description": "Diesel and petrol scales, trip pages and tyre pressures on a 1920×720 KOMBI4. An earlier build showed incorrect tyre temperatures on a Z4 G29. The author reported a fix in 0.6.5. Version 0.6.6 has no confirmed vehicle test. ID markwwd_mtrack differs from adam_mtrack. Needs cluster-render 0.9.0+ and idrive7-renderd 2.1.7+. Run one theme."
+    },
+    "hexlay/idrive7-speed-limit": {
+      "title": "Speed Limit",
+      "description": "Speed Limit moved out of the hexlay collection. Version 1.1.0 uses GPS and OpenStreetMap. Requires cluster-render and mgu-uplink for map updates. Tested on G15. The Romanian build shares the speed_limit ID. Choose one source."
     }
   }
 }

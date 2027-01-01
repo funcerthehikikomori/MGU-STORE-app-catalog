@@ -4,7 +4,7 @@
 
 **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский** · [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English](ID8.en.md)
 
-[**Все (143)**](README.md)　·　[**ID7 (135)**](ID7.md)　·　**ID8 (30)**
+[**Все (149)**](README.md)　·　[**ID7 (141)**](ID7.md)　·　**ID8 (30)**
 
 🧪 Экспериментально или без проверки на машине. Среди снимков есть кадры из эмуляторов.
 
@@ -43,7 +43,7 @@
 
 ## Содержание
 
-Репозиториев — 30 · Редакция от 29.12.2026
+Репозиториев — 30 · Редакция от 01.01.2027
 
 | Раздел | Репозитории |
 | --- | ---: |

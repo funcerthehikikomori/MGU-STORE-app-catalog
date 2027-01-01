@@ -54,6 +54,10 @@
   В HUD Signals 0.3.3 к поворотникам на проекции можно добавить до трёх показателей. Есть Side View для машин с камерами 360°, русские версии Cluster+ и iDrive Monitor. Для подключаемых гибридов доступны Cockpit Plus и «Авто режим». Язык зависит от настроек iDrive.<br>
   [shakhid/idrive7-apps](https://github.com/shakhid/idrive7-apps)
 
+- **Spotify и M-Copilot** · `main` · `ID7`<br>
+  Spotify Connect управляет воспроизведением с центрального экрана при наличии Premium. M-Copilot использует показания машины и ошибки для ответов через внешний сервис. Нужны собственный ключ сервиса, интернет для MGU, idrive7-renderd и mgu-inputgate. Speed Limit теперь обновляется из hexlay/idrive7-speed-limit.<br>
+  [hexlay/idrive7-custom-apps](https://github.com/hexlay/idrive7-custom-apps)
+
 <a name="maps"></a>
 
 ## 🗺️ Карты и навигация
@@ -158,17 +162,17 @@
   Выводит на HUD расстояние до камеры и ограничение у неё. Встроенная офлайн-база OpenStreetMap охватывает Санкт-Петербург и Ленинградскую область. GPS Probe позволяет проверить, получает ли MGU координаты.<br>
   [sashkosanta-web/bmw-cameras](https://github.com/sashkosanta-web/bmw-cameras)
 
-- **Speed Limit România** · `main` · `ID7 (🧪 версия для Румынии на X3 G01 30e)`<br>
-  Версия Speed Limit с офлайн-картой Румынии. По GPS определяет ограничение на текущей дороге и показывает его на приборке или проекции. Покрытия России нет.<br>
-  [metil31/idrive7-speed-limit-romania](https://github.com/metil31/idrive7-speed-limit-romania)
+- **Speed Limit** · `Releases` · `ID7`<br>
+  Speed Limit переехал из сборника hexlay. В версии 1.1.0 знак определяется по GPS и OpenStreetMap. Нужен cluster-render, для обновления карт — mgu-uplink. Автор проверил на G15. У румынской сборки тот же ID speed_limit. Выберите один источник.<br>
+  [hexlay/idrive7-speed-limit](https://github.com/hexlay/idrive7-speed-limit)
+
+  - **Speed Limit România** · `main` · `ID7 (🧪 версия для Румынии на X3 G01 30e)`<br>
+    Версия Speed Limit с офлайн-картой Румынии. По GPS определяет ограничение на текущей дороге и показывает его на приборке или проекции. Покрытия России нет.<br>
+    [metil31/idrive7-speed-limit-romania](https://github.com/metil31/idrive7-speed-limit-romania)
 
 - **Radar HUD** · `main` · `ID7`<br>
   Переносит на проекцию BMW плитку HUD Speed с камерой, лимитом и расстоянием. Нужен iPhone. Плитка должна быть видна в CarPlay Dashboard.<br>
   [leytis/HUD_Radar](https://github.com/leytis/HUD_Radar)
-
-- **Speed Limit, Spotify и M-Copilot** · `main` · `ID7`<br>
-  Speed Limit определяет лимит текущей дороги по GPS и офлайн-карте Грузии. Выводит знак на HUD или поверх карты на приборке. В сборнике также есть Spotify Connect и помощник M-Copilot.<br>
-  [hexlay/idrive7-custom-apps](https://github.com/hexlay/idrive7-custom-apps)
 
 - **BimmerVision** · `Releases` · `ID7` · `ID8 (🧪 запись на x86-64, бета)`<br>
   Записывает видео с четырёх штатных камер Surround View на флешку USB 3.0 или новее. Для ID7 вышла версия 0.2.156, для ID8 на x86-64 — бета 0.2.146. Запись с камер на ID8 пока не подтверждена. На ARM64 доступен только тест меню и контроллера без записи.<br>
@@ -272,6 +276,10 @@
   Темы Zeiger для Live Cockpit Professional 12,3″. В некоторых темах виден лимит, если его распознала штатная камера. Автор проверял Zeiger на G20. Нужен cluster-render. Отдельное приложение Blitzer предупреждает о камерах в Сербии и соседних странах. Покрытие России не заявлено.<br>
   [vucko-adv/apps](https://github.com/vucko-adv/apps)
 
+- **Meridian** · `Releases` · `ID7`<br>
+  Карта телефона занимает почти всю приборку. Стрелки, расстояние и полосы зависят от данных навигации BMW. Лимиты поступают от систем автомобиля. Для 0.1.15 нужны cluster-render от 0.10.0 и waze-on-cluster от 0.18.0. Остановите другие темы. Автор проверил на X5 xDrive40i. На X3 G01 сообщали о двух чёрных прямоугольниках. Красная зона начинается с 6500 об/мин. Яндекс и G20 не проверены.<br>
+  [Drake1804/meridian-cluster](https://github.com/Drake1804/meridian-cluster)
+
 <a name="hud"></a>
 
 ## 📊 Показания приборки и проекция HUD
@@ -289,6 +297,10 @@
 - **M Track и Shift Lights** · `main` · `ID7`<br>
   Спортивное оформление приборки, подсказки переключения передач, давление наддува и температуры.<br>
   [pinguinooo/idrive7-apps](https://github.com/pinguinooo/idrive7-apps)
+
+  - **M Track для KOMBI4** · `main` · `ID7 (🧪 сборка 0.6.6)`<br>
+    Шкалы для дизеля и бензина, страницы борткомпьютера и давление в шинах. Для KOMBI4 1920×720. На Z4 G29 в ранней версии неверно отображалась температура шин. Автор сообщил об исправлении в 0.6.5. Для 0.6.6 проверка на машине не подтверждена. ID markwwd_mtrack отличается от adam_mtrack. Нужны cluster-render от 0.9.0 и idrive7-renderd от 2.1.7. Используйте одну тему.<br>
+    [markwwd/BMW-Apps](https://github.com/markwwd/BMW-Apps)
 
 - **Schnimo** · `main` · `ID7 (полная тема приборки)` · `ID8 (центральный виджет)`<br>
   На ID7 можно выбрать гоночную панель или круглые шкалы. На ID8 виджет занимает середину приборки. Есть индикаторы переключения передач над картой, вывод наддува и температур на HUD. Для приборки нужен cluster-render.<br>
@@ -502,6 +514,10 @@
   Клиент для собственной медиатеки Plex на центральном экране. Есть поиск и продолжение просмотра. Автор проверял приложение в эмуляторе.<br>
   [clucraft/plex-idrive](https://github.com/clucraft/plex-idrive)
 
+- **Afterglow** · `main` · `ID7`<br>
+  Обложка и управление музыкой на центральном экране. На G23 по Bluetooth проверены переключение треков и перемотка. CarPlay и USB не подтверждены. Нужны idrive7-renderd от 2.1.11 и mgu-inputgate от 1.0.0. В 1.0.1 можно подключить штатную подсветку при совместимом BDC_G05. Не совмещайте этот режим с другими приложениями управления светом.<br>
+  [T3RRORTOAST/afterglow](https://github.com/T3RRORTOAST/afterglow)
+
 <a name="network"></a>
 
 ## 🖥️ Система и виджеты MGU
@@ -571,6 +587,14 @@
 - **BMW Weather Bridge** · `main` · `ID7 (🧪 штатный виджет)`<br>
   Экспериментальный проект для штатного виджета погоды. Загружает прогноз, обновляет локальные данные и показывает диагностику. Вывод прогноза в штатном интерфейсе на машине пока не подтверждён.<br>
   [andrug05/bmwweather](https://github.com/andrug05/bmwweather)
+
+- **Seat Climate** · `main` · `ID7 (🧪 учёт температуры салона)`<br>
+  Пороги и время работы задаются отдельно для каждого места. Нужны штатные обогрев или вентиляция. На одной машине проверены установка, чтение температуры за бортом, уровней сидений и обогрева руля. Поведение после короткой остановки не подтверждено. Отключайте автоматику для детского кресла. Не запускайте вместе с Teplo.<br>
+  [BT2/bmw-seat-climate](https://github.com/BT2/bmw-seat-climate)
+
+- **Ambient Modes** · `master` · `ID7`<br>
+  Можно задать цвет и эффекты для каждой зоны штатной подсветки. На X5 xDrive45e работают режимы движения и профили водителя. Набор зон зависит от комплектации. Нужны idrive7-renderd от 2.1.7 и mgu-inputgate от 1.0.0. Не запускайте вместе с другими программами управления подсветкой.<br>
+  [SzymonStach19/ambient-modes](https://github.com/SzymonStach19/ambient-modes)
 
 <a name="games"></a>
 

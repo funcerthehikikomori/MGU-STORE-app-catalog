@@ -424,9 +424,26 @@ def reference_links(text, groups, url, en=False):
             for item in group["items"] for entry in (item, *item.related)}
     links = []
     page = url + "/blob/main/README.en.md" if en else url
-    for label, target in re.findall(r"\[([^\]\n]+)\]\(([^\s)]+)\)", text):
-        if re.fullmatch(r"ID[78](?:\.en)?\.md#[\w-]+", target):
-            continue  # Per-section counts are just shortcuts within the index.
+    titles = {"#" + anchor(e): e.title for e in entry_index(groups).values()}
+    destinations = re.findall(r"\[([^\]\n]+)\]\(([^\s)]+)\)", text)
+    # Card thumbnails and cross-references are HTML links, including in English.
+    for row in re.findall(r"<tr><td .*?</td></tr>", text, re.S):
+        key = re.search(r'<a name="([^"]+)">', row)
+        if not key:
+            continue
+        title = titles["#" + key[1]]
+        for href in re.findall(r'href="([^"]+)"', row):
+            label = titles.get(href)
+            if label:
+                destinations.append((title + " → " + label, href))
+            elif href not in seen:
+                destinations.append((("Screenshot · " if en else "Снимок · ") + title, href))
+    for target in re.findall(r'href="(#app-[^"]+)"', text):
+        destinations.append((titles[target], target))
+    for label, target in destinations:
+        view = re.fullmatch(r"(ID[78])(?:\.en)?\.md#([\w-]+)", target)
+        if view:
+            label = view[1] + " · " + groups[view[2]]["title"]
         href = page + target if target.startswith("#") else urljoin(url + "/blob/main/", target)
         if href not in seen:
             seen.add(href)

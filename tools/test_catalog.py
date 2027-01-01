@@ -155,4 +155,13 @@ class PublishedPagesTests(unittest.TestCase):
     def test_shared_links(self):
         links = catalog.reference_links(self.text, self.groups, "https://github.com/test/catalog")
         for name in catalog.GENERATIONS:
-            self.assertEqual(sum(f"/{name}.md" in href for _, href in links), 1)
+            self.assertEqual(sum(href.endswith(f"/{name}.md") for _, href in links), 1)
+
+        targets = {href for _, href in links}
+        self.assertEqual(len(targets), len(links))
+        for target in re.findall(r'\]\((ID[78]\.md#[\w-]+)\)', self.text):
+            self.assertIn("https://github.com/test/catalog/blob/main/" + target, targets)
+        for anchor in re.findall(r'href="(#app-[^"]+)"', self.text):
+            self.assertIn("https://github.com/test/catalog" + anchor, targets)
+        for image in re.findall(r'<a href="(https://[^"]+)"><img ', self.text):
+            self.assertIn(image, targets)

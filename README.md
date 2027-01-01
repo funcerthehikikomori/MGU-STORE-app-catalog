@@ -4,7 +4,7 @@
 
 **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский** · [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English](README.en.md)
 
-**Все (149)**　·　[**ID7 (141)**](ID7.md)　·　[**ID8 (30)**](ID8.md)
+**Все (147)**　·　[**ID7 (139)**](ID7.md)　·　[**ID8 (30)**](ID8.md)
 
 🧪 Экспериментально или без проверки на машине. Среди снимков есть кадры из эмуляторов.
 
@@ -68,13 +68,13 @@
 
 <!-- index -->
 
-**Всего репозиториев — 149** · **Разделов — 12** · Редакция от 01.01.2027
+**Всего репозиториев — 147** · **Разделов — 12** · Редакция от 01.01.2027
 
 | Раздел | Все | ID7 | ID8 |
 | --- | ---: | ---: | ---: |
 | [📦 Магазин и сборники приложений](#store) | 12 | [11](ID7.md#store) | [8](ID8.md#store) |
 | [🗺️ Карты и навигация](#maps) | 15 | [15](ID7.md#maps) | [1](ID8.md#maps) |
-| [📷 Камеры, ограничения скорости и АЗС](#cameras) | 15 | [14](ID7.md#cameras) | [3](ID8.md#cameras) |
+| [📷 Камеры, ограничения скорости и АЗС](#cameras) | 13 | [12](ID7.md#cameras) | [3](ID8.md#cameras) |
 | [🎨 Темы приборной панели](#themes) | 21 | [21](ID7.md#themes) | — |
 | [📊 Показания приборки и проекция HUD](#hud) | 18 | [14](ID7.md#hud) | [6](ID8.md#hud) |
 | [🔧 Диагностика и телеметрия](#diagnostics) | 21 | [19](ID7.md#diagnostics) | [8](ID8.md#diagnostics) |
@@ -84,9 +84,9 @@
 | [🎮 Игры](#games) | 6 | [6](ID7.md#games) | [1](ID8.md#games) |
 | [💻 Для разработ&shy;чиков](#developers) | 7 | [7](ID7.md#developers) | [2](ID8.md#developers) |
 | [🗄️ Архив](#archive) | 1 | [1](ID7.md#archive) | — |
-| **Итого** | **149** | **141** | **30** |
+| **Итого** | **147** | **139** | **30** |
 
-Основных репозиториев — 130, дополнительных — 19. Числа в столбцах ID7 и ID8 открывают подборку по разделу.
+Основных репозиториев — 129, дополнительных — 18. Числа в столбцах ID7 и ID8 открывают подборку по разделу.
 
 <!-- /index -->
 
@@ -418,24 +418,6 @@ Spotify Connect и помощник по данным машины. Speed Limit 
 <details><summary>Описание и установка · <code>Releases</code></summary>
 <p>В версии 0.1.9 дальность предупреждения зависит от типа камеры или препятствия. База устанавливается автоматически и работает без интернета. Нужны SpeedCAM ID8 Voice и cluster-render от 0.10.0. Приборку и HUD включают в настройках. Автор пока не подтвердил работу GPS, звука и вывода на машине.</p>
 <a href="https://github.com/skalitov-bit/speedcam-id8-beta">skalitov-bit/speedcam-id8-beta</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-zakh294--bmw-sugar-apps"></a>
-<a href="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png" alt="Экран из Zakh294/bmw-sugar-apps"></a>
-<strong><a href="https://github.com/Zakh294/bmw-sugar-apps">BMW Sugar Apps</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 Яндекс на G20)<br>
-Оповещения о камерах, манёвры на HUD и Samsung DeX на центральном экране.
-<details><summary>Описание и установка · <code>main</code></summary>
-<p>SpeedCam предупреждает о камерах по GPS на HUD и приборке. Тестовый HUD Turn показывает следующий манёвр по данным BMW или подключённого телефона. Встроенные схемы поворотов доступны только для части дорог. Нужен cluster-render. Отдельное приложение DeX Drive выводит Samsung DeX на центральный экран. Яндекс на G20 не проверен.</p>
-<a href="https://github.com/Zakh294/bmw-sugar-apps">Zakh294/bmw-sugar-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-romanzubriychuk--idrive7-speedcam"></a>
-<a href="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png" alt="Экран из RomanZubriychuk/idrive7-speedcam"></a>
-↳ <strong><a href="https://github.com/RomanZubriychuk/idrive7-speedcam">SpeedCam с контролем средней скорости</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Средняя скорость и остаток дистанции в зоне контроля. Базы РФ нет.
-<details><summary>Описание и установка · <code>main</code></summary>
-<p>Выделенная версия SpeedCam показывает среднюю скорость и остаток дистанции на участках контроля. Для установки выбирайте ветку main, в Releases обновляются только базы. Нужен cluster-render. Среди 94 пакетов для Европы и США российского нет. При совместном использовании с исходной версией возможны двойные предупреждения.</p>
-<a href="https://github.com/RomanZubriychuk/idrive7-speedcam">RomanZubriychuk/idrive7-speedcam</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-ezl0l--bmw-road-camera-hud"></a>

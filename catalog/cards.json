@@ -172,16 +172,6 @@
       "ru": "Предупреждения о камерах на ID8 с отдельной службой озвучки.",
       "en": "Camera warnings for ID8 with a separate voice service."
     },
-    "Zakh294/bmw-sugar-apps": {
-      "ru": "Оповещения о камерах, манёвры на HUD и Samsung DeX на центральном экране.",
-      "en": "Camera alerts, HUD navigation and Samsung DeX on the centre screen.",
-      "image": "https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png"
-    },
-    "RomanZubriychuk/idrive7-speedcam": {
-      "ru": "Средняя скорость и остаток дистанции в зоне контроля. Базы РФ нет.",
-      "en": "Average speed and remaining distance in monitored zones. No Russian database.",
-      "image": "https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png"
-    },
     "ezl0l/bmw-road-camera-hud": {
       "ru": "Офлайн-подсказки на HUD с расстоянием до камеры и средней скоростью.",
       "en": "Offline HUD alerts with camera distance and average speed.",

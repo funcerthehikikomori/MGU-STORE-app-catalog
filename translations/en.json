@@ -36,7 +36,6 @@
     "отдельные версии, 🧪 Ambient Light и Seats": "selected versions, 🧪 Ambient Light and Seats",
     "🧪 без проверки на машине": "🧪 awaiting in-car testing",
     "🧪 GPS, звук и вывод на приборку": "🧪 GPS, audio and cluster output",
-    "🧪 Яндекс на G20": "🧪 Yandex on the G20",
     "🧪 версия для Румынии на X3 G01 30e": "🧪 Romanian fork on the X3 G01 30e",
     "🧪 запись на x86-64, бета": "🧪 x86-64 recording, beta",
     "🧪 прототип": "🧪 prototype",
@@ -184,13 +183,6 @@
     "skalitov-bit/speedcam-id8-beta": {
       "title": "SpeedCAM for iDrive 8",
       "description": "In 0.1.9 alert range depends on the camera or hazard. The database installs automatically and works offline. Requires SpeedCAM ID8 Voice and cluster-render 0.10.0+. Enable cluster and HUD output in settings. GPS, audio and display still need in-car confirmation."
-    },
-    "Zakh294/bmw-sugar-apps": {
-      "description": "GPS camera alerts on the HUD and cluster. Experimental HUD Turn shows the next manoeuvre using directions from BMW or a connected phone. Built-in junction data covers only some roads. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20."
-    },
-    "RomanZubriychuk/idrive7-speedcam": {
-      "title": "SpeedCam with average speed monitoring",
-      "description": "Shows average speed and distance remaining in enforcement zones. Install from main. Releases only updates databases. Requires cluster-render. The 94 European and US packages do not include Russia. Running alongside the original may duplicate alerts."
     },
     "ezl0l/bmw-road-camera-hud": {
       "description": "Offline alerts on the factory HUD without an active route. Shows camera distance, the speed limit and average speed since entering a monitored zone. Parallel roads may trigger false alerts."

@@ -4,7 +4,7 @@
 
 [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский](README.md) · **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English**
 
-**All (149)**　·　[**ID7 (141)**](ID7.en.md)　·　[**ID8 (30)**](ID8.en.md)
+**All (147)**　·　[**ID7 (139)**](ID7.en.md)　·　[**ID8 (30)**](ID8.en.md)
 
 🧪 Experimental or awaiting in-car confirmation. Some screens are from simulators.
 
@@ -68,13 +68,13 @@ Each repository links to its original source. Check firmware, equipment and the 
 
 <!-- index -->
 
-**149 repositories** · **12 sections** · Updated 2027-01-01
+**147 repositories** · **12 sections** · Updated 2027-01-01
 
 | Section | All | ID7 | ID8 |
 | --- | ---: | ---: | ---: |
 | [📦 Store and app collections](#store) | 12 | [11](ID7.en.md#store) | [8](ID8.en.md#store) |
 | [🗺️ Maps and navigation](#maps) | 15 | [15](ID7.en.md#maps) | [1](ID8.en.md#maps) |
-| [📷 Cameras, speed limits and fuel stations](#cameras) | 15 | [14](ID7.en.md#cameras) | [3](ID8.en.md#cameras) |
+| [📷 Cameras, speed limits and fuel stations](#cameras) | 13 | [12](ID7.en.md#cameras) | [3](ID8.en.md#cameras) |
 | [🎨 Instrument cluster themes](#themes) | 21 | [21](ID7.en.md#themes) | — |
 | [📊 Cluster readings and head-up display](#hud) | 18 | [14](ID7.en.md#hud) | [6](ID8.en.md#hud) |
 | [🔧 Diagnostics and telemetry](#diagnostics) | 21 | [19](ID7.en.md#diagnostics) | [8](ID8.en.md#diagnostics) |
@@ -84,9 +84,9 @@ Each repository links to its original source. Check firmware, equipment and the 
 | [🎮 Games](#games) | 6 | [6](ID7.en.md#games) | [1](ID8.en.md#games) |
 | [💻 For developers](#developers) | 7 | [7](ID7.en.md#developers) | [2](ID8.en.md#developers) |
 | [🗄️ Archive](#archive) | 1 | [1](ID7.en.md#archive) | — |
-| **Total** | **149** | **141** | **30** |
+| **Total** | **147** | **139** | **30** |
 
-130 main repositories and 19 related repositories. Select a number in the ID7 or ID8 column to open that section for your car.
+129 main repositories and 18 related repositories. Select a number in the ID7 or ID8 column to open that section for your car.
 
 <!-- /index -->
 
@@ -414,24 +414,6 @@ Camera warnings for ID8 with a separate voice service.
 <details><summary>Details and installation · <code>Releases</code></summary>
 <p>In 0.1.9 alert range depends on the camera or hazard. The database installs automatically and works offline. Requires SpeedCAM ID8 Voice and cluster-render 0.10.0+. Enable cluster and HUD output in settings. GPS, audio and display still need in-car confirmation.</p>
 <a href="https://github.com/skalitov-bit/speedcam-id8-beta">skalitov-bit/speedcam-id8-beta</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-zakh294--bmw-sugar-apps"></a>
-<a href="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png" alt="Screen from Zakh294/bmw-sugar-apps"></a>
-<strong><a href="https://github.com/Zakh294/bmw-sugar-apps">BMW Sugar Apps</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 Yandex on the G20)<br>
-Camera alerts, HUD navigation and Samsung DeX on the centre screen.
-<details><summary>Details and installation · <code>main</code></summary>
-<p>GPS camera alerts on the HUD and cluster. Experimental HUD Turn shows the next manoeuvre using directions from BMW or a connected phone. Built-in junction data covers only some roads. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20.</p>
-<a href="https://github.com/Zakh294/bmw-sugar-apps">Zakh294/bmw-sugar-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-romanzubriychuk--idrive7-speedcam"></a>
-<a href="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png" alt="Screen from RomanZubriychuk/idrive7-speedcam"></a>
-↳ <strong><a href="https://github.com/RomanZubriychuk/idrive7-speedcam">SpeedCam with average speed monitoring</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Average speed and remaining distance in monitored zones. No Russian database.
-<details><summary>Details and installation · <code>main</code></summary>
-<p>Shows average speed and distance remaining in enforcement zones. Install from main. Releases only updates databases. Requires cluster-render. The 94 European and US packages do not include Russia. Running alongside the original may duplicate alerts.</p>
-<a href="https://github.com/RomanZubriychuk/idrive7-speedcam">RomanZubriychuk/idrive7-speedcam</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-ezl0l--bmw-road-camera-hud"></a>

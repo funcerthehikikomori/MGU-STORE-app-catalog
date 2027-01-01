@@ -6,6 +6,8 @@
 
 GitHub issues and comments are public. Remove VINs, plates, addresses and credentials from screenshots and logs. Keep submissions about automotive features. Leave out access restriction workarounds, promotions, links to those tools, keys and configuration files. To flag a listing, give its name only.
 
+We exclude projects that publish political statements, campaign material or calls to support a side in a conflict. Check the project description, documentation and release notes. Country lists, interface languages and regional coverage details alone do not count as political statements.
+
 ## What helps other owners
 
 - Share the repository URL, the app's purpose, the display it uses, the installation channel and the supported iDrive generations.

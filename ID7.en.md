@@ -4,7 +4,7 @@
 
 [<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fa.png?v8" width="20" height="20" alt="🇷🇺"> Русский](ID7.md) · **<img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1ec-1f1e7.png?v8" width="20" height="20" alt="🇬🇧"> English**
 
-[**All (149)**](README.en.md)　·　**ID7 (141)**　·　[**ID8 (30)**](ID8.en.md)
+[**All (147)**](README.en.md)　·　**ID7 (139)**　·　[**ID8 (30)**](ID8.en.md)
 
 🧪 Experimental or awaiting in-car confirmation. Some screens are from simulators.
 
@@ -51,13 +51,13 @@ Check your firmware and equipment. Install and test while parked.
 
 ## Contents
 
-141 repositories · Updated 2027-01-01
+139 repositories · Updated 2027-01-01
 
 | Section | Repositories |
 | --- | ---: |
 | [📦 Store and app collections](#store) | 11 |
 | [🗺️ Maps and navigation](#maps) | 15 |
-| [📷 Cameras, speed limits and fuel stations](#cameras) | 14 |
+| [📷 Cameras, speed limits and fuel stations](#cameras) | 12 |
 | [🎨 Instrument cluster themes](#themes) | 21 |
 | [📊 Cluster readings and head-up display](#hud) | 14 |
 | [🔧 Diagnostics and telemetry](#diagnostics) | 19 |
@@ -335,24 +335,6 @@ Test SpeedCAM updates with extra alert diagnostics.
 <details><summary>Details and installation · <code>Releases</code></summary>
 <p>Separate ID7 test channel. Version 0.9.147 adds diagnostics for delays and voice alerts. Add both speedcam-beta and bmwcaminfo. Close standard SpeedCAM before starting the beta.</p>
 <a href="https://github.com/skalitov-bit/speedcam-beta">skalitov-bit/speedcam-beta</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-zakh294--bmw-sugar-apps"></a>
-<a href="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/Zakh294/bmw-sugar-apps/66603ce6fb93dd6a2ab374d67a777d4412df6efc/docs/speedcam_ua/img/cluster.png" alt="Screen from Zakh294/bmw-sugar-apps"></a>
-<strong><a href="https://github.com/Zakh294/bmw-sugar-apps">BMW Sugar Apps</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"> (🧪 Yandex on the G20)<br>
-Camera alerts, HUD navigation and Samsung DeX on the centre screen.
-<details><summary>Details and installation · <code>main</code></summary>
-<p>GPS camera alerts on the HUD and cluster. Experimental HUD Turn shows the next manoeuvre using directions from BMW or a connected phone. Built-in junction data covers only some roads. Requires cluster-render. DeX Drive brings Samsung DeX to the centre screen. Yandex is untested on the G20.</p>
-<a href="https://github.com/Zakh294/bmw-sugar-apps">Zakh294/bmw-sugar-apps</a>
-</details></td></tr>
-<tr><td width="100%">
-<a name="app-romanzubriychuk--idrive7-speedcam"></a>
-<a href="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png"><img align="right" width="23%" src="https://raw.githubusercontent.com/RomanZubriychuk/idrive7-speedcam/6d9fa7230c1a54ad47b26dcab293b1ff449172f7/docs/speedcam/img/zone_fr.png" alt="Screen from RomanZubriychuk/idrive7-speedcam"></a>
-↳ <strong><a href="https://github.com/RomanZubriychuk/idrive7-speedcam">SpeedCam with average speed monitoring</a></strong>  <img src="assets/ID7.svg" width="44" height="19" alt="ID7"><br>
-Average speed and remaining distance in monitored zones. No Russian database.
-<details><summary>Details and installation · <code>main</code></summary>
-<p>Shows average speed and distance remaining in enforcement zones. Install from main. Releases only updates databases. Requires cluster-render. The 94 European and US packages do not include Russia. Running alongside the original may duplicate alerts.</p>
-<a href="https://github.com/RomanZubriychuk/idrive7-speedcam">RomanZubriychuk/idrive7-speedcam</a>
 </details></td></tr>
 <tr><td width="100%">
 <a name="app-ezl0l--bmw-road-camera-hud"></a>
